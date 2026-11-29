@@ -1,108 +1,112 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T03:18:39.033Z",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T02:04:59.215Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-11-28-politics_economy",
+      "id": "2026-11-29-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "EU Leaders Fail to Reach Agreement on Long-Term Budget and Ukraine Aid",
-      "summary": "European Union leaders ended an extraordinary summit in Brussels on November 27 without reaching a consensus on the bloc's long-term budget for 2028 to 2034. The deadlock leaves a proposed 45 billion euro financial loan for Ukraine in limbo as member states clash over spending cuts ahead of a year-end deadline.",
-      "question": "How do you think European nations should balance supporting regional stability with managing their own domestic budget priorities?",
+      "headline": "Australian Coalition Wins Victoria State Election, Ending 12 Years of Labor Rule",
+      "summary": "Australia's Liberal-National Coalition won a majority of seats in the Victoria state election, ending 12 years of Labor Party rule in the nation's second-most populous state. Liberal leader Jess Wilson is set to become Victoria's premier after outgoing Premier Ben Carroll conceded the race and lost his own seat.",
+      "question": "What key factors usually drive voters to seek major political change after a long period of one-party rule?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about the latest EU summit? European leaders just wrapped up intense talks in Brussels without reaching an agreement on their future budget.",
-        "energetic": "Check out this major development in European politics! EU leaders just failed to reach a deal on their multi-year budget and crucial financial aid for Ukraine.",
-        "calm": "This is a story worth reflecting on today. European Union leaders recently ended high-stakes budget negotiations in Brussels without a consensus.",
-        "direct": "European leaders just ended their summit early after failing to agree on their long-term budget. Let me know what you think about this diplomatic stalemate."
+        "friendly": "Hey, have you heard about the big election results in Australia? A major political shift just happened in Victoria, and it is definitely worth talking about!",
+        "energetic": "Huge political news out of Australia today! A twelve-year ruling party was just voted out in a landmark election!",
+        "calm": "There was a major state election in Australia over the weekend. The outcome brought a significant leadership shift that is drawing national attention.",
+        "direct": "Australia's conservative coalition just won the Victoria state election, ending over a decade of Labor rule. Let's discuss what happened and why it matters."
       },
       "sources": [
         {
-          "title": "pbs.org",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIgtAZKZPegKZqzUML9i1QBQd8IkylBNVnPnklHQ7zKnT2FsZtjhb_2Qub0Hhy33xzp2e4Qr7yAbyz2HO2C__dn3ed2Mgb8bVXvqG4FYUDgh4UMYf8jm9N6fVFV7_XFmYq3-yGAS61_iDWEoU8g8sLkh2zvz1N4AjhceHYAOL5DQPWBVZ0vMN-WAYvV4S2KvL9gvFWt098QAv2fLmC7DTO3NyMS5LG"
-        },
-        {
-          "title": "sfgate.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxcuCkfE1LNmhiEYnErvH03vn1rTL4Wja8-bJ53y1CokN54wqvqFx_nN9289gOknDQlKGWKt6bdGdKwqI-lsdjctV_rOoYoWlpcRCx4DPdfPLj2loLgaPVBuhCix64YviqSPargjz6vOa1747Yi9FbfagMkcqajLu-9PYw2kwzbM2mIHAFZQRQkSvW6Jv7MXqBBsbk3eMZzpU07jk-"
+          "title": "nst.com.my",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtz0tPGgyBuaF52AQOQwOV1-OhAJRA4pVUoZ_fXZU66HCEjZ5Zu6NrIrJHevQST7Z7NAOQio1qrucBQwHHS0nANOdvRQAoMiJr_JiGaynP4WAQHbA8Qm7jSOUMcuWIbC11wtvst5JHChXeVPN85EeNJjA68E3ecN8hStV0UqHNDmgQbylflP_VAfIgBvyetQAKzb4uhvZIBlU4bG1XCwyuHK4HOCKKcWv0ng=="
         },
         {
           "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6Jpr7Ghgj_e4p7osrTsBUNNEJPuuTzVdYt_jy_9JzgPfJqHBDZeVjPU1sc3yxKdxd-wSXE3qbRmaIkrM2Zk9aVQy4gORMjVdtoU4267wup0iSEsDLtry0j5ekVqY6mRaCpLntNMHVDfRvMGyXyJhWYcRiN5OG97DqwOrMS2vPNst681iQqeG9WdZ8Pne_8sPMIDVMEweSI1qZBZnLvs9k5QQ="
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaGOduxnbToiwSEMXh29x0MCR0IGbvnZxxvqKCP-L4RWpqIsUdoDeGcuxbIFrNbrsMj8u9y9ZhOvviRolLaNHqWPkgQ1hU3S0iRV2jccoKBZxbiztHhzxHF314wfxIuHuBgJFtKgyV5ysZL7EEEdQjWOAWw0pEMjjPE5AdxU42bsgGOV_mXKzCnEPzBZGwPhtXO5S2BqBZz3gSXddUsCjJ84g2YZPDNxfxueoNRhd_gm6Kc6-62nPVBtJbOy4HIjVNQp5STw6KRQ8ct4-P"
+        },
+        {
+          "title": "anews.com.tr",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3-Yf1irwiBw-eD4E47ktS9G_5kLJvWhCFpRgKMaiXrY0Q8diWLWqXtScXJuEz0KqiHlfG6FPfECoIQOvugmF4r32UKeMGL4fSKuYBnJx7SdwqHU94_Dm1sf0txUWgnnCb00DWyJfAn8_DgGirmW2JXv8ZEzI3UpeOumKT_h9UxLu2zTZnCo4IdlhDIboZi3sStVb4FgovxYhZSQNodfjAPA=="
         }
       ]
     },
     {
-      "id": "2026-11-28-technology",
+      "id": "2026-11-29-technology",
       "category": "technology",
       "categoryLabel": "Technology",
-      "headline": "German Software Giant SAP Confirms Cyberattack Target Infiltrating Source Code",
-      "summary": "Enterprise software vendor SAP confirmed it is responding to a major cybersecurity incident after intruders used stolen employee access tokens to enter its internal GitHub repositories. The company has restricted developer access and updated security credentials while reporting no indication that customer business data was compromised.",
-      "question": "What measures do you think technology companies should prioritize to stop hackers from stealing developer credentials?",
+      "headline": "OpenAI Countersues Apple in Escalating AI Hardware Trade Secret Battle",
+      "summary": "OpenAI filed counterclaims against Apple in California federal court, accusing the tech giant of stealing trade secrets through a returning employee and pressuring shared hardware suppliers. The move escalates a legal feud that began when Apple sued OpenAI for allegedly stealing proprietary technology to build AI devices.",
+      "question": "How do you think intense legal battles over trade secrets will affect the development of future consumer tech and AI hardware?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about the recent cyberattack targeting enterprise software giant SAP?",
-        "energetic": "This is a huge cybersecurity story today—attackers managed to reach SAP's internal source code repositories!",
-        "calm": "There is a notable cybersecurity development involving SAP that is worth taking a moment to look at.",
-        "direct": "Take a look at this recent report about stolen developer credentials leading to a breach at SAP."
+        "friendly": "Hey, have you heard about the legal fight between OpenAI and Apple? It is worth taking a look at how these tech giants are competing over AI hardware.",
+        "energetic": "Check this out—OpenAI just countersued Apple in a massive battle over AI hardware trade secrets! Let's dive in and discuss what this means for the tech world!",
+        "calm": "An interesting legal dispute has unfolded between OpenAI and Apple regarding AI hardware trade secrets. Whenever you are ready, let's discuss your perspective on it.",
+        "direct": "OpenAI just fired back at Apple with a federal countersuit over trade secrets. Take a look at the summary and share your thoughts on the situation."
       },
       "sources": [
         {
-          "title": "cybersecuritydive.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiXAuIxYyjjnsKudUymUDXCy2xZQe4BcgPyV2tS_XVXyalonkY9ZCX6rz8DHTGHNl5vM8M1tT5INmcG-PpoPY199nn7wPQ0mBtRVK-WiBELVvK0djhyKDTYL93LvLrFQa7L6Awxx-vDnDN5lHjzIdBd_4ofQTHGftit6kk2LuLzBgChLM0evA="
+          "title": "youtube.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyzVN3vs5IuptL45jQb41JSUKqUXBEUEHseTJ6hMPIN5TFiCMH3Sa6RNqPhxoNxyFL-i6r1at6iUJ5I9ub3sKVAG8i8BDnRqJ31kyhKqQk-A6fshUF5qRKOXfI_Ni0gso="
         },
         {
-          "title": "therecord.media",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNHlZJhDmLOAkUsXd1JqjAGd7vNng6nq6AsZeSHkJI5h7AToApuWSPpMQPpKgzy18I4d7rxEzq8RLdcovySoRjwXapJuR0cpWrs0JuAQtqjOPRTqMkbutJmtcy7WWSMO__qidH2NrPQYmlvw=="
+          "title": "aljazeera.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkqYhWWqh2Y9sEF6HE63Y6ULhsprHIUy8d3o33wHyv5ZrIHeYiJEHimyLqu0aNz4uiRPRMJbpIH_WrruhZgdHYzFiDwqC2hr7u8BG8cE7B5bMYTtALikdMrDw57ikZ43ZIcUpBSw3ntxF1spirW3zjSA9zz6W8m7luE0BPG4Olp_rBzQyLFz8YC8cq2cdDy2ld9FuUIusLxbC50RR4gmXu2p4="
+        },
+        {
+          "title": "tmcnet.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnO6N1po4VCD0NNwbHx86WDCi2YR0I_HKC6KSX9zvBPnEp5mlTQnPYnngeWARgv1WeJCksO1hVrFNAPFWOsT7M2weymiVhA3lma3x-lp7Y-aPN3mzstj-KzDQH-k27IhkduQgkHiffP89KI7KLMbhu4QFZ2e7K_2JSRokfIiav6RUPqDuetrlP4iOjVzPXNGKIYaiuMeTCU4NqpKbasn3yiw=="
         }
       ]
     },
     {
-      "id": "2026-11-28-sports",
+      "id": "2026-11-29-sports",
       "category": "sports",
       "categoryLabel": "Sports",
-      "headline": "MotoGP Legend Marc Márquez Announces Retirement at End of 2026 Season",
-      "summary": "Eight-time MotoGP world champion Marc Márquez announced during practice at the Valencia Grand Prix on November 27, 2026, that he will retire at the conclusion of the season. The unexpected announcement is making international news as one of motorcycling's most decorated riders prepares to end his legendary career.",
-      "question": "What kind of legacy do you think Marc Márquez leaves behind in motorcycle racing?",
+      "headline": "Canada Women's Soccer Team Qualifies for 2027 World Cup and 2028 Olympics With Win Over Panama",
+      "summary": "Canada's women's national soccer team earned a 4-0 quarterfinal win over Panama at the CONCACAF W Championship on Saturday in Texas. The decisive victory officially guaranteed the squad spots in both the 2027 FIFA Women's World Cup in Brazil and the 2028 Los Angeles Olympics.",
+      "question": "What factors do you think are most important for a team trying to stay consistent when preparing for major international tournaments?",
       "coachLeads": {
-        "friendly": "Hey, did you catch the huge sports news today? Marc Márquez just announced he is retiring from MotoGP!",
-        "energetic": "What an absolute bombshell in motorsport today! Marc Márquez is calling it a career at the end of this season!",
-        "calm": "Marc Márquez has announced he will step away from MotoGP after this season. It really marks the conclusion of an extraordinary era in racing.",
-        "direct": "Marc Márquez is officially retiring from MotoGP at the end of the season. Let's discuss what his career has meant to the sport."
+        "friendly": "Hey, did you catch the latest international soccer news? Canada's women's team just clinched spots in two huge global tournaments!",
+        "energetic": "Big news from the pitch! Canada dominated Panama with a 4-0 win to lock in their places at both the World Cup and the Olympics!",
+        "calm": "Canada put on an impressive performance in soccer on Saturday. Their 4-0 victory over Panama secured qualification for the 2027 World Cup and the 2028 Summer Games.",
+        "direct": "Canada defeated Panama 4-0 to qualify for the next World Cup and Olympics. Let's talk about what this means for the team moving forward."
       },
       "sources": [
         {
-          "title": "Google News: Sports",
-          "url": "https://news.google.com/search?q=Sports%20top%20news%202026-11-28&hl=en-US&gl=US&ceid=US:en"
+          "title": "wsls.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjg_891H9XB-0-eFZqwKjGBmziWXPFPl3RcSA7-2d0WrjWactbm23ecvq9dSecrOkoTai7o0UbNSBYroUvjiAFd15C27Jkn47omYPAdktoKeyYd9gGI2rO6pukW2YU434fL4FRbPIefcixqo-haCHqzSFmlAQfYt9FqN4yCO8nOBtOtlxs-xmlv98IergwsDtn3-cEn54YL2XoNTMYbPo1I-T2W5WQFnwhwrNrxn-6GIn8WkKmL6glZA=="
+        },
+        {
+          "title": "cbc.ca",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDCKNo8JAN3xEOYrvuYDCNsElM-6lyzqtaAB8UqOuIku_YRR4Rv6UzDWsW2DsHV6CeQx5QwIeIqylnLOQah6U9ojG4NKPzBdjp16vNbcJCUD76pybhR7yfkmKg0mNCK3jbRvUtOFJAbmZFxCFyrvGhtEALmdcQdb047bmuB5vQZNoBgeurc4fBY9XrTLzyOaBsjKqSJLe9N5IkuI-V"
         }
       ]
     },
     {
-      "id": "2026-11-28-entertainment",
+      "id": "2026-11-29-entertainment",
       "category": "entertainment",
       "categoryLabel": "Entertainment",
-      "headline": "Macy's 100th Thanksgiving Parade Takes Place on Saturday Following Historic Weather Delay",
-      "summary": "For the first time in its 100-year history, severe weather forced organizers to postpone the Macy's Thanksgiving Day Parade to Saturday, November 28, 2026. The iconic New York City procession is bringing its giant balloons, floats, and live star performances to audiences on its rescheduled date.",
-      "question": "How would you react if a major national tradition or event in your country had to be rescheduled at the last minute?",
+      "headline": "The Hunger Games Prequel 'Sunrise on the Reaping' Tops Holiday Box Office",
+      "summary": "Lionsgate's 'The Hunger Games: Sunrise on the Reaping' led the holiday box office after earning $22.5 million on Black Friday, pushing its domestic total past $200 million. The prequel outperformed rival releases over the Thanksgiving weekend, demonstrating strong audience interest in the long-running film franchise.",
+      "question": "What do you think keeps audiences so interested in returning to dystopian film series like The Hunger Games?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about the big schedule change for New York's famous Thanksgiving parade? It's taking place today after a historic weather delay!",
-        "energetic": "History was just made in holiday culture! Bad weather pushed the giant 100th Macy's parade to Saturday for the first time ever!",
-        "calm": "A major holiday tradition adapted to extreme weather this week by moving to Saturday. It's a great example of how large cultural events handle unexpected disruptions.",
-        "direct": "The 100th Macy's parade is marching today after its first-ever storm postponement. Let me fill you in on what happened."
+        "friendly": "Hey, have you seen the holiday movie numbers yet? The new Hunger Games prequel is having a massive weekend at the box office!",
+        "energetic": "The box office numbers just dropped, and the new Hunger Games movie crossed $200 million domestic over Black Friday! What a massive moment for cinema right now!",
+        "calm": "Box office reports from the holiday weekend show 'Sunrise on the Reaping' holding a strong lead over competing releases. It is an interesting trend to unpack together.",
+        "direct": "'The Hunger Games: Sunrise on the Reaping' dominated the Black Friday box office with a $22.5 million haul. Let me know what you think about its ongoing success."
       },
       "sources": [
         {
-          "title": "cbsnews.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2X8mDu5M7JSUnmITSaX7AWCigqd4YT69kckz7msuqeCaQk2Qap7kicx-JMzdFsMIKt2DSbFICs-9a4jtrzf-fhAuIURWPbtHQSt5SJK0Z_KPMTJ7ilB9k2g2Tcf0aPY3vBrWsGEaOHSv0NqvsDkShKveJzDaWhsrk8uKTnn1pl5wmOg=="
+          "title": "thewrap.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyr8Y1e7fRZTUTXgUG9M0eAkXyBIOT51dCMet_LUMEWXvoSvTcu-oRvZUaK2OTxIRXxPKiaRgIVaOBdIDDKWI4Yq0PrnLETSTKABE_XEVXJs_Yjz_JSkjCqJxW4_9dZwn9FCIWg1R4uPfD4Aly1jqDlBb-qslB88LM7vVeqXxvzYgsxR9q00ons-HmUEmWwVLai71mlxo9i3zNwreIAAJDE_UMB1ds0RXletLzHMV7b4aaY117vrcOGpXfh1DNnQ=="
         },
         {
-          "title": "963xke.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZqyt5344Ey-GlhR1GWX6UotiKtES8LVEr4eprgbQOHuXAjo8XOG5HtvJjmRUtJx5i6WwNYIEfjR-TzKKBca_assxX4PQTy6Vc-dBuo9FS8iRoieK7k_JW8oO-pYLhIJodu2IiIJSWuuWanJUy6zhasnLJa405ACXlR0KZpHoJHO-dUsYxwXt9ZCuDVVGD8mm55Q=="
-        },
-        {
-          "title": "apnews.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZ2nNl3eny2l5M2176sM3e-ryUCrWwrgBti0JiSa_meNKI35futEu9cJgSqSt8jdQbksTD_UpqsJ8aamfJlQUI0KA-54DZmMolPjxtugwwilxAYtTUYj54pIYMgPf7DOhfqf7-76snjiq0UlPH6Zx-DcE6mmLCa7jOXQoWAUJJ8lPb-VL7LepURBfPn4CTh_NINzDh_t5ptMv6zw=="
+          "title": "thenews.com.pk",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERNpmGvvX3JgIyFhAIh24Ftv_UDqWl4WQcDZ6v9Dukk3LHXPbML3gFmPT0-lfvTWu5Hj1F6qEESf4cn_an0JfTzFqQF-BN7TrJ_d2taH1ao6I0zF8IKzIhUzmO54GEUovC01byulFy1L0U3CFB4199Ii6T3z1gQKkiGsocYBHaO_ixG6mPr96T7q86_su-wpY-SYMbra-IqBPi38blFPmS5w=="
         }
       ]
     }
