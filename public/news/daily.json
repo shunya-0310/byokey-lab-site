@@ -1,112 +1,112 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T02:04:59.215Z",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T02:42:51.590Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-11-29-politics_economy",
+      "id": "2026-11-30-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "Australian Coalition Wins Victoria State Election, Ending 12 Years of Labor Rule",
-      "summary": "Australia's Liberal-National Coalition won a majority of seats in the Victoria state election, ending 12 years of Labor Party rule in the nation's second-most populous state. Liberal leader Jess Wilson is set to become Victoria's premier after outgoing Premier Ben Carroll conceded the race and lost his own seat.",
-      "question": "What key factors usually drive voters to seek major political change after a long period of one-party rule?",
+      "headline": "Trump Calls Zelenskyy's Ceasefire Proposal 'Progress' as Diplomatic Efforts Intensify",
+      "summary": "Ukrainian President Volodymyr Zelenskyy announced that Kyiv is prepared to accept a ceasefire along the current contact line with Russia as a major diplomatic compromise. U.S. President Donald Trump publicly described the proposal as positive progress, signaling potential alignment between Washington and Kyiv as peace talks gather momentum.",
+      "question": "What impact do you think freezing the current front lines would have on long-term stability in the region?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about the big election results in Australia? A major political shift just happened in Victoria, and it is definitely worth talking about!",
-        "energetic": "Huge political news out of Australia today! A twelve-year ruling party was just voted out in a landmark election!",
-        "calm": "There was a major state election in Australia over the weekend. The outcome brought a significant leadership shift that is drawing national attention.",
-        "direct": "Australia's conservative coalition just won the Victoria state election, ending over a decade of Labor rule. Let's discuss what happened and why it matters."
+        "friendly": "Hey! Have you heard the latest update on the peace talks in Ukraine? It feels like an important moment to chat about.",
+        "energetic": "Big diplomatic news just broke! There's a major proposal on the table that could shift the direction of peace negotiations!",
+        "calm": "There is a notable development in international diplomacy today. Let's take a moment to look at what both leaders are saying.",
+        "direct": "Zelenskyy proposed a front-line ceasefire and Trump called it progress. Let's discuss what this means for global politics."
       },
       "sources": [
         {
-          "title": "nst.com.my",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtz0tPGgyBuaF52AQOQwOV1-OhAJRA4pVUoZ_fXZU66HCEjZ5Zu6NrIrJHevQST7Z7NAOQio1qrucBQwHHS0nANOdvRQAoMiJr_JiGaynP4WAQHbA8Qm7jSOUMcuWIbC11wtvst5JHChXeVPN85EeNJjA68E3ecN8hStV0UqHNDmgQbylflP_VAfIgBvyetQAKzb4uhvZIBlU4bG1XCwyuHK4HOCKKcWv0ng=="
+          "title": "rferl.org",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFVN1HJkiUvry_QklVKOU_ZQqviQw8tk4V6KmFJJffvaoVp77OF5EIU3TOGd0tB7hJsdT1VLjaGoTY0trqrU_niciZXmcD1YqT92JqlXznbI9b3b7CyYwJQz6tc1Ay_xW528rdsK25MRpnoyXsQ7EcW_UDFt_l4sg-bJ9ifeAPNoIYLxxqUREsVosJBQ=="
         },
         {
-          "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaGOduxnbToiwSEMXh29x0MCR0IGbvnZxxvqKCP-L4RWpqIsUdoDeGcuxbIFrNbrsMj8u9y9ZhOvviRolLaNHqWPkgQ1hU3S0iRV2jccoKBZxbiztHhzxHF314wfxIuHuBgJFtKgyV5ysZL7EEEdQjWOAWw0pEMjjPE5AdxU42bsgGOV_mXKzCnEPzBZGwPhtXO5S2BqBZz3gSXddUsCjJ84g2YZPDNxfxueoNRhd_gm6Kc6-62nPVBtJbOy4HIjVNQp5STw6KRQ8ct4-P"
+          "title": "yenisafak.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgbUvTW21NILc8piKsher0ve3cXkM2mPL8sw4C6ARwWq2_aPo9qR5NyoHDtK0sK5A7tndOzXssTMT09Nw7zlPi0du0f9U23XlAAJJac-NMbrrEQKVd_w0PtomeplQ0Ky98BKn84NMz946vM2VmM0fYgbHTKyU_vTuwojatAjDypWOQ-PT2rV45UhCMBAh7Ci-CXF2IFpDD2iUmomjTvJ3b"
         },
         {
-          "title": "anews.com.tr",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3-Yf1irwiBw-eD4E47ktS9G_5kLJvWhCFpRgKMaiXrY0Q8diWLWqXtScXJuEz0KqiHlfG6FPfECoIQOvugmF4r32UKeMGL4fSKuYBnJx7SdwqHU94_Dm1sf0txUWgnnCb00DWyJfAn8_DgGirmW2JXv8ZEzI3UpeOumKT_h9UxLu2zTZnCo4IdlhDIboZi3sStVb4FgovxYhZSQNodfjAPA=="
+          "title": "rbc.ua",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsxWfuMwid8RqNthCwcjPuBKQxwz2mEnczx8Mmnkd8Qmfk54TvG1ScYfnfCaqtfqsW6MMzEipyXzG1fxvsWSnEpUxbUbUwMtmoTybcRAqWvq_emjDXNf_KmADSls1gz5HZMhiSiMZMqEhMsR8Vp6APQ7-KvxUfwrm49faUAhFoNWF8Wg_yu7ue2xfytBdtgtYnZQ=="
         }
       ]
     },
     {
-      "id": "2026-11-29-technology",
+      "id": "2026-11-30-technology",
       "category": "technology",
       "categoryLabel": "Technology",
-      "headline": "OpenAI Countersues Apple in Escalating AI Hardware Trade Secret Battle",
-      "summary": "OpenAI filed counterclaims against Apple in California federal court, accusing the tech giant of stealing trade secrets through a returning employee and pressuring shared hardware suppliers. The move escalates a legal feud that began when Apple sued OpenAI for allegedly stealing proprietary technology to build AI devices.",
-      "question": "How do you think intense legal battles over trade secrets will affect the development of future consumer tech and AI hardware?",
+      "headline": "Lockheed Martin Launches In-Space Robotic Welding Test to International Space Station",
+      "summary": "On November 29, 2026, Lockheed Martin's JOINS robotic welding payload launched toward the International Space Station aboard a SpaceX Falcon 9 rocket carrying a Northrop Grumman Cygnus XL spacecraft. The NASA-supported mission makes news today by testing robotic metal joining in the vacuum of orbit, aiming to pave the way for building and repairing large space structures and lunar bases.",
+      "question": "How do you think building and repairing structures directly in orbit could change the future of space exploration?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about the legal fight between OpenAI and Apple? It is worth taking a look at how these tech giants are competing over AI hardware.",
-        "energetic": "Check this out—OpenAI just countersued Apple in a massive battle over AI hardware trade secrets! Let's dive in and discuss what this means for the tech world!",
-        "calm": "An interesting legal dispute has unfolded between OpenAI and Apple regarding AI hardware trade secrets. Whenever you are ready, let's discuss your perspective on it.",
-        "direct": "OpenAI just fired back at Apple with a federal countersuit over trade secrets. Take a look at the summary and share your thoughts on the situation."
+        "friendly": "Hey, have you heard about this exciting space launch? A new robot was just sent into orbit to test metal welding in space!",
+        "energetic": "This is amazing news for space tech! A robotic payload is on its way to the space station to try building structures right in orbit!",
+        "calm": "Here is an interesting technology story worth discussing today. Scientists have launched a new payload to test how robots can weld metal in space.",
+        "direct": "A new robotic welding experiment just launched to the International Space Station. Let's discuss what this means for future space construction."
       },
       "sources": [
         {
-          "title": "youtube.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyzVN3vs5IuptL45jQb41JSUKqUXBEUEHseTJ6hMPIN5TFiCMH3Sa6RNqPhxoNxyFL-i6r1at6iUJ5I9ub3sKVAG8i8BDnRqJ31kyhKqQk-A6fshUF5qRKOXfI_Ni0gso="
+          "title": "morningstar.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtGttkFTwipyl7LuvI5i40BmhAHEBtN-NMkVh2c2tYg4nGv4oR76hufHqG8UDX6Wl3fffC_tlr9Hzp8BbiyBQJp0PEvfeW64_xHnSsgVBTyb_nXkRcorGaiVJSO6AOdQVXu1MQC-WLoUpWxTtfi_OybVFKSzreDsF_pQo-t6h6IKNOx7wfoG8o6AGmj-Ibbu3rlBoc3ZybCvB5FMJyqlfyBrQwQGjKSJc40MVepxXoZYf5eg=="
+        },
+        {
+          "title": "investingnews.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdZg1-2PZwh_kl0YlSYkSU94rWmJj5tf4y4XTx8_rXVMQ4rtDb9WOG_X4kLeIfei_lgml6lcejH-VrMnKycVALNZx5kR9hYxEwt57q0jZ_ui_6EIwldHRXZ0wvRZCsLx6dh2cOaC5vPZ5mDek7aSUIyZAm9CrzC-RSZlwxit9ntTfDGWYaepuUC2fne0JYpdee"
+        },
+        {
+          "title": "unite.ai",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXln4snPjERzfmxPdvIZIUKuJITBX9fh1yYKUh0sUFfuRGwlKbcDtmg37OHNY0L4irsyqqxwlB0bUXObzw8rdF9V95YTprtnn_qFgqPi94AdQ08uOLpumLCtfupLl-4_J8q0o53p6adBdfKQiqWsj_BduNyhlRJEX09EBKxAEenX4n7b9kBYZdp7w="
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-sports",
+      "category": "sports",
+      "categoryLabel": "Sports",
+      "headline": "Kimi Antonelli Wins Qatar Grand Prix After Teammate Suffers Pit-Stop Misfortune",
+      "summary": "Newly crowned Formula 1 world champion Kimi Antonelli secured his tenth victory of the season at the Qatar Grand Prix on Sunday. The Mercedes driver inherited the lead after teammate George Russell lost significant time during a pit stop to clear debris from his front wing.",
+      "question": "What factors do you think contribute most to a driver's dominance during a championship season?",
+      "coachLeads": {
+        "friendly": "Hey, did you catch the Formula 1 action over the weekend? It turned out to be quite a dramatic win for Kimi Antonelli in Qatar!",
+        "energetic": "What an incredible race in Qatar! Kimi Antonelli stormed to his tenth victory of the season after a wild turn of events on the track!",
+        "calm": "If you follow international sports, Kimi Antonelli just won the Qatar Grand Prix. It is a solid result worth looking at together.",
+        "direct": "Kimi Antonelli won the Qatar Grand Prix on Sunday to earn his tenth victory of the year. Let's talk about what made this race so decisive."
+      },
+      "sources": [
+        {
+          "title": "theguardian.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsnb5gTWPRp2iVLY3UyzyH4Hci993nJCQTr4nSmYqOUeJnRMJb5y9hWg_tyUCZBxhvoflEgB2ugfRVNDkv6PFlIiuAebHHWAHcv4w89P5eoOM3Eb6AdWY2df99E17YOD3zCPJs7s-NMkWpukcCDKX0_P-bOoa2As1vY_hReaDFy8couQh4mKUWevnvfBcqMugOsrkMrnrD"
         },
         {
           "title": "aljazeera.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkqYhWWqh2Y9sEF6HE63Y6ULhsprHIUy8d3o33wHyv5ZrIHeYiJEHimyLqu0aNz4uiRPRMJbpIH_WrruhZgdHYzFiDwqC2hr7u8BG8cE7B5bMYTtALikdMrDw57ikZ43ZIcUpBSw3ntxF1spirW3zjSA9zz6W8m7luE0BPG4Olp_rBzQyLFz8YC8cq2cdDy2ld9FuUIusLxbC50RR4gmXu2p4="
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOYg14WH-jg3bF9XfWk7QSCg65PxeiMPS4QrFsdemNnnI9z4S3yHoCJKW8nEjVE2Ly14EW82xX403duLDtBD7iW1r_-jf8wqaC1OX7wsrzCo2jJWug1oWTbM1GeOYBXIa3tZBruGcFtjjNRl92bUw1XV6sti5xkvxW3BCuE96W-FcjLPZJoce0mZcDh928SNHq_MythL3DGQWNqOiqzMspsSD83Cfm65yVmU8="
         },
         {
-          "title": "tmcnet.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnO6N1po4VCD0NNwbHx86WDCi2YR0I_HKC6KSX9zvBPnEp5mlTQnPYnngeWARgv1WeJCksO1hVrFNAPFWOsT7M2weymiVhA3lma3x-lp7Y-aPN3mzstj-KzDQH-k27IhkduQgkHiffP89KI7KLMbhu4QFZ2e7K_2JSRokfIiav6RUPqDuetrlP4iOjVzPXNGKIYaiuMeTCU4NqpKbasn3yiw=="
+          "title": "formula1.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1zG186c2VdMCsy3UpqiNOcnCNO_fA2Ge1fVhtNbj7YelNXYA4Ocav7WtinAK63CcPRK9zTgRb_96LAB2Nh6SZuk1ZrLL72Y2pQ60bYzpwdMX79Fw__R09g5k9PVVhpBOuuSII2IK9CPFVayLqfeYlJ7uUcsPg3CJu4AYNgxb6lvlW0JLBqBdYHOR3QbmkiiWAEEWAVSZi_0_cqnYqUftLaulqUhpsfWinokMT3Uzyuj2xI75L7PgYua7uzIo2D5XXg6ADGBXFNxEuEat5yb-y0xuc1O7aAQAqBQ=="
         }
       ]
     },
     {
-      "id": "2026-11-29-sports",
-      "category": "sports",
-      "categoryLabel": "Sports",
-      "headline": "Canada Women's Soccer Team Qualifies for 2027 World Cup and 2028 Olympics With Win Over Panama",
-      "summary": "Canada's women's national soccer team earned a 4-0 quarterfinal win over Panama at the CONCACAF W Championship on Saturday in Texas. The decisive victory officially guaranteed the squad spots in both the 2027 FIFA Women's World Cup in Brazil and the 2028 Los Angeles Olympics.",
-      "question": "What factors do you think are most important for a team trying to stay consistent when preparing for major international tournaments?",
-      "coachLeads": {
-        "friendly": "Hey, did you catch the latest international soccer news? Canada's women's team just clinched spots in two huge global tournaments!",
-        "energetic": "Big news from the pitch! Canada dominated Panama with a 4-0 win to lock in their places at both the World Cup and the Olympics!",
-        "calm": "Canada put on an impressive performance in soccer on Saturday. Their 4-0 victory over Panama secured qualification for the 2027 World Cup and the 2028 Summer Games.",
-        "direct": "Canada defeated Panama 4-0 to qualify for the next World Cup and Olympics. Let's talk about what this means for the team moving forward."
-      },
-      "sources": [
-        {
-          "title": "wsls.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjg_891H9XB-0-eFZqwKjGBmziWXPFPl3RcSA7-2d0WrjWactbm23ecvq9dSecrOkoTai7o0UbNSBYroUvjiAFd15C27Jkn47omYPAdktoKeyYd9gGI2rO6pukW2YU434fL4FRbPIefcixqo-haCHqzSFmlAQfYt9FqN4yCO8nOBtOtlxs-xmlv98IergwsDtn3-cEn54YL2XoNTMYbPo1I-T2W5WQFnwhwrNrxn-6GIn8WkKmL6glZA=="
-        },
-        {
-          "title": "cbc.ca",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDCKNo8JAN3xEOYrvuYDCNsElM-6lyzqtaAB8UqOuIku_YRR4Rv6UzDWsW2DsHV6CeQx5QwIeIqylnLOQah6U9ojG4NKPzBdjp16vNbcJCUD76pybhR7yfkmKg0mNCK3jbRvUtOFJAbmZFxCFyrvGhtEALmdcQdb047bmuB5vQZNoBgeurc4fBY9XrTLzyOaBsjKqSJLe9N5IkuI-V"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-entertainment",
+      "id": "2026-11-30-entertainment",
       "category": "entertainment",
       "categoryLabel": "Entertainment",
-      "headline": "The Hunger Games Prequel 'Sunrise on the Reaping' Tops Holiday Box Office",
-      "summary": "Lionsgate's 'The Hunger Games: Sunrise on the Reaping' led the holiday box office after earning $22.5 million on Black Friday, pushing its domestic total past $200 million. The prequel outperformed rival releases over the Thanksgiving weekend, demonstrating strong audience interest in the long-running film franchise.",
-      "question": "What do you think keeps audiences so interested in returning to dystopian film series like The Hunger Games?",
+      "headline": "'The Hunger Games: Sunrise on the Reaping' Tops Thanksgiving Box Office",
+      "summary": "'The Hunger Games: Sunrise on the Reaping' dominated the U.S. Thanksgiving box office, earning an estimated $83.5 million over the five-day holiday period. The prequel crossed $200 million domestically and topped $400 million globally, outperforming new holiday releases such as 'Focker In-Law' and Disney's animated film 'Hexed.'",
+      "question": "Why do you think prequels to popular movie franchises continue to draw such large audiences to theaters?",
       "coachLeads": {
-        "friendly": "Hey, have you seen the holiday movie numbers yet? The new Hunger Games prequel is having a massive weekend at the box office!",
-        "energetic": "The box office numbers just dropped, and the new Hunger Games movie crossed $200 million domestic over Black Friday! What a massive moment for cinema right now!",
-        "calm": "Box office reports from the holiday weekend show 'Sunrise on the Reaping' holding a strong lead over competing releases. It is an interesting trend to unpack together.",
-        "direct": "'The Hunger Games: Sunrise on the Reaping' dominated the Black Friday box office with a $22.5 million haul. Let me know what you think about its ongoing success."
+        "friendly": "Hey, have you had a chance to check out the holiday box office results yet?",
+        "energetic": "The Thanksgiving movie numbers are in, and the box office results are huge!",
+        "calm": "If you follow film news, the latest Thanksgiving box office report is worth taking a look at.",
+        "direct": "The new Hunger Games prequel easily took the top spot at the holiday box office."
       },
       "sources": [
         {
-          "title": "thewrap.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyr8Y1e7fRZTUTXgUG9M0eAkXyBIOT51dCMet_LUMEWXvoSvTcu-oRvZUaK2OTxIRXxPKiaRgIVaOBdIDDKWI4Yq0PrnLETSTKABE_XEVXJs_Yjz_JSkjCqJxW4_9dZwn9FCIWg1R4uPfD4Aly1jqDlBb-qslB88LM7vVeqXxvzYgsxR9q00ons-HmUEmWwVLai71mlxo9i3zNwreIAAJDE_UMB1ds0RXletLzHMV7b4aaY117vrcOGpXfh1DNnQ=="
-        },
-        {
-          "title": "thenews.com.pk",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERNpmGvvX3JgIyFhAIh24Ftv_UDqWl4WQcDZ6v9Dukk3LHXPbML3gFmPT0-lfvTWu5Hj1F6qEESf4cn_an0JfTzFqQF-BN7TrJ_d2taH1ao6I0zF8IKzIhUzmO54GEUovC01byulFy1L0U3CFB4199Ii6T3z1gQKkiGsocYBHaO_ixG6mPr96T7q86_su-wpY-SYMbra-IqBPi38blFPmS5w=="
+          "title": "Google News: Entertainment",
+          "url": "https://news.google.com/search?q=Entertainment%20top%20news%202026-11-30&hl=en-US&gl=US&ceid=US:en"
         }
       ]
     }
