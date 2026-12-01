@@ -1,112 +1,116 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T02:42:51.590Z",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T09:55:43.840Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-11-30-politics_economy",
+      "id": "2026-12-01-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "Trump Calls Zelenskyy's Ceasefire Proposal 'Progress' as Diplomatic Efforts Intensify",
-      "summary": "Ukrainian President Volodymyr Zelenskyy announced that Kyiv is prepared to accept a ceasefire along the current contact line with Russia as a major diplomatic compromise. U.S. President Donald Trump publicly described the proposal as positive progress, signaling potential alignment between Washington and Kyiv as peace talks gather momentum.",
-      "question": "What impact do you think freezing the current front lines would have on long-term stability in the region?",
+      "headline": "North Korea's Kim Jong Un Arrives in Beijing for First Formal State Visit to China",
+      "summary": "North Korean leader Kim Jong Un arrived in Beijing on December 1, 2026, traveling by armored train for his first official state visit to China. The high-stakes summit with Chinese President Xi Jinping marks a major diplomatic event aimed at expanding economic and strategic cooperation between the two neighboring countries.",
+      "question": "How do you think high-level diplomatic summits like this one impact regional stability and global politics?",
       "coachLeads": {
-        "friendly": "Hey! Have you heard the latest update on the peace talks in Ukraine? It feels like an important moment to chat about.",
-        "energetic": "Big diplomatic news just broke! There's a major proposal on the table that could shift the direction of peace negotiations!",
-        "calm": "There is a notable development in international diplomacy today. Let's take a moment to look at what both leaders are saying.",
-        "direct": "Zelenskyy proposed a front-line ceasefire and Trump called it progress. Let's discuss what this means for global politics."
+        "friendly": "Hey, have you caught the news about Kim Jong Un's visit to Beijing today? It's a fascinating diplomatic development worth chatting about!",
+        "energetic": "Check out this major breaking news on the world stage! Kim Jong Un has just arrived in China for a historic state visit with Xi Jinping!",
+        "calm": "There is a significant event in international diplomacy today. North Korean leader Kim Jong Un has arrived in Beijing for official talks with President Xi Jinping.",
+        "direct": "Kim Jong Un is in Beijing today for his first formal state visit to China. Let's discuss what this summit means for regional geopolitics."
       },
       "sources": [
         {
-          "title": "rferl.org",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFVN1HJkiUvry_QklVKOU_ZQqviQw8tk4V6KmFJJffvaoVp77OF5EIU3TOGd0tB7hJsdT1VLjaGoTY0trqrU_niciZXmcD1YqT92JqlXznbI9b3b7CyYwJQz6tc1Ay_xW528rdsK25MRpnoyXsQ7EcW_UDFt_l4sg-bJ9ifeAPNoIYLxxqUREsVosJBQ=="
+          "title": "kpbs.org",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuMZEH72ze86K8q4kWUdlmov8B6Ew0CqOuDMRmQkOtDN6uVlBJWFiSgj6qtcM_C0jht4H5aeFY6klQmNYWaxzFAKSr8axeInPHu49FrJn7T-T3vTM9TREp9Mhn8VKxrfwfWJDcj4QACwAjB966e0h6G5tv4p5tV8MS46-huiY5_PGcyh4iIVwtx8-BtXx_RhCdBjKyhHqaQQXv93SUyGGPLhZauewXUFBfOTPgB_hv2OEEQjtvHRWfxVzrS7JSVQ=="
         },
         {
-          "title": "yenisafak.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgbUvTW21NILc8piKsher0ve3cXkM2mPL8sw4C6ARwWq2_aPo9qR5NyoHDtK0sK5A7tndOzXssTMT09Nw7zlPi0du0f9U23XlAAJJac-NMbrrEQKVd_w0PtomeplQ0Ky98BKn84NMz946vM2VmM0fYgbHTKyU_vTuwojatAjDypWOQ-PT2rV45UhCMBAh7Ci-CXF2IFpDD2iUmomjTvJ3b"
+          "title": "cnn.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0-681EJ4JnW4f3BgmK51jDJgmrJgHywKo-GHgsrmqjaUFrI3IrRx5zDKJN4w69VmW_lztHDUuxiw6Og_Cid9eNvoR8BONgBaW0DTRviEj7PoEQG47ckU42r8kzLS_zaHvh5Z1Dy5ebqU8vOR0vS5L8xjKJRI53z2Kjt4iBBK12LI="
         },
         {
-          "title": "rbc.ua",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsxWfuMwid8RqNthCwcjPuBKQxwz2mEnczx8Mmnkd8Qmfk54TvG1ScYfnfCaqtfqsW6MMzEipyXzG1fxvsWSnEpUxbUbUwMtmoTybcRAqWvq_emjDXNf_KmADSls1gz5HZMhiSiMZMqEhMsR8Vp6APQ7-KvxUfwrm49faUAhFoNWF8Wg_yu7ue2xfytBdtgtYnZQ=="
+          "title": "channelnewsasia.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE72hClvhR30P-s7BSKz8CffxpzJ7jA88GmkKWbEnhRYAw8ono8GpLUkWLUG-5wmamjL4clCs-8QjLuOmyor5YmK41bKtqMfLUk_9nS1Vcck5pBae2HO96xAuWu8Jeu4olhbheoelnm6mVwGOrqy9AQwDQuV5A6xfNPMUEwa-wFK3CDeV1WpnzHr0UjOyAUPaeZ"
         }
       ]
     },
     {
-      "id": "2026-11-30-technology",
+      "id": "2026-12-01-technology",
       "category": "technology",
       "categoryLabel": "Technology",
-      "headline": "Lockheed Martin Launches In-Space Robotic Welding Test to International Space Station",
-      "summary": "On November 29, 2026, Lockheed Martin's JOINS robotic welding payload launched toward the International Space Station aboard a SpaceX Falcon 9 rocket carrying a Northrop Grumman Cygnus XL spacecraft. The NASA-supported mission makes news today by testing robotic metal joining in the vacuum of orbit, aiming to pave the way for building and repairing large space structures and lunar bases.",
-      "question": "How do you think building and repairing structures directly in orbit could change the future of space exploration?",
+      "headline": "Anthropic Pauses Advanced AI Launches as OpenAI Calls for Safety Limits",
+      "summary": "Artificial intelligence firm Anthropic announced a pause on releasing its next advanced models to strengthen safety protocols and extend testing timelines. OpenAI leadership supported the move by proposing evolving capability limits to ensure humans maintain control over future superintelligent systems.",
+      "question": "Do you think tech companies should slow down AI development to focus on safety, or does that risk holding back innovation?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about this exciting space launch? A new robot was just sent into orbit to test metal welding in space!",
-        "energetic": "This is amazing news for space tech! A robotic payload is on its way to the space station to try building structures right in orbit!",
-        "calm": "Here is an interesting technology story worth discussing today. Scientists have launched a new payload to test how robots can weld metal in space.",
-        "direct": "A new robotic welding experiment just launched to the International Space Station. Let's discuss what this means for future space construction."
+        "friendly": "Hey, have you heard about the big news in tech today? Top AI companies are actually deciding to pause their newest model releases to focus on safety.",
+        "energetic": "This is a massive shift in the tech world! Anthropic and OpenAI are stepping back to establish safety limits on future AI development!",
+        "calm": "There is an important development in AI safety today, as leading labs pause new releases to refine security standards.",
+        "direct": "Anthropic just delayed its upcoming AI model release to prioritize safety, and OpenAI is calling for similar development limits."
       },
       "sources": [
         {
-          "title": "morningstar.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtGttkFTwipyl7LuvI5i40BmhAHEBtN-NMkVh2c2tYg4nGv4oR76hufHqG8UDX6Wl3fffC_tlr9Hzp8BbiyBQJp0PEvfeW64_xHnSsgVBTyb_nXkRcorGaiVJSO6AOdQVXu1MQC-WLoUpWxTtfi_OybVFKSzreDsF_pQo-t6h6IKNOx7wfoG8o6AGmj-Ibbu3rlBoc3ZybCvB5FMJyqlfyBrQwQGjKSJc40MVepxXoZYf5eg=="
+          "title": "cnn.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHunS1usFAt53PTrrHJwfe-ukR1MZs8FwbasNPtBanN4Rn8e_HsSUfCTt-tRhtL63chmG57e29QF4uCN1nPkFEG-E75fOhyzeZMc2zOSaoLWa1g6_NR_nHJwpwbULNdGDKtJ4MIkqynknH2snNGEU96V0oUNBLPa5CXwxU7i8i2pl3uw=="
         },
         {
-          "title": "investingnews.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdZg1-2PZwh_kl0YlSYkSU94rWmJj5tf4y4XTx8_rXVMQ4rtDb9WOG_X4kLeIfei_lgml6lcejH-VrMnKycVALNZx5kR9hYxEwt57q0jZ_ui_6EIwldHRXZ0wvRZCsLx6dh2cOaC5vPZ5mDek7aSUIyZAm9CrzC-RSZlwxit9ntTfDGWYaepuUC2fne0JYpdee"
+          "title": "techcrunch.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0zg1U7BF3Ee1UqiDdDaqIvfZ81vs6OcNkAYj_Fbfy8cQbkKLRNFMz1oJWIBkv3rvfOPMkSUmExdZNzPURm4Xhou2GwZ6ePq27sRTpR3VgNQUQoL6lr5i1572XiPcksyM0gv2YgdcMgLdbtpcIpEnuVCOjtIqVC2p1ajuOzENVU0Rg-2ubJw1hpFKhaCfcLsEfwkY="
         },
         {
-          "title": "unite.ai",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXln4snPjERzfmxPdvIZIUKuJITBX9fh1yYKUh0sUFfuRGwlKbcDtmg37OHNY0L4irsyqqxwlB0bUXObzw8rdF9V95YTprtnn_qFgqPi94AdQ08uOLpumLCtfupLl-4_J8q0o53p6adBdfKQiqWsj_BduNyhlRJEX09EBKxAEenX4n7b9kBYZdp7w="
+          "title": "openai.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBAnHtlCfQVI1BULS2IJ6Fd7DBXKD7b1Zquh-2JbRJPXX5TYr1j1CXSgNwrbQ_RQySbOwdFnQRPDr2B0GUd31UxO8qHTkn5LuhyiCBfUb2S3f1tYtnxaETnOBH13eC_mV8CKpIexmmgW7_Jp7xEX-IsfiDK-7goBXphsA="
         }
       ]
     },
     {
-      "id": "2026-11-30-sports",
+      "id": "2026-12-01-sports",
       "category": "sports",
       "categoryLabel": "Sports",
-      "headline": "Kimi Antonelli Wins Qatar Grand Prix After Teammate Suffers Pit-Stop Misfortune",
-      "summary": "Newly crowned Formula 1 world champion Kimi Antonelli secured his tenth victory of the season at the Qatar Grand Prix on Sunday. The Mercedes driver inherited the lead after teammate George Russell lost significant time during a pit stop to clear debris from his front wing.",
-      "question": "What factors do you think contribute most to a driver's dominance during a championship season?",
+      "headline": "Canadian Prime Minister Criticizes World Aquatics After 2027 World Cup Events Stripped From Host Cities",
+      "summary": "Canadian Prime Minister Mark Carney publicly condemned World Aquatics after the governing body stripped Canada of hosting two 2027 World Cup events. The international sports federation relocated the competitions following Ottawa's policy banning Russian and Belarusian athletes from competing under their national flag.",
+      "question": "Do you think sports governing bodies should relocate international tournaments when host countries impose political restrictions on athletes?",
       "coachLeads": {
-        "friendly": "Hey, did you catch the Formula 1 action over the weekend? It turned out to be quite a dramatic win for Kimi Antonelli in Qatar!",
-        "energetic": "What an incredible race in Qatar! Kimi Antonelli stormed to his tenth victory of the season after a wild turn of events on the track!",
-        "calm": "If you follow international sports, Kimi Antonelli just won the Qatar Grand Prix. It is a solid result worth looking at together.",
-        "direct": "Kimi Antonelli won the Qatar Grand Prix on Sunday to earn his tenth victory of the year. Let's talk about what made this race so decisive."
+        "friendly": "Hey, have you seen this major sports debate making international headlines today? Canada just lost hosting rights for two World Cup events after sticking to its policy on Russian athletes.",
+        "energetic": "This is a massive sports story unfolding right now! Canada got stripped of two 2027 World Cup events, and Prime Minister Mark Carney isn't backing down!",
+        "calm": "There is an important sports news story today about the intersection of international athletics and diplomacy. World Aquatics has pulled two upcoming World Cup events from Canada.",
+        "direct": "World Aquatics just stripped Canada of two 2027 World Cup events over restrictions on Russian athletes, drawing a sharp response from Prime Minister Mark Carney."
       },
       "sources": [
         {
-          "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsnb5gTWPRp2iVLY3UyzyH4Hci993nJCQTr4nSmYqOUeJnRMJb5y9hWg_tyUCZBxhvoflEgB2ugfRVNDkv6PFlIiuAebHHWAHcv4w89P5eoOM3Eb6AdWY2df99E17YOD3zCPJs7s-NMkWpukcCDKX0_P-bOoa2As1vY_hReaDFy8couQh4mKUWevnvfBcqMugOsrkMrnrD"
+          "title": "canadianinquirer.net",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9dAlUngZag6ohT9jkTJDFVluJcXAgQWWtLIHcyPfSjzLmtZ_S1MVGud8akW5rneOPF6ME6ijY6w5FUEwZxQVr1-o2IFEGpyU7R1hpeWXNjhEAMPhYnWZWxTneKfTlce3JFki5xdqXCqgOh5qwRSu7VEiKUXERSCfTcCrsSkfCBoAOakU8cbM-mC02SutHGm12frfW9firShgiIsmFe4jGdyKXGivG_P-8p3l2"
         },
         {
-          "title": "aljazeera.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOYg14WH-jg3bF9XfWk7QSCg65PxeiMPS4QrFsdemNnnI9z4S3yHoCJKW8nEjVE2Ly14EW82xX403duLDtBD7iW1r_-jf8wqaC1OX7wsrzCo2jJWug1oWTbM1GeOYBXIa3tZBruGcFtjjNRl92bUw1XV6sti5xkvxW3BCuE96W-FcjLPZJoce0mZcDh928SNHq_MythL3DGQWNqOiqzMspsSD83Cfm65yVmU8="
+          "title": "apnews.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEr4KtuDqpeaYnsA6xs18dqWLihhRuw6xb8_G2oxyNt0i1tlM-viriItcPFhk7LWsKVjqS15vL0W_KHOEtIaS4jHbJdg8xwioaKKlfa_AL9PZGqR-thDq1voSv9b12LB8iKtoiVljGa_SquXjijDbLuSys1s8erA-MvgBSII8HaEVDLvNNLummOXUzMRxjLuAb5Bv_VZSg="
         },
         {
-          "title": "formula1.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1zG186c2VdMCsy3UpqiNOcnCNO_fA2Ge1fVhtNbj7YelNXYA4Ocav7WtinAK63CcPRK9zTgRb_96LAB2Nh6SZuk1ZrLL72Y2pQ60bYzpwdMX79Fw__R09g5k9PVVhpBOuuSII2IK9CPFVayLqfeYlJ7uUcsPg3CJu4AYNgxb6lvlW0JLBqBdYHOR3QbmkiiWAEEWAVSZi_0_cqnYqUftLaulqUhpsfWinokMT3Uzyuj2xI75L7PgYua7uzIo2D5XXg6ADGBXFNxEuEat5yb-y0xuc1O7aAQAqBQ=="
+          "title": "pbs.org",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-WyP23adyxmJlB-2Zj__IrmYQ8qjbGRdEtmfesMkVeDAfaHSQoVRXX0JXF1eh7kmmg8wpLfkAcAXBradeHFpVU0qI7ORqtTPViMq7ao84YjmZUsSS8bjxvfv0u9GJ480TlPQANr2gxmBZ2f_azb7MCHy43MvP0zFLQqYkoHldEqrcWUoCU6mIrf_CQhdO1xhw8QEcsMcN77CbNey3qdTDhycAyoSPPXuLwGV_sirWXc0qsVwoFw=="
         }
       ]
     },
     {
-      "id": "2026-11-30-entertainment",
+      "id": "2026-12-01-entertainment",
       "category": "entertainment",
       "categoryLabel": "Entertainment",
-      "headline": "'The Hunger Games: Sunrise on the Reaping' Tops Thanksgiving Box Office",
-      "summary": "'The Hunger Games: Sunrise on the Reaping' dominated the U.S. Thanksgiving box office, earning an estimated $83.5 million over the five-day holiday period. The prequel crossed $200 million domestically and topped $400 million globally, outperforming new holiday releases such as 'Focker In-Law' and Disney's animated film 'Hexed.'",
-      "question": "Why do you think prequels to popular movie franchises continue to draw such large audiences to theaters?",
+      "headline": "Paul McGuinness, Longtime Manager of U2, Dies at 75",
+      "summary": "Paul McGuinness, the music executive who managed Irish rock band U2 for 35 years and helped build them into global icons, died in London at age 75 on November 30, 2026. U2's members paid tribute to his artist-first legacy following the announcement, calling his passing an incalculable loss.",
+      "question": "What role do you think a great manager plays in the long-term success of a music group or artist?",
       "coachLeads": {
-        "friendly": "Hey, have you had a chance to check out the holiday box office results yet?",
-        "energetic": "The Thanksgiving movie numbers are in, and the box office results are huge!",
-        "calm": "If you follow film news, the latest Thanksgiving box office report is worth taking a look at.",
-        "direct": "The new Hunger Games prequel easily took the top spot at the holiday box office."
+        "friendly": "Hey, did you see the news about U2's longtime manager, Paul McGuinness? He passed away, and the band shared a really moving tribute to him.",
+        "energetic": "A major piece of music history just unfolded! U2 is mourning the loss of Paul McGuinness, the legendary manager who guided them to global stardom for decades.",
+        "calm": "We have some sad but meaningful news from the music world today. Paul McGuinness, who managed U2 for over three decades, has passed away at age 75.",
+        "direct": "U2's longtime manager Paul McGuinness has died at age 75. Let's talk about the major role he played in shaping one of the biggest bands in history."
       },
       "sources": [
         {
-          "title": "Google News: Entertainment",
-          "url": "https://news.google.com/search?q=Entertainment%20top%20news%202026-11-30&hl=en-US&gl=US&ceid=US:en"
+          "title": "arcamax.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZnCkNHLdBqVBlGQWly8hplm4QqBADZs4edcKVyffWCCIY-8rk5L-CRjLHVD81gQOIY8OSSUpD22znO3dpAVA2VPSpKK1ODiWMIlGB-yAHP9rx5Ty33TF6GOjAKSRttxt6RScvyHzKtcJTWoIp0U7BVzOB8B7YglA="
+        },
+        {
+          "title": "musicbusinessworldwide.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRvH9KjVeakI27Df5QHWDeN4hidX5eiAU_dCOh9g3yE05-081pe7-Oz_4fgFXqNsztL-SpGVRIkvRQ5KOtAunQ8g7VCqrUTeI_-5c4Fcn8vYW-vbXxdnL65MsHpw728el140kd6odQ24av619kxb2Q7n9kVzsxL4kr0yfUCVvOT2LsrJ39BaJvjm1a6DpFCMU_PA=="
         }
       ]
     }
