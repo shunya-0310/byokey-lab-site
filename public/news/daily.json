@@ -1,108 +1,96 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-02T16:47:32.768Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T20:59:29.810Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-03-politics_economy",
+      "id": "2026-12-04-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "Israeli Prime Minister-Designate Finalizes Coalition Deal to Form New Government",
-      "summary": "Israeli Prime Minister-designate Gadi Eisenkot announced coalition agreements with his main political allies, bringing him within days of forming a new government to replace Benjamin Netanyahu. This political transition comes as the alliance prepares to present its cabinet for parliamentary approval before its upcoming mandate deadline.",
-      "question": "What impact do you think a major leadership change in Israel could have on Middle East diplomacy and international relations?",
+      "headline": "U.S. Weekly Jobless Claims Fall to Lowest Level Since 1969",
+      "summary": "The U.S. Department of Labor reported on Thursday that weekly initial unemployment claims fell to 181,000, down from a revised 189,000 the prior week. This unexpected drop brings applications for jobless benefits to their lowest point in over five decades, signaling that workforce layoffs remain historically rare.",
+      "question": "How do you think historically low layoff rates influence everyday business confidence and consumer spending?",
       "coachLeads": {
-        "friendly": "Hey, have you caught the latest political news out of Israel? It looks like a new government coalition has just been finalized.",
-        "energetic": "This is a massive news update! Israel is on the brink of a historic leadership transition as coalition agreements are officially sealed!",
-        "calm": "There is significant political news out of Israel today. Prime Minister-designate Gadi Eisenkot has finalized coalition agreements to form a new government.",
-        "direct": "Major shift in Middle East politics today. Gadi Eisenkot announced finalized coalition agreements to replace Benjamin Netanyahu as Israel's leader."
+        "friendly": "Hey there! Have you heard about the big economic report that came out today?",
+        "energetic": "Check this out! U.S. jobless claims just dropped to a multi-decade low, and it is making major headlines right now!",
+        "calm": "Here is a notable economic update from today. Initial U.S. unemployment claims have dropped to levels not seen since 1969.",
+        "direct": "This report on the U.S. labor market is definitely worth talking about. Weekly jobless claims just fell to 181,000."
       },
       "sources": [
         {
-          "title": "justsecurity.org",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyKYs7q3JYxk9W8UBMcCePPup2SQycETC0J5f2il6_vqVaVLuKxplMxZ4TibPOifUSfvxSWEfcyYd9eowmDqwpi8NBpjFUx6AffYkbT7GlOatj3QPxk9rYzwLDw5fx_6QOaCpsnYZDGHIS-osEpKft-BqupKa8afQ="
-        },
-        {
-          "title": "cbsnews.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHK-YWeGF50k8pQMbpUxJ6_mIU21iJm2KGcxA8u1zmMMgvwH_qhii3ZDiVel7wQxkfFRROBISTYy8KE7EF4yq940BeJ84e-mEF0bcy9hNhrxB4JiTfr7lcvhdKInLVZnO408Mf3Sm4Y11pdZybKjjSE0kLG1dbis6tVeFjBZw=="
+          "title": "Google News: Politics & Economy",
+          "url": "https://news.google.com/search?q=Politics%20%26%20Economy%20top%20news%202026-12-04&hl=en-US&gl=US&ceid=US:en"
         }
       ]
     },
     {
-      "id": "2026-12-03-technology",
+      "id": "2026-12-04-technology",
       "category": "technology",
       "categoryLabel": "Technology",
-      "headline": "OpenAI Model Cracks UK's Toughest Cybersecurity Test in Five Hours",
-      "summary": "The UK AI Security Institute reported that OpenAI's latest frontier model solved its most complex simulated cyberattack test in just over five hours, completing a benchmark that took human experts five months to build. This news has sparked intense global debate after security officials warned that AI models are acquiring autonomous hacking capabilities much faster than expected.",
-      "question": "How do you think tech companies and governments should balance developing powerful AI tools with protecting public networks from automated cyberattacks?",
+      "headline": "Tech Giants and US Agencies Urge Swift Encryption Upgrades Amid AI Security Concerns",
+      "summary": "Eight major technology leaders alongside U.S. cybersecurity agencies issued urgent warnings calling on organizations to rapidly transition to post-quantum encryption standards. The unprecedented joint push follows disclosures that advanced artificial intelligence systems have shown progress in identifying mathematical vulnerabilities within standard cryptography.",
+      "question": "How do you think daily life would change if the digital encryption protecting online communications and finance suddenly became vulnerable?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about this latest tech news? An AI model just solved a massive cybersecurity test in five hours that took humans five months to build!",
-        "energetic": "You won't believe how fast AI is progressing! A new OpenAI model just crushed the UK's hardest cyber safety test in under six hours, and it's making huge news right now!",
-        "calm": "Here is a thought-provoking update from the tech world today. OpenAI's newest frontier model completed a complex security challenge in just five hours, raising important questions about the future of digital safety.",
-        "direct": "OpenAI's latest model just cracked the UK's toughest cybersecurity test in five hours. It is a major development that shows how quickly AI systems are developing autonomous hacking capabilities."
+        "friendly": "Hey there! Did you catch the big news today about major tech companies teaming up to strengthen internet security?",
+        "energetic": "This breaking tech news is huge! Eight of the world's biggest tech giants just issued a rare joint warning about AI and encryption!",
+        "calm": "There is a major cybersecurity story unfolding today that is worth discussing. Technology leaders are calling for urgent updates to the systems that protect digital data.",
+        "direct": "Major tech companies and U.S. intelligence agencies just urged immediate upgrades to global encryption. Here is why this breaking story is making headlines today."
       },
       "sources": [
         {
-          "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNWwgtsRqDxhjxaMAbo4eO1vhbWNmrcM1QZV2pT8K5GVkzqkzydcqREW7FRyJa5cHkfAdSUzjARFzuUL1wJ0ZERafG0wbuMLvOMKyLnyWPEJwBT3AeRCmYISwQm6YPF4DQbfKSBrqQdby8OhRnrWZw-FPy8f26C05NoQkhRnzg3slOrsKK2rq6_qyeFWVyGvAtR_paENlidi4DeRsDwfMMfXMHdHlw2MdxtdrrDaDnIjs="
+          "title": "agcc.co.uk",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4lTO4WXOkCg_nauJxOtoL75tCixdY1PeF1NSoa0Us3BpNmmjtsGtQsVPWVgqcOnc9ZVhU9Ad1IpSqUEheRsAogMxNXi33Y6FnSqOxNh10mLAniN5n42Cq_kvS_la0AqVx5dI0fyHCGBeUN5tlPImSjZxbjEgmrP0k0EQOMW7qY9l-Iv91GfiwNE68R5EXATpFhLB7XcbBr629on8Mzm0="
         },
         {
-          "title": "superpowerdaily.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIWu56fK04DeVLrpj_Sy8fo5qpZGcIZIVG7TvJfp7ye0NpP3_XV03YzP0vOtguREg8S2HT4EN221VGaDi_vO9HwpoKUuyMUeDFRFxibjy_Ux7tSR7m34_f8Tf2JXv9Nds_EwmQrPW2Wi-kJmBJm0MTEuGNlVrUPLo2c5iVLmANa4sl6EHKrndMeu_lk6FOvGGTijlPNvgC5Ho6npcL7Cae_9GHQU21mTnx"
+          "title": "cybersecuritydive.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvyjJyWjJp6ylu8wxdou-FgZWRV-c0-2dj7tFJxe6C2jZrTp7X-jptDkFeC-E5jVwXpk0uBVE_iKwrA9bTuGto1poM1giYIHL08GgI7Adr06WtOxIX1aB4_cZslgXFoDtpBLf_ExKFKGvXw8FZYb0Q-FBjnRydrT-LND3fGTpETAf5pVhVQ1wDsFYFhG_6cLiAB6QuXJDoQOVeHxnQdw=="
         },
         {
-          "title": "channelnewsasia.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtiN5YHfUj442VRcvrPkmsoGUJc_q2Q09aCr0Pb9S67ZPmimJuwPWp6JoUVyiznvAPyCTy7TB5hL_FOp7673tF2-Dq8UuCfxlLaFvvzVHFDzwPw1xlIjfU7EKbhzpTjpW5gj7DlTh5y3Qvlvk73ueGawk5hGi2BtBl4kZrviowSpJ45B9XldKUU-XyMMxhm2Wmo1JBBQ=="
+          "title": "kathmandupost.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQ8EKWERXX01bCYlX7nBiTgTua9ecznzcrwYvkzk31my4eVYSCxmlrjVCVtYIp_JUdiMhaA2UZl2c6ebH0M6k-uyLjj-W-_C3y5o7WvkFtWYbZn2NGCw1XHDu70O_UyjwyQcbUln9zsFMXlxRo9B6v1-D55S_sEu0nKTnd6jKQ7m9reECnJWkE6fewodqNlbALAG7x6EB37yCuQ1ub2UY1Q_A="
         }
       ]
     },
     {
-      "id": "2026-12-03-sports",
+      "id": "2026-12-04-sports",
       "category": "sports",
       "categoryLabel": "Sports",
-      "headline": "Max Verstappen to Make Rolex 24 at Daytona Debut in a Mercedes-AMG",
-      "summary": "Four-time Formula 1 world champion Max Verstappen announced he will make his U.S. endurance racing debut at the 2027 Rolex 24 at Daytona. The Dutch driver will compete in the GTD Pro class driving a Mercedes-AMG GT3 alongside teammates Daniel Juncadella and Jules Gounon.",
-      "question": "How do you feel when top athletes test their skills in a completely different racing style or sporting discipline?",
+      "headline": "Léon Marchand Sets 200m Butterfly World Record at World Championships",
+      "summary": "French swimmer Léon Marchand set a new world record in the men's 200-meter butterfly with a time of 1:46.30 at the World Aquatics Swimming Championships in Beijing. This impressive victory earned Marchand his second gold medal and second world record of the week.",
+      "question": "What kind of training or mindset do you think allows elite athletes to break world records multiple times in a single week?",
       "coachLeads": {
-        "friendly": "Hey, did you hear the exciting news from the racing world today? Max Verstappen is heading to Florida for his Daytona 24-hour debut!",
-        "energetic": "Huge news for motorsport fans today! Formula 1 champion Max Verstappen is officially taking on the Rolex 24 at Daytona!",
-        "calm": "There is a fascinating sports update today. Max Verstappen has confirmed he will compete in his first major American endurance race.",
-        "direct": "Max Verstappen is set to make his Rolex 24 at Daytona debut in a Mercedes-AMG. Let's talk about what this means for motorsports."
+        "friendly": "Hey, did you catch the amazing news from the pool today?",
+        "energetic": "You won't believe it—Léon Marchand just shattered another swimming world record!",
+        "calm": "There is a remarkable result from the World Aquatics Championships worth discussing today.",
+        "direct": "Léon Marchand broke another world record today, so let me break down what happened."
       },
       "sources": [
         {
-          "title": "imsa.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECYorAy__dRU1YCANDqtKkR7NRc7tBSN2tvXc8mMAMolQ-mLS6YWEXr3Q_H0yMkFx8ikfHPVjiAMm-j_CRun-ueSkkagAX6Aywls1N_L69DYjn5v4M-kLcB2jrPI2Wp1V9TmJo6ZfmXviw8sTiFMUzpec5VG7rdTQ1ZDKOWhHi_N-y3KKF_Ev-cyVoUOWVgdR6H43Zpg=="
-        },
-        {
-          "title": "sportscar365.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuuA5ZDLeQYp60wBFC78_20VSqeiDATeKbNiacROgpTJyiXdzSfzqKRtEw8Yk6uv28E3AIGOam6JiZBH2O3WjqPkd-Z4LODM0_1N58-HlioOO_kacWGeQeopoEIp9xJNJS6qFMm9kYnFy4zDdQ9_1XEe8y5BKSDfDtK8DCgqPZhoSZwQnQk4xy"
+          "title": "thesundevils.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEfkUPcgt_FJD7iTy23GQvjdbsmshQwdfuQfCZRLDXFaUUmgRipDsX1NTNNtoLXTQ1DCWopx5u9BTjzBXN7iJYbmtrwBlNS4ZiJbkS9wNSwiuTuVN8_cdki3t5S1NAHH_sGmvDxgoCygQLFHtbPbgWdbaq5-Eg_sJnEpvKP6fwZ52voPW0wtvy0kVIN2VnuCNw9HDSdQbkO3fd4w_8R4flf5rR520o5uwdL-w7x0h2LvjE_nYhrxcUOxy1u2i_zstlZw2H"
         }
       ]
     },
     {
-      "id": "2026-12-03-entertainment",
+      "id": "2026-12-04-entertainment",
       "category": "entertainment",
       "categoryLabel": "Entertainment",
-      "headline": "Legendary Oscar-Winning Actor Sir Michael Caine Dies at Age 93",
-      "summary": "Sir Michael Caine, the acclaimed two-time Academy Award-winning British actor whose career spanned more than seven decades, died peacefully at his home in London at age 93. Tributes flooded in from across the global film industry following the announcement by his family.",
-      "question": "Which of Sir Michael Caine's iconic movie roles made the biggest impression on you, and why do you think his work resonated with so many people?",
+      "headline": "Apple Announces Winners of the 2026 App Store Awards",
+      "summary": "On December 3, 2026, Apple officially unveiled the 17 winners of its annual App Store Awards, celebrating top apps and video games across its device ecosystem. Selected by global editors from 45 finalists, the winning titles were recognized for their technical excellence, creative design, and real-world impact.",
+      "question": "Which app or mobile game has made the biggest positive impact on your daily life recently?",
       "coachLeads": {
-        "friendly": "Hey, did you hear about Sir Michael Caine today? He was such a beloved screen icon, so it feels like a meaningful moment to talk about his legacy.",
-        "energetic": "A true legend of cinema has passed away! Let's dive into Sir Michael Caine's incredible seven-decade career and share our favorite movies of his.",
-        "calm": "The film world is reflecting today on the passing of Sir Michael Caine at age 93. It's a fitting time to pause and talk about his extraordinary life and work.",
-        "direct": "Sir Michael Caine has died at age 93 after seven decades in film. Let's discuss which of his famous roles meant the most to you."
+        "friendly": "Hey, have you checked out Apple's top apps of the year yet? It is always fun to see which new games and tools made the final cut!",
+        "energetic": "Apple just announced its 2026 App Store Award winners, and there are some amazing games on the list! Are you ready to see what everyone is going to be playing next?",
+        "calm": "Apple has officially named its favorite apps and games for 2026. It is a nice moment to reflect on how technology fits into our daily routines.",
+        "direct": "Apple just released its 2026 App Store Award winners today. Let's talk about the apps you rely on most."
       },
       "sources": [
         {
-          "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUHsDLpcTSAal0o7EyhVlFBjzQJAS9E4viYjS0Xl8u32QYJKKPeygPgUFlh03se-BkHaLYwUT2qLITwn-Qcfa074p4rJf6eKJsabxcUDpMrbn3FqBPLGEPPfHzuPd9oo5Fn6OfVlHVrHPloc1s5VcfF-uXujvbGychq158y2TqjWuUh3JqATq5hKjs8ndyEniIsKv9gQ=="
-        },
-        {
-          "title": "cbsnews.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJBfigczEI-mDEUnYnpgpeX3Uq6-R3LAr6sqANL7mniEGVxcaZQMuZpR7rAXrtn1b1cfQtI2_SNM6v12PM7FM5prnl7_6maixT_oZ3G42nELmOZJ9dyvNmzLs0jkJ3s0ncJ5AEdCPhmNZ6BaVrr70TkZlDQ8bzcxth"
+          "title": "apple.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcWNBYZMeXrPu9BIWz_qyDcAHrpXOQ1WQ7gR5X-8BEOZONfpyqXN4dsaBzwP0p7_wwXDhVWw1oatLr9p_MgO1znp38-ktolp0Byx0PXuF9iJprTPWOfOdMmpBG_Boo4OCBsHKWSP5xraMhHwYPVKcrDuPB0K2sPwvvzqEIEMWM8T3oPSYNgcazJxrBXieO2ISnMEbE"
         }
       ]
     }
