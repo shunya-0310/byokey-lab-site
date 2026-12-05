@@ -1,120 +1,108 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T10:39:37.205Z",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T02:54:52.055Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-04-politics_economy",
+      "id": "2026-12-05-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "Philippine Vice President Sara Duterte Testifies in Senate Impeachment Trial",
-      "summary": "Philippine Vice President Sara Duterte took the witness stand in her Senate impeachment trial on Friday to address allegations of undisclosed wealth and asset declaration discrepancies. Her direct testimony marks a pivotal moment in the nation's political landscape, escalating the high-stakes battle between the country's dominant political families.",
-      "question": "What impact do you think high-profile political trials have on public trust and national stability?",
+      "headline": "Former US National Security Advisor John Bolton Sentenced to Six Months in Prison",
+      "summary": "Former U.S. National Security Advisor John Bolton was sentenced on Friday to six months in federal prison and fined over $2 million after pleading guilty to unlawfully retaining and transmitting classified national defense information. Federal prosecutors revealed he shared diary-style notes containing top-secret government details with family members via unsecure email, marking a rare criminal sentencing of a top foreign policy official under the Espionage Act.",
+      "question": "What standard of legal accountability do you think high-ranking government officials should be held to when handling classified secrets?",
       "coachLeads": {
-        "friendly": "Hey, have you been following the news out of the Philippines today? It's a really big political story that is drawing global attention.",
-        "energetic": "You've got to hear about this major courtroom drama happening right now! The Vice President of the Philippines just took the stand in her own impeachment trial.",
-        "calm": "There is a major political story unfolding today in Southeast Asia. Let's take a look at why this Vice President's testimony is making international headlines.",
-        "direct": "Philippine Vice President Sara Duterte testified at her impeachment trial today. Let's go over the key facts and what it means for the region."
+        "friendly": "Hey, have you heard about the sentencing of former U.S. National Security Advisor John Bolton? It's a really interesting story about government secrets and accountability that's worth talking about.",
+        "energetic": "Check this out—a former top U.S. national security official was just sentenced to prison in a major classified documents case! There's a lot to unpack here, so let's dive right in!",
+        "calm": "A significant legal case involving U.S. national security officials concluded today with the sentencing of John Bolton. Take a moment to look over the details, and we can discuss your thoughts whenever you're ready.",
+        "direct": "Former U.S. National Security Advisor John Bolton has been sentenced to six months in prison for mishandling classified information. Let me know what you think about this ruling."
       },
       "sources": [
         {
-          "title": "news.cn",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8REbf2Mcz9HzEfqCSB0sR0CQ4rTU-Cavuetfi2J-RDko_RYNHokPYgByjA7fy7lp5T0rXbcn5KGHwOkw__9zQcQvsW8CbKNd86OlRIT4oGA6MlTQiDFq_2hgg_oQ7jlCH_Hv5FgrI7mDanK1Dp4IUoT_Rp6HGVh91relYnJXd5V2ZCXw4NOU4Ygg="
+          "title": "youtube.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHTodF3-sjMc5zcRHA0c5aD5aXCyRCOz6XC118_Vi9QnjlwIGW-ZYmMAFYFRy00HY_qs4CkO-VDmqlaxwnz205QYT_oPljYmn6-T5ZeJQoSKNl8Pjd63qZuuS9e7vGp-0="
         },
         {
-          "title": "wsls.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8ydeqTepf6MdTOWqFfu9hA-yoFMOLXDmp4Uydb5q3GOk7wH6HWZ_B5QGJEno__I7mY4arCmt3oUL1sYrY-9rqojJh3Onv3jI0pJ8FlY3Fxz5neJemcNBdoII8tYItTQwKkxvhvIcdB1YZSqwQITNMsseWRq2WBLBLwk6O-NHMa7UF6ure6ZCscRt_dIw2JmfDM7pKQkvW_TkcQ_lbk1S47d53AhF_xcKXfHXKUY-W8igJm_i4egddLBnwa4vJrckQJ0aqWPc="
-        },
-        {
-          "title": "abs-cbn.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUomQ9W1MxImWDaQ46S3H1WAfa_HdpLHvMMWkiC1MhaizhbVkY92Lo9h1VG1pJgp0y45Wmp815CkUc_utmuxdRnZhNBXKtRv6o8hs2ZBCy89vVm_gN3K-sEVYaXomF3_DZT7gwWA8s66LLdVl35OrrxzT0D0BDij7AQfqoKv2wXt8TrG6FD9GeMlHq_vQzpj5FbOJjyoeKUH5rawJtJ0M_ej8="
+          "title": "justice.gov",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQsEYrcrMD21BQPwWOOQFTFk3OtTh5E--8d_OLzOwx8NYexLUeWzXJnlehb8171ctg6oxAwf6k-Fv-V_0lgHFYtsy3XwjaiTHszbf5o72s02HU4dfqsuVr8NDQr-G7r6VP1mtw_6YeClOaTYfjqc3R9_oKsb17IDXdBUYxx4Xelm_E2bynba-lPc7DiTqPn4D5bcN2o1EsP_DcHpq2fvZcSZftqHU4pa_G4A=="
         }
       ]
     },
     {
-      "id": "2026-12-04-technology",
+      "id": "2026-12-05-technology",
       "category": "technology",
       "categoryLabel": "Technology",
-      "headline": "Tech Giants and NSA Issue Urgent Warning Over AI Threat to Encryption",
-      "summary": "A coalition of major technology companies, including OpenAI, Anthropic, Google, and Microsoft, alongside the U.S. National Security Agency, issued an urgent joint advisory calling for an immediate global transition to post-quantum encryption standards. The unprecedented warning follows disclosures that recent mathematical breakthroughs by frontier artificial intelligence models pose a significant threat to classical cryptographic systems safeguarding sensitive digital data.",
-      "question": "How do you think rapid developments in artificial intelligence will change the way we protect our personal data online?",
+      "headline": "TSMC Breaks Ground on Fifth Arizona Chip Factory with $100 Billion Expansion",
+      "summary": "On December 4, 2026, Taiwan Semiconductor Manufacturing Company broke ground on its fifth fabrication plant in Phoenix, Arizona, pledging an additional $100 billion for U.S. semiconductor expansion. Major tech executives, including Apple CEO Tim Cook, attended the ceremony to highlight the ongoing effort to boost domestic manufacturing for advanced AI and computer hardware.",
+      "question": "How important do you think it is for countries to manufacture critical technologies like microchips locally rather than relying on global supply chains?",
       "coachLeads": {
-        "friendly": "Hey, did you catch the big news about major tech companies calling for urgent cybersecurity updates? It's a really interesting topic to talk about today!",
-        "energetic": "Check this out! Top AI leaders and security agencies just issued a major joint warning that's making headlines worldwide!",
-        "calm": "A significant development in digital security emerged today as tech leaders urged a global shift toward stronger encryption. Take a moment to review the facts, and we can discuss your thoughts.",
-        "direct": "Major tech firms and the NSA are pushing for immediate encryption upgrades due to recent AI breakthroughs. Here is what you need to know."
+        "friendly": "Hey, have you heard about the massive new chip factory groundbreaking in Arizona?",
+        "energetic": "This is huge tech news! TSMC just broke ground on a fifth Arizona plant and pledged another $100 billion for advanced chips!",
+        "calm": "TSMC has broken ground on its fifth semiconductor factory in Phoenix, expanding U.S. chip production.",
+        "direct": "TSMC is committing another $100 billion to build advanced computer chips in Arizona, breaking ground on its fifth facility."
       },
       "sources": [
         {
-          "title": "insurancejournal.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGumEC8zB5KaL8y92b1dKDvGEkMXuC-koLwKINzvVASc5qbdJy_QGMXbJC6BN_JQleBBusdcaKTBqJUg8QQHUi3SOPCA_saoIY5S3TY6CHwhnfRZS4-YijW3bcIokYaweIzrpi3fqCvI5u_Y521SBQueS1v4cgmNeeWLQ=="
+          "title": "foxbusiness.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGU6AtPWXEH4XWDFYVuXEnj6kRQMxYyVEvkP_D4A9UXnSTQ6UsAwjJjAbsMVUilQ92XaIDCOuDjh2x98cEx8xAahYf7RcDhEUlAFgLOb2_tmS3p537vYKPKf2qnUPyPuS0s1flJeHcK2YuEwBIOILQROGJhg4veZStLUVQLUuXqPOEYqXxMVYb4tBp_9mMxQUgIRJSpmel2UTbXxQMdV6GXdHKvslDtD2FyB7EMDuGmr037wQhFOoC78A_UUx6JqWo="
         },
         {
-          "title": "aiweekly.co",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF88KSVTwhz_j5wDQNFLzZztAgJKSA7S64JUB2E0RGnz6bBZZyIp1HhoMasisk0fiSsHnkR9t-Q9OthtUG7wOmzZUkEIfIwyRJ6eosRMDzfGXprkAHKuremS6seY_vP4eoD28jIom0ivVOK"
+          "title": "neoteo.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0qQXS27MSO5w1lf-vcQYqTx0VEwyHV4-dRPr5pua6kuNU1goomQcVsrbzTboWGBAgn0POyKZ6X7_5kmdkYDecqinq8ieZLimDh1MaNiOZp1QQ6P29t6cWClz70SxAbpm8H-q5tasui5oGaUVnlR_bkyTGdeRWHp6cBCnL4L_Q2dmawpmdWh4zzAwd8A56tBNROzo="
         },
         {
-          "title": "fortune.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGluq0eyhuDJNya1n9EmJ_Hs1R2rSZ7bMLMMDPiTKJP6EGlqb8PZm5qseXNuIEKl6lCI5V71K5z8KfRvIyvJ9ZcBlDPx9lcHqKWP8c3TKoddQ-5fxlvaPGxZn9j_bjr8DohCUjpo4QsxmGNwiaG3BR3AFfVQNPG_--qZRVtLCC5fUBcY9iI5vIn-GtAlaWjtVkzQVlWDbl2pObVL5BHg3dIwg6OmsDTqoTbfmro-_iyejjMNgwg5nKE-o1qwDw93IQwmiOg_1uNsfxfPrO4W-oHJ_UIgmQRUkUXtgon5yKgs0mWSuPcYvI="
+          "title": "emergent.sh",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1_rq86UXNt-X84J4jWI76pgpuWbee4R-Tzsxkm8Ia84DcGaT1YquRW6gi9yenNprY0C21aVQfahALam5gSSrJth6NJ6BN-fyipBdminhAjXxq420vFM6P7vPrY-JB0jdhxdgln_ekveIzmJbBBmsevaYqNGwtpDTlW6I="
         }
       ]
     },
     {
-      "id": "2026-12-04-sports",
+      "id": "2026-12-05-sports",
       "category": "sports",
       "categoryLabel": "Sports",
-      "headline": "Lucas Bergvall Rescues Tottenham in 1-1 Premier League Draw Against Fulham",
-      "summary": "Substitute Lucas Bergvall scored a second-half equalizer to help Tottenham Hotspur salvage a 1-1 draw against Fulham in the Premier League on Thursday. Fulham had taken an early lead through Rodrigo Muniz, forcing Spurs to fight back at home to secure a single point.",
-      "question": "What adjustments do you think Tottenham needs to make to turn hard-fought draws into wins?",
+      "headline": "Swimmers Break Five World Records on Day Four of Short-Course World Championships",
+      "summary": "Athletes competing at the World Aquatics Swimming Championships in Beijing set five world records on Friday, bringing the tournament's overall tally to 23 world records in four days. Highlights included the United States men's 4x200-meter freestyle relay team breaking the global mark and France's Léon Marchand setting an individual 200-meter freestyle world record in the same race.",
+      "question": "What factors do you think contribute most to athletes breaking multiple world records during a single championship event?",
       "coachLeads": {
-        "friendly": "Hey, did you catch the Premier League match yesterday? Tottenham managed to rescue a point against Fulham thanks to a second-half sub!",
-        "energetic": "What a clutch impact off the bench! Lucas Bergvall scored a huge equalizer to pull Tottenham back into the game!",
-        "calm": "Tottenham settled for a 1-1 draw against Fulham on Thursday after falling behind early. It is an interesting result that highlights their ongoing effort to build momentum.",
-        "direct": "Tottenham fought back for a 1-1 draw against Fulham on Thursday. Let's talk about what this result means for their season."
+        "friendly": "Hey, have you heard about the incredible swimming results out of Beijing? Athletes are breaking world records left and right!",
+        "energetic": "You won't believe how fast these swimmers are going! Five more world records tumbled in just one day at the world championships!",
+        "calm": "There is some remarkable news from the pool in Beijing worth catching up on. Swimmers have set 23 world records across four days of competition.",
+        "direct": "Five world records fell on day four of the short-course swimming world championships in Beijing. Here is what you need to know about these historic performances."
       },
       "sources": [
         {
           "title": "wsls.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0sCuVs0-nzYTqItJiCeWYBrzl_RPnVjcYC9sDByD0Gpf1-84UjKCA6iPP4655s3Zd8DLGiHP2K4f0f8X3CxsznZtvE-Rrk-C9O_t8NfrlA34SZvajxfbQ6EchM4hpsIgVU6A-MNR4yLwGcqh3H_QdoFWZUoIolU16r8DTSt2XuRMhPDZmYG9QBNZHeOAcuT_ilvcRDdZnspS_ca7Are2IcgaMBfQN3zik1WRz-xJ7UP4cW916qw=="
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHoS1lcJMs0td9rx1QuYtHtvhM_0uFKjaMM-f6EgYgMUiSCYLCMHABGstn0qH0h7nJhbInmTlX64-cswtyCMxZnXpBDSZNNAE2oMm7tveE7DGPxLNLqK1-hTxCipPKDvzYtmDe8L06tkZR914rXXvOgbNiSUcFZ3BG5W7ysi3IFyqn49d5ty4oGnc3ZZFhOBlXTk6oyEJqXNwpdoD5QNz6jtjJT8_aFn7dUmUTUiODZgz2"
         },
         {
-          "title": "dave.sport",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0K4KmHCxIABW-eVshSipPBLCGqeSleTvcZt7LDWftqvtRbUZ32Pfi2jkKyBE9zpbe22Rb3qx89fsfG-afZKh8eS8kd20gdn9k9MdEMGev_k2Itl-rT80fwNiffnMP2XVM9fdoAC5nNnXlfAGCNPZELF1smF7CcQ=="
-        },
-        {
-          "title": "nbcsports.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2GynrEhBGZ9NSPTvqAHAeL5mYRJz77_4hJo6hSt6d1VUfaRS60E4fSwDrXSLweiJRz8nTB-E0RUrYecz_gPG8hTxtl1FUwtoPwIY3LJb0bVHSdis4rYeMc8MpGIcKUD3S7zoecsrPZ94vEWWkoAZsyKVHKXn273Om28pQI25WswU0j4y5L9jrfMU7BWZXkXOnkqqOXE9HNBN5USNnmlRo85okmAQsFPjOsofcGdvmFA=="
+          "title": "clickondetroit.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3cApP0BlEYB4SzeW_azjAf5CYUZNdrKiGmbCRMwOXyWYBIz23IGlwA3a4DvEgQtJ5GQRs_Vcnkzif6dXLb_TSb7HzkTbSY-0pZDN9QIRYTgww4S6xsPUFzbLiHCysnJ4BUXsaRdc2LQgGbzpmRQi5bqYOpCjyMpOtc26XJ0kSJa-4GswqJIjl3CdHupupBpJid8VRje4OUnMmNkkEt9IX0aPWlvP5uFvJBjz1_5SI8JAJJMWTGaui2R8-vu8="
         }
       ]
     },
     {
-      "id": "2026-12-04-entertainment",
+      "id": "2026-12-05-entertainment",
       "category": "entertainment",
       "categoryLabel": "Entertainment",
-      "headline": "American Film Institute Reveals Top 10 Movies and TV Shows of 2026",
-      "summary": "The American Film Institute officially announced its annual list of the top ten motion pictures and television series of 2026. Major titles such as \"Dune: Part Three,\" \"The Odyssey,\" \"Hacks,\" and \"The Pitt\" earned top honors, marking a key milestone as Hollywood's major awards season kicks into high gear.",
-      "question": "Which movie or television show released this past year do you think deserves top recognition, and why?",
+      "headline": "Christopher Nolan's 'The Odyssey' Sets Critics Choice Record With 19 Nominations",
+      "summary": "On December 4, 2026, the Critics Choice Association announced its nominations for the 32nd annual Critics Choice Awards. Director Christopher Nolan's upcoming film 'The Odyssey' made history by earning 19 nominations, surpassing the previous record of 18 held by 'Barbie'.",
+      "question": "What film or television show do you think deserves the most awards this year, and why?",
       "coachLeads": {
-        "friendly": "Hey, have you seen the new list of top movies and TV shows from the American Film Institute? It's always fun to check out which titles made the cut!",
-        "energetic": "Hollywood's awards season is officially heating up with the new AFI top ten list! Let me know if any of your favorite movies or shows made it!",
-        "calm": "The American Film Institute just shared its annual picks for the best films and shows of the year. Take a moment to look over the choices when you're ready.",
-        "direct": "The American Film Institute released its top ten movies and TV shows of the year. Let's discuss which ones you've watched or want to see."
+        "friendly": "Hey, have you heard about the latest movie award news? A major upcoming film just broke an all-time record!",
+        "energetic": "You won't believe the huge announcement out of Hollywood today! A record-breaking number of nominations was just handed out to one film!",
+        "calm": "Awards season officially kicked off today. It looks like Christopher Nolan's newest project is already making film history.",
+        "direct": "The Critics Choice nominations are out, and 'The Odyssey' broke the all-time record. Here is what you need to know."
       },
       "sources": [
         {
-          "title": "mynewsla.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoweJw-bFG_uV1wgfOPSu3L0H407x7m4CGwe8mQWyCbYpfiTag4Q1zkzyKOHw7945-IxR3RrvDiL1zYuMW0GazWNFCTtgATANHlsFOqAPxSrSuVL6cYgMbVib_O7a4g3-c_clVUX3PdYfBpHHwtEv54ELjHrljB-8wLyL1KofE1vxovXG4LQjc"
-        },
-        {
-          "title": "thewrap.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXU5SnyTL1QuBrN0yKxpY3xq8C4KGptyKH3Tiu56jqo3Hox07DcRHIt9GlWbEKVJ0VjOGyjnQKgperUjOnDNPzCzu5vScfeUeahUm0yYRgA-E5olBSIDxvnWZwFUhZimtFwAZMtJDKCQnqsCzNY6HTxUcYAs3TZSb9njg8RlLl9AI4zXzMK0Ryl6CTumEcu7txCoLLfDc6Lg=="
+          "title": "nbcpalmsprings.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcpZQDsA1G7wF_gTu-5ewLIFnY_DADnnUgQKCue3l1BLvFPHT4KBWYYPik4rtEdA9Szcu405jzQR-gUc0iaXY2tBfW1y_qDmoqUQCDfIUMlnZs6c0amyi2VPmPV1H7kbz2Z2pVd0KyLYHuQM9zJCL9rNzjAtFVxFFUt70nMp_LUDPXA7nNirtN15ONd5z2zIjqoabqI4iXlBQxJyLPnjSep0PRAWQUpqr5bVoelmpwgSM8vqTDMmfZrp05sIqKXjRbmpbrLjA1WoyhiyrHJgl4c91uKKBMiviZ9VFABYrXSrM="
         },
         {
           "title": "rottentomatoes.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpuMjRKeAT-z7nzL5cqGGlc9lKsVe-39J0EOhQY7U7Q5QKHvXWDvGv95O6xxMBtfLEDO10v3UBROx2M3gdiGsSmUZLB6cItKr4L8RTEYxJiP4WSuVVcEHzBSwbe3IjZelsYp7ZHMdSNdKgq6UGqSK3au1Tww=="
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFR_ixKQQWTSIe6bl65cAkcBvFLaqyhCMfsXZlYdiUquh1pdfbJuvwpP7wtu30OBPTBQUBwcM2zX61jcCRQ8t_64rD64j90rP4lSZmpeF4R7-KofqzbPCtJnxxQN9xMIByO3jp0nH2T1Fjnp4430J4sv1Xt41K3RzXuvaOAmzCcZEnDjQ=="
         }
       ]
     }
