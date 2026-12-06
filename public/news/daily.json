@@ -1,108 +1,112 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T02:54:52.055Z",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T02:20:41.892Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-05-politics_economy",
+      "id": "2026-12-06-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "Former US National Security Advisor John Bolton Sentenced to Six Months in Prison",
-      "summary": "Former U.S. National Security Advisor John Bolton was sentenced on Friday to six months in federal prison and fined over $2 million after pleading guilty to unlawfully retaining and transmitting classified national defense information. Federal prosecutors revealed he shared diary-style notes containing top-secret government details with family members via unsecure email, marking a rare criminal sentencing of a top foreign policy official under the Espionage Act.",
-      "question": "What standard of legal accountability do you think high-ranking government officials should be held to when handling classified secrets?",
+      "headline": "Unexpected U.S. Job Losses Raise Concerns Over Economic Momentum",
+      "summary": "The United States unexpectedly lost 6,000 jobs in November, contrasting sharply with forecasts that predicted continued employment growth. This surprising slowdown and downward revisions to previous months' figures have raised fresh questions about economic strength ahead of the Federal Reserve's final policy meeting of the year.",
+      "question": "How do unexpected economic reports like job market data affect your confidence in the overall direction of the economy?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about the sentencing of former U.S. National Security Advisor John Bolton? It's a really interesting story about government secrets and accountability that's worth talking about.",
-        "energetic": "Check this out—a former top U.S. national security official was just sentenced to prison in a major classified documents case! There's a lot to unpack here, so let's dive right in!",
-        "calm": "A significant legal case involving U.S. national security officials concluded today with the sentencing of John Bolton. Take a moment to look over the details, and we can discuss your thoughts whenever you're ready.",
-        "direct": "Former U.S. National Security Advisor John Bolton has been sentenced to six months in prison for mishandling classified information. Let me know what you think about this ruling."
+        "friendly": "Hey, have you heard about the latest economic numbers? The U.S. job market took a sudden shift, and people are paying close attention to what happens next.",
+        "energetic": "Check this out! The newest U.S. employment report just dropped, and the numbers completely caught market watchers off guard!",
+        "calm": "There is a notable development in global economic news today. Unexpected U.S. employment data could influence upcoming decision-making for central bankers.",
+        "direct": "The U.S. economy lost 6,000 jobs last month, defying growth predictions. Let's break down why this report is making headlines today."
       },
       "sources": [
         {
-          "title": "youtube.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHTodF3-sjMc5zcRHA0c5aD5aXCyRCOz6XC118_Vi9QnjlwIGW-ZYmMAFYFRy00HY_qs4CkO-VDmqlaxwnz205QYT_oPljYmn6-T5ZeJQoSKNl8Pjd63qZuuS9e7vGp-0="
+          "title": "fortune.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmmBHBVXClboy2pRwMIgM_xWzlksm_gwxS29iSUvo1S1RYaVTTvwzb6sVlKuduOd-uATHitFftU9mU21rjH8_l_p-8Y7OVviBwb0FU3Mort10Do7F7RbHVuW1taW1BtDe2lvpZ8urQTh7XSw13uoD8kSeM0Lko5p1C0D_LIZ2NPZT1qc8B76SjkdOxW4y2A-vtft7vYSq9rdibHaLyqvie3XHTZ3A-HmAdA11K5bWkyA=="
         },
         {
-          "title": "justice.gov",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQsEYrcrMD21BQPwWOOQFTFk3OtTh5E--8d_OLzOwx8NYexLUeWzXJnlehb8171ctg6oxAwf6k-Fv-V_0lgHFYtsy3XwjaiTHszbf5o72s02HU4dfqsuVr8NDQr-G7r6VP1mtw_6YeClOaTYfjqc3R9_oKsb17IDXdBUYxx4Xelm_E2bynba-lPc7DiTqPn4D5bcN2o1EsP_DcHpq2fvZcSZftqHU4pa_G4A=="
+          "title": "apnews.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUYr9Zj2KjJLKt-z6LyOzWNl4B4Hj5bD2HhHfVyBEbXSgQlzGfL9ojTipyfVGH9aRTvo60CrInUnRJzG7WGorC0QLRH-YNueLtZGycQ5qV1QmM2dWu8r916C5ClDxjuqox0XtTp3NoZol6d3hhFsiPEwmfX0wSD26KNWgp14FYiphL0QHRe76hod5STn7yiRiI2PjLUJKXWQaUNqOXiJUIKnz_jGOzQw38hZE="
+        },
+        {
+          "title": "theguardian.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMuE9J3t6H4YhSTZamDOLEJJXLKBg3O_foI8lrWIjNhuB7J4W41dTznD2KrpEzG_4_IQ9C6klC5ibQbm8RJxcZO3TilpKZQl2tMhxd6tGa5bw3hBKng_S3WGwkOvk2bUJdTuG5krBiNqBy1CpBM_fxSQezd6ibwE5DwXMW5A67d-vdrVY="
         }
       ]
     },
     {
-      "id": "2026-12-05-technology",
+      "id": "2026-12-06-technology",
       "category": "technology",
       "categoryLabel": "Technology",
-      "headline": "TSMC Breaks Ground on Fifth Arizona Chip Factory with $100 Billion Expansion",
-      "summary": "On December 4, 2026, Taiwan Semiconductor Manufacturing Company broke ground on its fifth fabrication plant in Phoenix, Arizona, pledging an additional $100 billion for U.S. semiconductor expansion. Major tech executives, including Apple CEO Tim Cook, attended the ceremony to highlight the ongoing effort to boost domestic manufacturing for advanced AI and computer hardware.",
-      "question": "How important do you think it is for countries to manufacture critical technologies like microchips locally rather than relying on global supply chains?",
+      "headline": "UK Intelligence Chief Warns of 'Catastrophic' AI Risks and Calls for Global Safety Agreement",
+      "summary": "Speaking at the Doha Forum on Saturday, Britain's MI6 chief Blaise Metreweli warned that rapid advances in artificial intelligence pose catastrophic risks to cybersecurity and critical global infrastructure. Her high-profile address urged international leaders to forge a global agreement on safe AI development as the UK prepares for its upcoming G20 presidency.",
+      "question": "What measures do you think governments and tech companies should prioritize to ensure artificial intelligence remains safe for global security?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about the massive new chip factory groundbreaking in Arizona?",
-        "energetic": "This is huge tech news! TSMC just broke ground on a fifth Arizona plant and pledged another $100 billion for advanced chips!",
-        "calm": "TSMC has broken ground on its fifth semiconductor factory in Phoenix, expanding U.S. chip production.",
-        "direct": "TSMC is committing another $100 billion to build advanced computer chips in Arizona, breaking ground on its fifth facility."
+        "friendly": "Hey! Have you heard about the speech Britain's spy chief just gave regarding AI risks? It's a really interesting conversation topic.",
+        "energetic": "Check this out—the head of MI6 just delivered a major warning about artificial intelligence and cybersecurity at a global summit! This is definitely worth talking about today.",
+        "calm": "Britain's intelligence chief recently highlighted growing security risks surrounding rapid AI development. It raises some important questions about how we govern new technology.",
+        "direct": "The head of MI6 warned today that rapid AI advances pose serious global security risks. Let's discuss what this means for international safety and tech regulation."
       },
       "sources": [
         {
-          "title": "foxbusiness.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGU6AtPWXEH4XWDFYVuXEnj6kRQMxYyVEvkP_D4A9UXnSTQ6UsAwjJjAbsMVUilQ92XaIDCOuDjh2x98cEx8xAahYf7RcDhEUlAFgLOb2_tmS3p537vYKPKf2qnUPyPuS0s1flJeHcK2YuEwBIOILQROGJhg4veZStLUVQLUuXqPOEYqXxMVYb4tBp_9mMxQUgIRJSpmel2UTbXxQMdV6GXdHKvslDtD2FyB7EMDuGmr037wQhFOoC78A_UUx6JqWo="
+          "title": "cbsnews.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFB_ur0vqWTK25K4qPcrGk49-3a8ko9tlPDwgc-MxmcnWU8aE3HaymvWlLeSPmJFtPMTy-uUDR1BGY1RlU1rs2S69ATmDPgH_kGH5-aSKQDGFMHPKhcIGldOQd1El_fF_otZv1M_TjT87FV1jJTIBATzdqISVtAWFFaRlFQMlQ="
         },
-        {
-          "title": "neoteo.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0qQXS27MSO5w1lf-vcQYqTx0VEwyHV4-dRPr5pua6kuNU1goomQcVsrbzTboWGBAgn0POyKZ6X7_5kmdkYDecqinq8ieZLimDh1MaNiOZp1QQ6P29t6cWClz70SxAbpm8H-q5tasui5oGaUVnlR_bkyTGdeRWHp6cBCnL4L_Q2dmawpmdWh4zzAwd8A56tBNROzo="
-        },
-        {
-          "title": "emergent.sh",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1_rq86UXNt-X84J4jWI76pgpuWbee4R-Tzsxkm8Ia84DcGaT1YquRW6gi9yenNprY0C21aVQfahALam5gSSrJth6NJ6BN-fyipBdminhAjXxq420vFM6P7vPrY-JB0jdhxdgln_ekveIzmJbBBmsevaYqNGwtpDTlW6I="
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-sports",
-      "category": "sports",
-      "categoryLabel": "Sports",
-      "headline": "Swimmers Break Five World Records on Day Four of Short-Course World Championships",
-      "summary": "Athletes competing at the World Aquatics Swimming Championships in Beijing set five world records on Friday, bringing the tournament's overall tally to 23 world records in four days. Highlights included the United States men's 4x200-meter freestyle relay team breaking the global mark and France's Léon Marchand setting an individual 200-meter freestyle world record in the same race.",
-      "question": "What factors do you think contribute most to athletes breaking multiple world records during a single championship event?",
-      "coachLeads": {
-        "friendly": "Hey, have you heard about the incredible swimming results out of Beijing? Athletes are breaking world records left and right!",
-        "energetic": "You won't believe how fast these swimmers are going! Five more world records tumbled in just one day at the world championships!",
-        "calm": "There is some remarkable news from the pool in Beijing worth catching up on. Swimmers have set 23 world records across four days of competition.",
-        "direct": "Five world records fell on day four of the short-course swimming world championships in Beijing. Here is what you need to know about these historic performances."
-      },
-      "sources": [
         {
           "title": "wsls.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHoS1lcJMs0td9rx1QuYtHtvhM_0uFKjaMM-f6EgYgMUiSCYLCMHABGstn0qH0h7nJhbInmTlX64-cswtyCMxZnXpBDSZNNAE2oMm7tveE7DGPxLNLqK1-hTxCipPKDvzYtmDe8L06tkZR914rXXvOgbNiSUcFZ3BG5W7ysi3IFyqn49d5ty4oGnc3ZZFhOBlXTk6oyEJqXNwpdoD5QNz6jtjJT8_aFn7dUmUTUiODZgz2"
-        },
-        {
-          "title": "clickondetroit.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3cApP0BlEYB4SzeW_azjAf5CYUZNdrKiGmbCRMwOXyWYBIz23IGlwA3a4DvEgQtJ5GQRs_Vcnkzif6dXLb_TSb7HzkTbSY-0pZDN9QIRYTgww4S6xsPUFzbLiHCysnJ4BUXsaRdc2LQgGbzpmRQi5bqYOpCjyMpOtc26XJ0kSJa-4GswqJIjl3CdHupupBpJid8VRje4OUnMmNkkEt9IX0aPWlvP5uFvJBjz1_5SI8JAJJMWTGaui2R8-vu8="
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0rtGvgbm3hpeR58GFNmqkGTXnieZFy-b_k1wHAtCyavbA8zXeJTDR_nFK2wsi2GKlQGscjGZd6hy4rullVVBcgrHLYp1KYjfzOQoTip9tmSTSd8ajnWwJ2-HL3_NpEzONA071nxk8T0iNjeLRbzQR_u9pmUVkr5q9uteq-KA30_11h-__t4yCSdWFKfoPL5TDvxKkJHVWODub6pxttg=="
         }
       ]
     },
     {
-      "id": "2026-12-05-entertainment",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "headline": "Christopher Nolan's 'The Odyssey' Sets Critics Choice Record With 19 Nominations",
-      "summary": "On December 4, 2026, the Critics Choice Association announced its nominations for the 32nd annual Critics Choice Awards. Director Christopher Nolan's upcoming film 'The Odyssey' made history by earning 19 nominations, surpassing the previous record of 18 held by 'Barbie'.",
-      "question": "What film or television show do you think deserves the most awards this year, and why?",
+      "id": "2026-12-06-sports",
+      "category": "sports",
+      "categoryLabel": "Sports",
+      "headline": "Georgia Defeats Texas 34-17 to Secure Third Consecutive SEC Championship",
+      "summary": "On Saturday, the top-ranked Georgia Bulldogs defeated the Texas Longhorns 34-17 at Mercedes-Benz Stadium to capture their third straight SEC title. The championship victory secures Georgia's position as the top seed in the upcoming College Football Playoff.",
+      "question": "What key factors do you think enable a sports team to maintain dominance across multiple consecutive seasons?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about the latest movie award news? A major upcoming film just broke an all-time record!",
-        "energetic": "You won't believe the huge announcement out of Hollywood today! A record-breaking number of nominations was just handed out to one film!",
-        "calm": "Awards season officially kicked off today. It looks like Christopher Nolan's newest project is already making film history.",
-        "direct": "The Critics Choice nominations are out, and 'The Odyssey' broke the all-time record. Here is what you need to know."
+        "friendly": "Hey, did you happen to watch the big SEC championship game yesterday?",
+        "energetic": "Georgia just pulled off another incredible win to lock down their third straight SEC title!",
+        "calm": "Georgia continued its disciplined run on Saturday by earning another conference championship.",
+        "direct": "Georgia defeated Texas 34-17 to capture its third consecutive SEC championship."
       },
       "sources": [
         {
-          "title": "nbcpalmsprings.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcpZQDsA1G7wF_gTu-5ewLIFnY_DADnnUgQKCue3l1BLvFPHT4KBWYYPik4rtEdA9Szcu405jzQR-gUc0iaXY2tBfW1y_qDmoqUQCDfIUMlnZs6c0amyi2VPmPV1H7kbz2Z2pVd0KyLYHuQM9zJCL9rNzjAtFVxFFUt70nMp_LUDPXA7nNirtN15ONd5z2zIjqoabqI4iXlBQxJyLPnjSep0PRAWQUpqr5bVoelmpwgSM8vqTDMmfZrp05sIqKXjRbmpbrLjA1WoyhiyrHJgl4c91uKKBMiviZ9VFABYrXSrM="
+          "title": "georgiadogs.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQqfP0ti_NI1YPGhX0EJ0J7Ikh9zcYupTKqU5jRGVsiIcz_pHdxcLdQ0WrSuPlFGEcjlH_q87B6mPR97QAk-CPXhMA0PTMT-yPQBzeCc9vdJxCAfhYDy87H9cNc3-10R6cti-iYg-badeGvMAfNN2yodAYh19eRqSOyJKsEsVvSrk="
         },
         {
-          "title": "rottentomatoes.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFR_ixKQQWTSIe6bl65cAkcBvFLaqyhCMfsXZlYdiUquh1pdfbJuvwpP7wtu30OBPTBQUBwcM2zX61jcCRQ8t_64rD64j90rP4lSZmpeF4R7-KofqzbPCtJnxxQN9xMIByO3jp0nH2T1Fjnp4430J4sv1Xt41K3RzXuvaOAmzCcZEnDjQ=="
+          "title": "cbssports.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0prNXeJdhuxcI_TcA_0QXjUZqhuVIBC78pO9oY-PgaTIb8bNdnfT3d_nGLD69yqrC6kH8LYS77n6SXsNQry0V0cdPuUbNEgfBxvoWIOoTKtJcjLExCA5mRbn25G1POcCSvvS5reG4YJr6P35rXToTyVvyWZXxsVRFC1qeIApA2Ha6RMLtHO8YdU7xxsuunIICRcE9EzsRtAeFzfKQUKUJyhN1FEzz"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-entertainment",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "headline": "Actress Marlyne Barrett, Star of 'Chicago Med' and 'The Wire,' Dies at 48",
+      "summary": "Marlyne Barrett, best known for playing charge nurse Maggie Lockwood on NBC's 'Chicago Med,' died on December 5 at age 48 following a brief illness. NBC and Wolf Entertainment confirmed her passing and paid tribute to her decade-long legacy on the medical drama.",
+      "question": "What is a television show or role by an actor that left a lasting impression on you?",
+      "coachLeads": {
+        "friendly": "Hey! Have you heard the sad news about actress Marlyne Barrett today? She brought so much warmth to her roles on television, and fans are paying tribute to her work.",
+        "energetic": "Hey there! Have you seen the breaking story about 'Chicago Med' star Marlyne Barrett? People everywhere are celebrating her iconic television performances today!",
+        "calm": "Hello. You might have seen that 'Chicago Med' actress Marlyne Barrett has passed away at age 48. Her memorable contributions to television are definitely worth talking about.",
+        "direct": "Actress Marlyne Barrett, known for 'Chicago Med' and 'The Wire,' has died at age 48. Let me know if you would like to discuss her career and TV legacy."
+      },
+      "sources": [
+        {
+          "title": "latimes.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfuxsB_zSC2CuQBGjovWxR3kDlID-k1eijrxwLGXBHCnF8zYONqlHmWKHf5g_5GzlVhARTy7onZlfLNgSySSDluUWJlWUnmEHqhS8sA5RDkMxxS0yIDHYNBYIu90J3UCCkezp9TLDiuxh1UT3h_w51-qptuXhDvZXu_fsuHR_TtjzXbFQTXHqPkCwg3aYH8T_Sj7i90OJ1nGD49yHgI1-btEfBSbRI-oTO"
+        },
+        {
+          "title": "reddit.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_3GDoTtIBjG6GBAdXocSMea21n7bv5vrax_GqxIgvjYwoziEcHqYActm7C-A203_KJ_4bFMIXvD0d8MK9n5W2mUqi4C86UdJiL07hJkAvwXKuz4qIqaLvXuqbUjNcqBDzANF8CZ0rPtn5wk3Xfwardd_tr7eRj5AjzA1H_AFTV1If3tiyfQouQ2SMp_q1022SZht-T3PE36WWEQ=="
+        },
+        {
+          "title": "fox5ny.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjBQJR8jN9ZfS50dz_awJ1Mp0LnngoOT3aX6_22Ihi_D4-CnxuEQWkORr3Ztr6iWS2FpC0s5vsy9_6acWvWS89N9IcQIasWCey0XmVQKn3RgF2l9AKQzyLyY_9cawOWNEZyKtciApURcpGh9eqgPzzvVmsIBLrvRXdD7T5wYqB1xZnLeafLQ=="
         }
       ]
     }
