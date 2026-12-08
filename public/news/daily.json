@@ -1,108 +1,112 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T02:33:18.952Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T07:06:45.687Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-07-politics_economy",
+      "id": "2026-12-08-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "Gadi Eisenkot Announces Emergency Coalition to Unseat Netanyahu in Israel",
-      "summary": "Former military chief Gadi Eisenkot informed Israel's president on December 6 that he had secured enough opposition support to form a new emergency government. The announcement paves the way for a parliamentary vote this week that could end Benjamin Netanyahu's record tenure as prime minister.",
-      "question": "Do you think changing national leadership during a time of crisis brings fresh solutions or creates more uncertainty?",
+      "headline": "Two Years After Assad's Fall, New Reports Highlight Syria's Ongoing Humanitarian Crisis",
+      "summary": "Marking two years since the end of the Assad regime, new international aid reports released on December 8 show that nearly sixteen million Syrians still urgently require humanitarian assistance. Although international sanctions have eased and regional diplomatic ties have expanded, severe funding shortfalls and destroyed infrastructure leave half of surveyed families struggling to afford basic food and heating.",
+      "question": "What measures do you think the global community should prioritize when helping countries rebuild after major political transitions?",
       "coachLeads": {
-        "friendly": "Hey! Have you heard about the major political shake-up happening in Israel right now?",
-        "energetic": "This is a massive story! Israel's opposition just announced they have enough votes to form a new government and unseat Netanyahu!",
-        "calm": "There is a significant political development unfolding today as Israel's opposition leaders announce a new coalition.",
-        "direct": "Israel is on the brink of a leadership change after opposition parties agreed on an emergency government to replace Prime Minister Netanyahu."
+        "friendly": "Hey, have you caught the latest updates on Syria's recovery efforts? It is a really important story worth discussing today.",
+        "energetic": "Check this out! New global reports were just published marking two years since Syria's historic political transition.",
+        "calm": "Two years after Syria's political shift, new reports released today examine the country's ongoing economic and humanitarian challenges. It is a thoughtful topic to reflect on.",
+        "direct": "International reports released today show Syria still faces major economic shortages two years after Assad's fall. Let's talk about what this means for global aid efforts."
       },
       "sources": [
         {
-          "title": "Google News: Politics & Economy",
-          "url": "https://news.google.com/search?q=Politics%20%26%20Economy%20top%20news%202026-12-07&hl=en-US&gl=US&ceid=US:en"
+          "title": "care.org",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGxDpkKjcynl38Y6NkomHDLecMHa262sySMHHj6Ujs2vVFZRRTIUFyH3Cl_g0mCCLJyexiZ_HPuwyPaBiyCD0xx0ZWUt0WXFxuyRKaZibu2OepZVpCTkOCnpJIZ7JgfRKrcFVB5VNousxq9SWcMZVZthQbZ2p2yl0n4SH1jimDQ2KhOfiECuPELQ9cAnXVvtfbf9uJhwTV_RdeF92yK4yqCC-msnmATWdUjYXw-jF6Ow0obfxkSTyo3n-GYLf2ew=="
+        },
+        {
+          "title": "alarabiya.net",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9xuMz_ylTx9RLIof2IM_a2f64y8LF8kJcRst_yBY8XPG3ykLJVoM5jVleB6UtPosxQFK4L1O3WKCJjnOLpFx6ZTYp_Mi7NeYfLVLVtIGFPdXRhJ8K5TmdKy4Tt0Ns-i4D2L3cYaaP5rV3PGcfz0jlPl6mCnhBtxHMr-NZY8wl8Cmy00HpABk4bmLuFk3lEZp0e8ogMaBSfPSElik8LAjPahxBIrkEY81AsaVn7Nwd2FPzg2o="
+        },
+        {
+          "title": "rescue.org",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGvD9cJ_ZwRiXDY_m0dFcRIkpXxCjXbp0g30sTYM6EZj7U9ecJY4fHO9pK4LEo7mkFfih3MLZYkJm6TPVRSdOz_f-_ziRnn8exe3gP1Nc9Pe0Ss7ye_sMiTBhZmL3kHbA5G1DRZbF3Bx5yhxlaQLkvzy2PlpWh8LnEGalicc1V283lW93WnWERIBYAGG1LsXCG_q4ezrb2"
         }
       ]
     },
     {
-      "id": "2026-12-07-technology",
+      "id": "2026-12-08-technology",
       "category": "technology",
       "categoryLabel": "Technology",
-      "headline": "AI Models Uncover Flaws in Standard Internet Encryption",
-      "summary": "Researchers at OpenAI and Anthropic revealed that unreleased artificial intelligence models identified underlying mathematical weaknesses in standard internet cryptography. The discovery has prompted major tech companies and U.S. security agencies to push for an accelerated migration to post-quantum encryption standards by 2027.",
-      "question": "How do you feel about artificial intelligence being capable of discovering fundamental cybersecurity vulnerabilities before humans do?",
+      "headline": "Scientists Restore Blood-Brain Barrier in Mice Using Lab-Grown Human Stem Cells",
+      "summary": "Researchers from the University of Southern California have successfully created brain support cells called pericytes from human stem cells and transplanted them into mice. Published in Nature Neuroscience on December 7, 2026, the study demonstrated that these lab-grown cells can help repair the blood-brain barrier and protect neurons, opening potential new pathways for treating conditions like Alzheimer's disease and stroke.",
+      "question": "How do you think stem cell therapies might shape the future of healthcare and disease treatment?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about this latest tech news? Top AI models just spotted mathematical weaknesses in the encryption that protects internet communications.",
-        "energetic": "This is major news! AI models just uncovered mathematical flaws in standard internet encryption, and top tech companies are rushing to upgrade global security!",
-        "calm": "Here is an important new cybersecurity story worth discussing. Advanced AI models recently found mathematical flaws in standard encryption, leading tech leaders to call for faster security upgrades.",
-        "direct": "OpenAI and Anthropic announced that their AI models discovered mathematical flaws in standard internet encryption. This finding is forcing major tech firms to accelerate their switch to next-generation security."
+        "friendly": "Hey, have you heard about this exciting medical discovery? It could change how we treat complex brain conditions.",
+        "energetic": "Check this out! Scientists just made a huge breakthrough in repairing brain tissue using stem cells!",
+        "calm": "This is a quiet yet significant scientific milestone. It offers an encouraging outlook on treating neurodegenerative diseases.",
+        "direct": "Take a look at this newly published medical study. It details how lab-grown stem cells were used to restore brain function."
       },
       "sources": [
         {
-          "title": "anthropic.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsBPwLBhzWbU6NM3_0cz8LDGsp5UGwEL-x7kiafMcetWtDR2vWovpxUPrIHTj-JiNuS6TbOO9H9EFTiK-J2bNtXnsip-iTGOIjAwA713BobbYhH47gaWSHJ4XuYJPh1Ou87-6PaLpzE4oeLWd8_j9Dww=="
-        },
-        {
-          "title": "cryptobriefing.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0Z5YPFMWuhwAaBK8kVDQ_NLkxdHX2jUA_H0fCy8YECCbeg6awcScZU8stawQYFsvUOagCCNww9qlSdgY3ET2yMQ4ZP7sLVhq83CIqAKm2YzEdh_-BxQS_JR3j8uI7IAX-ztKcXgQcckr9Ab5ymHp70QqnN7NkN3RGfJqFUt5Gqeo="
-        },
-        {
-          "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEr6S-f6oRdMJhCJFx1_cz0vlmQV0WQd9Ba9hEwbiJXsI9mstEx_iJUYEPvBMX3DeR0Shvqu_3oZfET93z3W33ZVngd08-t9nncUGuPSuwcWC-mXZLfLcdR7_DcR6uQwEZygldUSiL6GOPum3bCWukRF7UH1h_G0Aqj8iASlLtohD6zqyUW_Hw_KA7Q7g=="
+          "title": "eurekalert.org",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGr5f2D7S4-QjUNoR4VdQTp2FLGh-zDS9Y8wue--QpFPfiPE6pSEahljDfgUFDttxdKV5mKxjnHLCLqcstxoVvA3tkM-WKYVqZK7UGBsy-Al7BhfBUu0kfYIOmIWmldGhFd2Q7GrGI="
         }
       ]
     },
     {
-      "id": "2026-12-07-sports",
+      "id": "2026-12-08-sports",
       "category": "sports",
       "categoryLabel": "Sports",
-      "headline": "Max Verstappen Claims Dramatic Victory in 2026 Abu Dhabi Grand Prix Finale",
-      "summary": "Red Bull driver Max Verstappen won the season-ending Abu Dhabi Grand Prix on Sunday, December 6, after making a late overtake on McLaren's Oscar Piastri on the penultimate lap. The victory marked a record sixth win for Verstappen at the Yas Marina Circuit as the 2026 Formula One Championship officially concluded.",
-      "question": "What do you think makes a season-ending championship race so exciting for sports fans?",
+      "headline": "Max Verstappen Wins Dramatic 2026 Abu Dhabi Grand Prix",
+      "summary": "Max Verstappen passed Oscar Piastri on the penultimate lap to claim a thrilling victory at the season-ending 2026 Abu Dhabi Grand Prix. The win marked Verstappen's fifth victory of the season and set a record with his sixth career triumph at the Yas Marina circuit.",
+      "question": "What do you think makes a late-race overtake so thrilling for sports fans to watch?",
       "coachLeads": {
-        "friendly": "Hey, did you catch the final Formula One race of the season in Abu Dhabi? Max Verstappen made an incredible pass near the very end to steal the victory!",
-        "energetic": "What an unbelievable finish to the Formula One season! Max Verstappen snatched victory on the penultimate lap in Abu Dhabi!",
-        "calm": "Formula One wrapped up its season over the weekend with a notable win by Max Verstappen in Abu Dhabi. He managed to secure the victory in the closing moments of the race.",
-        "direct": "Max Verstappen won the season-ending Abu Dhabi Grand Prix with a late overtake on Oscar Piastri. Let's talk about this dramatic finale."
+        "friendly": "Hey there! Did you catch the dramatic final race of the Formula 1 season over the weekend?",
+        "energetic": "What an incredible finish! Max Verstappen pulled off a shocking pass right before the final lap to take the win in Abu Dhabi!",
+        "calm": "The Formula 1 season just wrapped up with a very intense race in Abu Dhabi. It is a compelling result worth talking about.",
+        "direct": "Max Verstappen won the Abu Dhabi Grand Prix with a late overtake. Let us dive into what made this finish so memorable."
       },
       "sources": [
         {
           "title": "formula1.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwAvtBCDjFKLKM6CCvpwbk3Un8UHUD-zEAUX5jUV9jxk2ItLuh4NU-WKCCcgTGT1hzZeoMGv1b3RbSIWxDMteMz7081OzkHUKUHoHaESSXSs5FqyjwbqtqJ1upR6zy2s3T2m1JqYoZY12v1XocfFOSx8jpxRMNpnUtRtPjasQxTnPwM12t8eahcLs7WaZCzsJmT_7jN2E_1a7c8K7ru4iYTC4IS9w3DRcawZQ2ek_79BdmQNpg8g7SbnHYYPkPQVhw2MKlgA5GmnXD6PLtbgESOwQ9-Mb0Yyk6_j_l"
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5zXezvMahER4xcW_z537DtoWx7dxzvJEDL9kjPmP7Q7PgnGNHvGVQtg8tgLKfYWdhXHIF9asJXAnBc6V4zqwFIU4Tq7F-8kWvsfmUHSU4veqMoX_JSCm9jcTJvw6i8JxVmj8sGB9S_qiPutulyuoaSHL9Dko53Cn5ZNxAOT_FSzYSyc02M8Z-KrjPtVFyeifuQKaxVZ2FDwmlgyJ2lBfjHisZfenCiAHc0aX5676F_XCGmGkB9-fTKC6vquhyi3m2Yi9_"
+        },
+        {
+          "title": "fia.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpdQcPIkTa9vnHK2lAwwi4naCoE2SCMJbr77GYCrClKOXd49Gn7dGxbsryA_S9NtFOliZYYEJIEyWzD0mgxaRlmaE50RdiYgaN_vzV0L6YQkpvIW3z2yzqAm29XDzOANJuvW2hFHM3Wnb-lb0pQrEHStHM3iWwyhEJzl-caRoF2fhhctZVUGQPrNc3bibuaqWO92bqcA=="
         },
         {
           "title": "wikipedia.org",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyWF-1EzO5tLTxcIH1u0yCvlU0c-13NKdq4xiu-Wa7-_VSMIusDiFBJrueNV8Hhw54PqXOadW0M4fOqnGMHQ_M9C4qtncDy5jOulpDjzAYCg-ivmIPQCdVAq6iqv3s-TJAEtJXhjet09eMe1zZ"
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbP5BLsl0AfkVBEEO9NcGNMn8rfHwEpuFiVjG0MnjUYEfNaR1BkFCcyusg6LpsQiNgu5hLBGffVPdBWlfRQzSaQoAyXSijKK9Ta20MowKP3nPnUAp_9CP-nK1Np38RLtk4LpYXBxui3kpVj0u1"
         }
       ]
     },
     {
-      "id": "2026-12-07-entertainment",
+      "id": "2026-12-08-entertainment",
       "category": "entertainment",
       "categoryLabel": "Entertainment",
-      "headline": "Hunger Games Prequel Crosses $500 Million Worldwide in Box Office Reign",
-      "summary": "\"The Hunger Games: Sunrise on the Reaping\" held the top spot at the North American box office for a third consecutive weekend, earning an estimated $21.7 million. The weekend performance pushed the prequel's global earnings past the $500 million milestone during a quiet post-Thanksgiving frame.",
-      "question": "Why do you think prequel stories in popular movie franchises continue to draw such large audiences to theaters?",
+      "headline": "The 84th Golden Globe Nominations Announced as 'The Odyssey' Leads Movie Contenders",
+      "summary": "Nominations for the 84th Golden Globe Awards were announced on December 7, 2026, kicking off the major Hollywood film and television awards season. Director Christopher Nolan's film \"The Odyssey\" led all motion picture contenders by earning nine nominations across major categories.",
+      "question": "Which movies or television shows from this past year do you think deserve to win major awards?",
       "coachLeads": {
-        "friendly": "Hey! Have you been keeping up with the movie news this weekend?",
-        "energetic": "The new Hunger Games prequel just hit a massive $500 million milestone at the global box office!",
-        "calm": "The Hunger Games prequel continued its solid performance at movie theaters worldwide this weekend.",
-        "direct": "The Hunger Games prequel held the top box office spot again, officially passing $500 million globally."
+        "friendly": "Hey, have you caught the latest news about the Golden Globe nominations yet? It's always exciting to see which films get recognized!",
+        "energetic": "Awards season is officially here, and the Golden Globe nominees just dropped! Let's check out if your favorite movies made the list!",
+        "calm": "The nominations for the 84th Golden Globe Awards were revealed today. It is worth looking at which movies are leading the pack this year.",
+        "direct": "The 84th Golden Globe nominations were announced today, with 'The Odyssey' taking the top spot. Here is what you need to know."
       },
       "sources": [
         {
-          "title": "seat42f.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQ3bSPF8Zdw2gYOEXZ-BmDEuqlS0uqX81XkQEt9sYZN_hXRK75ijrjbksfS96UHyh02vyzZGg0KlU0AHr9wZee1bHQE8LgButFhLsPXN4puN8HK6EYtDZFlHN4G7XKcMPBbeNV-S5z1nB8Xedb1cz-U7OtdktZwfhwjvQEHYQRoJXayoQ="
+          "title": "theguardian.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFvC-LLp-1ycczORqms47zOQlBJjY9hgOlTfwSNZGkMAMItPq9_-sxN9mT1J7F5IEUjfLNwJnw5i3qnRJctZG8Pr59o1b0Vx0rN-Uz5uNlGTucHk1e19YngVQ3jcxAYuGQFvde-RleRJKP_4p0yX4nj76sgnJMEwZphQepv1mWKRiZi71of0hAyHwmAI01"
         },
         {
-          "title": "boxofficepro.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6RJ88KyK8aXi7vjuJ4ZI-NoyJ527EopM-24LMDE438UzstNLBeLqyeHskfxuCJBGD7dfSVdrXfT9TY_9eRdGEtc6ZpMeVr5Df3VEd9D2zIuFS_Wj9RWsb3li2nikE6Ss3RdawwuUJcfWJh89DyCOl1OhIiwR1k7AhNXbAZcU4iwvrpl5Cjq6VVg=="
+          "title": "goldenglobes.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgJaoZjdScSkxLD088JWnVdW5T2E4eiKaE5FqpsZdFwMOKq_Yle5HoI7OBsSAjA_ugynPQkakoqEsa0SlQKodxVHbq_nN545VDHfamHBjdTByh2QTsCI4iDaBHLCrd8636t1ncY7z0dFn9GbzNY9k8LZAv8ZK2XvJd1h3UReHfd_o8Dx43HCMFUYUkWw=="
         },
         {
-          "title": "thewrap.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYSMlxYMaylLi4P9QXuiZHxnytSZSpnooxEX8DuYfdc_sZ_hUb4DxqyVBiZOktcKj9XL_omVb9vFrDVilzs4wbhihPzhvksW_mFlrVqOhCIoOHD_eY9LfCgbeuiupDlKFOuEKXUN_YKisoDGAKart7-F6mnGOLYrDmvRCyuo0o-7G_1DJLasncpZ4jJ_pKqZV89uQGvb_vbk4USdHgk_bCjOXRXruouguGlwD19wx0xVaf"
+          "title": "apnews.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdYlvW8J8BFVzO74uz5aKHhrQjlZbooUS-P4OBWZqX-JJfiXyFdTGjAMSR2axFKZMe159ZhspWLII2gNLG_y1kLTErxOLMxRsSBqN3nTsQRey8KCwX_GUx2om1MQU8NkIGX7R_P_1noGg-IottX2MeMl3lZvzSZGUGrFQUIPS_iGnw9_CE4MOOa54teQpigtwSj5mQc7YE4aY="
         }
       ]
     }
