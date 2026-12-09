@@ -1,112 +1,104 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T07:06:45.687Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T05:46:07.544Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-08-politics_economy",
+      "id": "2026-12-09-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "Two Years After Assad's Fall, New Reports Highlight Syria's Ongoing Humanitarian Crisis",
-      "summary": "Marking two years since the end of the Assad regime, new international aid reports released on December 8 show that nearly sixteen million Syrians still urgently require humanitarian assistance. Although international sanctions have eased and regional diplomatic ties have expanded, severe funding shortfalls and destroyed infrastructure leave half of surveyed families struggling to afford basic food and heating.",
-      "question": "What measures do you think the global community should prioritize when helping countries rebuild after major political transitions?",
+      "headline": "Far-Right AfD Wins German State Leadership for First Time Since World War II",
+      "summary": "On December 8, 2026, regional lawmakers elected Alternative for Germany candidate Ulrich Siegmund as state premier of Saxony-Anhalt. This marks the first time a far-right party will lead a German state government since World War II, breaking a decades-long political taboo in the country.",
+      "question": "What impact do you think this historic shift in German politics will have on Europe's political landscape?",
       "coachLeads": {
-        "friendly": "Hey, have you caught the latest updates on Syria's recovery efforts? It is a really important story worth discussing today.",
-        "energetic": "Check this out! New global reports were just published marking two years since Syria's historic political transition.",
-        "calm": "Two years after Syria's political shift, new reports released today examine the country's ongoing economic and humanitarian challenges. It is a thoughtful topic to reflect on.",
-        "direct": "International reports released today show Syria still faces major economic shortages two years after Assad's fall. Let's talk about what this means for global aid efforts."
+        "friendly": "Hey, did you catch the major news out of Germany today? It's a historic political shift that everyone is talking about.",
+        "energetic": "Check out this massive story from Europe today! This breaking election result in Germany is making headlines worldwide!",
+        "calm": "A significant political shift occurred in Germany today. It raises some notable questions about changing political trends worth discussing.",
+        "direct": "Germany just saw a far-right party take state leadership for the first time since World War II. Let's break down what this historic vote means."
       },
       "sources": [
         {
-          "title": "care.org",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGxDpkKjcynl38Y6NkomHDLecMHa262sySMHHj6Ujs2vVFZRRTIUFyH3Cl_g0mCCLJyexiZ_HPuwyPaBiyCD0xx0ZWUt0WXFxuyRKaZibu2OepZVpCTkOCnpJIZ7JgfRKrcFVB5VNousxq9SWcMZVZthQbZ2p2yl0n4SH1jimDQ2KhOfiECuPELQ9cAnXVvtfbf9uJhwTV_RdeF92yK4yqCC-msnmATWdUjYXw-jF6Ow0obfxkSTyo3n-GYLf2ew=="
-        },
-        {
-          "title": "alarabiya.net",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9xuMz_ylTx9RLIof2IM_a2f64y8LF8kJcRst_yBY8XPG3ykLJVoM5jVleB6UtPosxQFK4L1O3WKCJjnOLpFx6ZTYp_Mi7NeYfLVLVtIGFPdXRhJ8K5TmdKy4Tt0Ns-i4D2L3cYaaP5rV3PGcfz0jlPl6mCnhBtxHMr-NZY8wl8Cmy00HpABk4bmLuFk3lEZp0e8ogMaBSfPSElik8LAjPahxBIrkEY81AsaVn7Nwd2FPzg2o="
-        },
-        {
-          "title": "rescue.org",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGvD9cJ_ZwRiXDY_m0dFcRIkpXxCjXbp0g30sTYM6EZj7U9ecJY4fHO9pK4LEo7mkFfih3MLZYkJm6TPVRSdOz_f-_ziRnn8exe3gP1Nc9Pe0Ss7ye_sMiTBhZmL3kHbA5G1DRZbF3Bx5yhxlaQLkvzy2PlpWh8LnEGalicc1V283lW93WnWERIBYAGG1LsXCG_q4ezrb2"
+          "title": "Google News: Politics & Economy",
+          "url": "https://news.google.com/search?q=Politics%20%26%20Economy%20top%20news%202026-12-09&hl=en-US&gl=US&ceid=US:en"
         }
       ]
     },
     {
-      "id": "2026-12-08-technology",
+      "id": "2026-12-09-technology",
       "category": "technology",
       "categoryLabel": "Technology",
-      "headline": "Scientists Restore Blood-Brain Barrier in Mice Using Lab-Grown Human Stem Cells",
-      "summary": "Researchers from the University of Southern California have successfully created brain support cells called pericytes from human stem cells and transplanted them into mice. Published in Nature Neuroscience on December 7, 2026, the study demonstrated that these lab-grown cells can help repair the blood-brain barrier and protect neurons, opening potential new pathways for treating conditions like Alzheimer's disease and stroke.",
-      "question": "How do you think stem cell therapies might shape the future of healthcare and disease treatment?",
+      "headline": "US Charges Executive in Scheme to Smuggle Nvidia AI Chips to China",
+      "summary": "The U.S. Department of Justice unsealed a federal indictment charging three technology executives with illegally diverting computer servers with advanced Nvidia AI chips to China. The newly updated charges mark the government's first formal legal allegation explicitly linking cloud firm Megaspeed to the illicit diversion of restricted American AI hardware.",
+      "question": "How do you think governments should balance national security restrictions on advanced technology with global business trade?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about this exciting medical discovery? It could change how we treat complex brain conditions.",
-        "energetic": "Check this out! Scientists just made a huge breakthrough in repairing brain tissue using stem cells!",
-        "calm": "This is a quiet yet significant scientific milestone. It offers an encouraging outlook on treating neurodegenerative diseases.",
-        "direct": "Take a look at this newly published medical study. It details how lab-grown stem cells were used to restore brain function."
+        "friendly": "Hey, have you caught the big news today about AI chip restrictions? It is a fascinating story that is worth talking about.",
+        "energetic": "This is a massive story breaking right now in global tech and cybersecurity! Let's dive right into what just happened.",
+        "calm": "A major tech news story was released today regarding artificial intelligence export controls. Let me share the main details with you.",
+        "direct": "U.S. prosecutors just unsealed criminal charges involving smuggled Nvidia AI chips. Here is what you need to know."
       },
       "sources": [
         {
-          "title": "eurekalert.org",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGr5f2D7S4-QjUNoR4VdQTp2FLGh-zDS9Y8wue--QpFPfiPE6pSEahljDfgUFDttxdKV5mKxjnHLCLqcstxoVvA3tkM-WKYVqZK7UGBsy-Al7BhfBUu0kfYIOmIWmldGhFd2Q7GrGI="
+          "title": "bworldonline.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQiz4JHE90tSeaToUIzLwnR-YoYznogjkCjJzP8OFpLz2MmE9TrcX3IH_xUzVf3SQpzJgDrbcCqo0J-hlKa65HXwfbJ6NSFXXiK7M9yncyw7d7o4jxhoVZo0tpTRe869IP9j9936KfJbUKBKfTK31jMgx_V3Q01SPz3emw1C5qq0YZ7MwmYtsqn2S5SmZ2Zopi1jGpfVxhTxs6h67jMXsEHMfO2LJoguCWbRtlNMp4Hlz03FobKOVDRok="
+        },
+        {
+          "title": "washingtonpost.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpsxo-ONozjEIcGMugc1wCFOqQ7JjDz0Fxt2l3xiCvsby6_k_wi5GLtiubyyl4MfqNBNwobMuKcUhsj0BZOUvy_7nrv6CLzla_74NrYoKfB4Z_8QJyCQpYepqWGqGM9lVBs6PPCnKA9jfJrSm5kuFxaZrOb3uf9HTFCAImXfaJZJ0c1vrXlafVU_gCysE9H2kCXSfpGZKU9WzUetxLAzi8GyRx97fFKCbGwHjQLKGU0Ns="
+        },
+        {
+          "title": "cbc.ca",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDbtRKrqWE6TT0sO7NXxvyKTCmJmbjFg7bhWk5uq5Oa5QS_vAs-drZlswy_84EYIqzrg6MpnW3EOoU9tq9EkyfACaVTJK8YG2Io_If2JRzRNa1NVnVDuD9uT8Lsge2Z9R0-AKLehKEQNwbnI8ZSP0eQCBYusVNgoaBdIVjxNtv0TnMpoWxeY5dt6JuGOAOVaw="
         }
       ]
     },
     {
-      "id": "2026-12-08-sports",
+      "id": "2026-12-09-sports",
       "category": "sports",
       "categoryLabel": "Sports",
-      "headline": "Max Verstappen Wins Dramatic 2026 Abu Dhabi Grand Prix",
-      "summary": "Max Verstappen passed Oscar Piastri on the penultimate lap to claim a thrilling victory at the season-ending 2026 Abu Dhabi Grand Prix. The win marked Verstappen's fifth victory of the season and set a record with his sixth career triumph at the Yas Marina circuit.",
-      "question": "What do you think makes a late-race overtake so thrilling for sports fans to watch?",
+      "headline": "Slavia Prague Stuns Bayern Munich 5-3 to Break 40-Game Unbeaten Record",
+      "summary": "Czech side Slavia Prague shocked Bayern Munich with a 5-3 victory at the Allianz Arena in Tuesday's UEFA Champions League match. The unexpected defeat ended Bayern's 13-year, 40-game unbeaten home record in European group and league phase play.",
+      "question": "What is the biggest sports upset you have ever watched, and what made it so memorable?",
       "coachLeads": {
-        "friendly": "Hey there! Did you catch the dramatic final race of the Formula 1 season over the weekend?",
-        "energetic": "What an incredible finish! Max Verstappen pulled off a shocking pass right before the final lap to take the win in Abu Dhabi!",
-        "calm": "The Formula 1 season just wrapped up with a very intense race in Abu Dhabi. It is a compelling result worth talking about.",
-        "direct": "Max Verstappen won the Abu Dhabi Grand Prix with a late overtake. Let us dive into what made this finish so memorable."
+        "friendly": "Hey! Did you catch the massive upset in soccer yesterday?",
+        "energetic": "You won't believe what happened in the Champions League! Slavia Prague pulled off one of the biggest shocks of the year.",
+        "calm": "A remarkable streak came to an end in European soccer yesterday. Take a look at this surprising match result.",
+        "direct": "Slavia Prague just beat Bayern Munich 5-3 and broke a long-standing record. Let's talk about it."
       },
       "sources": [
         {
-          "title": "formula1.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5zXezvMahER4xcW_z537DtoWx7dxzvJEDL9kjPmP7Q7PgnGNHvGVQtg8tgLKfYWdhXHIF9asJXAnBc6V4zqwFIU4Tq7F-8kWvsfmUHSU4veqMoX_JSCm9jcTJvw6i8JxVmj8sGB9S_qiPutulyuoaSHL9Dko53Cn5ZNxAOT_FSzYSyc02M8Z-KrjPtVFyeifuQKaxVZ2FDwmlgyJ2lBfjHisZfenCiAHc0aX5676F_XCGmGkB9-fTKC6vquhyi3m2Yi9_"
-        },
-        {
-          "title": "fia.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpdQcPIkTa9vnHK2lAwwi4naCoE2SCMJbr77GYCrClKOXd49Gn7dGxbsryA_S9NtFOliZYYEJIEyWzD0mgxaRlmaE50RdiYgaN_vzV0L6YQkpvIW3z2yzqAm29XDzOANJuvW2hFHM3Wnb-lb0pQrEHStHM3iWwyhEJzl-caRoF2fhhctZVUGQPrNc3bibuaqWO92bqcA=="
-        },
-        {
-          "title": "wikipedia.org",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbP5BLsl0AfkVBEEO9NcGNMn8rfHwEpuFiVjG0MnjUYEfNaR1BkFCcyusg6LpsQiNgu5hLBGffVPdBWlfRQzSaQoAyXSijKK9Ta20MowKP3nPnUAp_9CP-nK1Np38RLtk4LpYXBxui3kpVj0u1"
+          "title": "click2houston.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJUJ7TyuccvGM-KkjW6-bwkPnJ9s2_8trDSdcvhSkcmJLgBfPh4BoZHE24UD9n-haUdKEdOBtPR05sjoML-7cnvT4TPV6fZwmo-MhU2nI_6bdxtzMh3xqEID4E7PHGQUNakqAyT_3rkhOv4GkUbTPj0Jww_SzMCjEipPqNR37wYgu6_8a-G4Mz9ypWJGSEhN4Vq6WSoZOVSIu2kIyHEJ0haJ856Mpte9f8pOa5MzlbokOEFilfcm53uxS4V9p4aiXKT1roYw=="
         }
       ]
     },
     {
-      "id": "2026-12-08-entertainment",
+      "id": "2026-12-09-entertainment",
       "category": "entertainment",
       "categoryLabel": "Entertainment",
-      "headline": "The 84th Golden Globe Nominations Announced as 'The Odyssey' Leads Movie Contenders",
-      "summary": "Nominations for the 84th Golden Globe Awards were announced on December 7, 2026, kicking off the major Hollywood film and television awards season. Director Christopher Nolan's film \"The Odyssey\" led all motion picture contenders by earning nine nominations across major categories.",
-      "question": "Which movies or television shows from this past year do you think deserve to win major awards?",
+      "headline": "Christopher Nolan's 'The Odyssey' Leads 84th Golden Globe Nominations",
+      "summary": "The nominations for the 84th Golden Globe Awards were officially announced, launching Hollywood's annual awards season. Director Christopher Nolan's film 'The Odyssey' led the movie categories with nine nominations, while Netflix's 'Beef' topped television with five.",
+      "question": "Which movie or television show from the past year do you think deserves to win top honors, and why?",
       "coachLeads": {
-        "friendly": "Hey, have you caught the latest news about the Golden Globe nominations yet? It's always exciting to see which films get recognized!",
-        "energetic": "Awards season is officially here, and the Golden Globe nominees just dropped! Let's check out if your favorite movies made the list!",
-        "calm": "The nominations for the 84th Golden Globe Awards were revealed today. It is worth looking at which movies are leading the pack this year.",
-        "direct": "The 84th Golden Globe nominations were announced today, with 'The Odyssey' taking the top spot. Here is what you need to know."
+        "friendly": "Hey there! The Golden Globe nominations were just announced, officially kicking off Hollywood's awards season.",
+        "energetic": "Awards season is finally here! The Golden Globe nominations are out, and Christopher Nolan's 'The Odyssey' is leading the pack with nine nods!",
+        "calm": "The Golden Globe nominations were released today. It's a nice time to chat about the movies and television shows you enjoyed this year.",
+        "direct": "The 84th Golden Globe nominations were revealed, with 'The Odyssey' receiving nine nods. Let's discuss which nominated films or shows you've watched."
       },
       "sources": [
         {
-          "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFvC-LLp-1ycczORqms47zOQlBJjY9hgOlTfwSNZGkMAMItPq9_-sxN9mT1J7F5IEUjfLNwJnw5i3qnRJctZG8Pr59o1b0Vx0rN-Uz5uNlGTucHk1e19YngVQ3jcxAYuGQFvde-RleRJKP_4p0yX4nj76sgnJMEwZphQepv1mWKRiZi71of0hAyHwmAI01"
-        },
-        {
           "title": "goldenglobes.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgJaoZjdScSkxLD088JWnVdW5T2E4eiKaE5FqpsZdFwMOKq_Yle5HoI7OBsSAjA_ugynPQkakoqEsa0SlQKodxVHbq_nN545VDHfamHBjdTByh2QTsCI4iDaBHLCrd8636t1ncY7z0dFn9GbzNY9k8LZAv8ZK2XvJd1h3UReHfd_o8Dx43HCMFUYUkWw=="
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4khORMtQXc0jonsd4-gvt62vObRiS6sfcu7iA6aM_slh275-JWTLFngSabF7L99IOqeT4qw6cOyD-R2Ge4x-f1I_f-9KV_lBawUALMrhAS2uZu9lE3qCk5k6pPNOcMuZLr9GQbHkrg3yUUR4scC06AW_BvV_dDhp0GhPTI_q6pVzXS8ExyR7qugRqsA=="
         },
         {
-          "title": "apnews.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdYlvW8J8BFVzO74uz5aKHhrQjlZbooUS-P4OBWZqX-JJfiXyFdTGjAMSR2axFKZMe159ZhspWLII2gNLG_y1kLTErxOLMxRsSBqN3nTsQRey8KCwX_GUx2om1MQU8NkIGX7R_P_1noGg-IottX2MeMl3lZvzSZGUGrFQUIPS_iGnw9_CE4MOOa54teQpigtwSj5mQc7YE4aY="
+          "title": "latimes.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEyeRRz83iS8MB5keIeVBBhVBcXE9QE1uzuMpYvKveCoNSrQ-IlZANaRdbMzeiQymyI4HhxRfMafbxLtVd17VIoH6BkyD94VKR9X5M4Xn1kT4YmwU_qpVpW-vCs_CpomJTbmvawuPXIbA0yrftT8ccC3NegLKTRPIMTJSa_bzQ809e-uhb8fPpVAcVRQoY1XD-2xFuL_4SYBGQo4A="
+        },
+        {
+          "title": "rottentomatoes.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExpsP3Dfpz2hmrVsDDTdCsCGh1xzPX071554zvOqR_t-Y0LG97_cDXIYwwIIqIoHtQi3KFKerzp7w2ZrnMH9XucuWzT5jvG3ha239Pq4LCMFaXYG8K2Rgo-tU51AWakx7zz7xGKCosJkdANClPWysEXTr5kY8I1QOrcZs83jptxVg="
         }
       ]
     }
