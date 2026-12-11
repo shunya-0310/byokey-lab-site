@@ -1,108 +1,96 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T09:38:22.673Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T10:54:29.591Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-10-politics_economy",
+      "id": "2026-12-11-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "Federal Reserve Raises Interest Rates Despite White House Pressure",
-      "summary": "The U.S. Federal Reserve voted to raise its benchmark interest rate by a quarter percentage point to roughly 4.1 percent in an effort to cool inflation. The decision is major news now because central bank officials pressed forward with rate hikes despite active pressure from the White House to cut borrowing costs.",
-      "question": "How do you think central bank decisions on interest rates affect everyday consumers and businesses in your country?",
+      "headline": "Gadi Eisenkot Sworn In as Israel's Prime Minister, Ending Netanyahu's Tenure",
+      "summary": "Israel's parliament approved a new government led by former military chief Gadi Eisenkot on Thursday, officially ending Benjamin Netanyahu's long tenure as prime minister. The leadership transition comes as the new administration seeks to rebuild international relations and manage complex security challenges across the region.",
+      "question": "How do you think a change in national leadership might impact a country's foreign relations and domestic policies?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about the central bank's latest interest rate decision? It is a really interesting topic to chat about today.",
-        "energetic": "Check out this major move in global finance! Central bank independence is getting tested in a huge way right now.",
-        "calm": "There is a notable shift in monetary policy happening today. It offers a great snapshot of how global markets and politics interact.",
-        "direct": "The Fed just raised interest rates despite political pressure. Let's dive straight into what this means for the global economy."
+        "friendly": "Hey, have you heard about the major political transition in Israel? It's a fascinating story for us to talk about today.",
+        "energetic": "There's huge global news breaking today about Israel swearing in a new prime minister! Let's dive into what this means for world affairs.",
+        "calm": "A significant leadership change just took place in Israel as a new prime minister took office. Whenever you're ready, let's discuss this political update.",
+        "direct": "Israel's parliament approved a new government, ending Benjamin Netanyahu's term as prime minister. Tell me your thoughts on this major development."
       },
       "sources": [
         {
-          "title": "baytobaynews.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUlfgqviekq0cYdYl57PFl8AAZRChQt261M2KSdTYeHzI_yXc71yGCHrLiBq5gKd922PeLeQJsNsUYugbKJJqiPEVpXT5lMq68cEVV6NYf9VMkjLb47KRzj9OFaeVqHmlA3rje7iNHGUONn2xw4_DCXuriHOYqTtBzh-DG"
+          "title": "aljazeera.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEh0Mj3JBxWyUKchKySTGwiVipzAWXL-9_FZkt5gmP3BZGliOxVUEiXBm3knesPmNXRH1r83Kw7iCf865z_fPwBfiuz-otHw01MAdL-cqUaNpvEGNkEsd7x06pTNx1jYO34RLg_WRgLVr9uwotHNzRso71N7d1jGCopBZK9xmJLL4Jmklary7YfNv0z9H5KrV-rebYVg=="
         },
         {
-          "title": "westfaironline.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8OaJBZmYwTdC9DFVLMP50cQaJLelGykJwX9NRj8gqK2XpwexUzVsFYa8yYwao0HSLfrWj7GgQTBJv4TuBiaVvyU7adKDtNvfeMYYRHV5D-vMSP-Ym9FWS39nhMsih4bZOQmS8GIGjmC1idOusb8NC5a3wEth4NKNLFA=="
+          "title": "thestandard.com.hk",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESPRgOFlwTCyEzeLvzICVacCSNABGZpiiZV1jMepT3IMmCOpX3E1Aoj3LkyGI0IlKemVyEEI5F0JXQSElMwo8zJDJK2PykSC0_W81npEAUOPZyYHOytMRNxG31gFvyiJw5SOwvPL1-uGabhz86UVqpFtiYLvmF9C_s2mO5rIGDJWhMwoqWx6Q="
         }
       ]
     },
     {
-      "id": "2026-12-10-technology",
+      "id": "2026-12-11-technology",
       "category": "technology",
       "categoryLabel": "Technology",
-      "headline": "Nscale Pauses Construction on $45 Billion AI Data Center for Anthropic",
-      "summary": "UK-based AI infrastructure firm Nscale has temporarily halted construction on its major computing campus in West Virginia, which was designed to supply massive processing power to Anthropic under a $45 billion contract. The company announced that work will resume in early 2027 once project financing is finalized, highlighting the financial pressures of funding large-scale AI expansion.",
-      "question": "How do you think funding delays for expensive data centers might impact the speed of global AI innovation?",
+      "headline": "Nvidia CEO Testifies to US Congress and Proposes Overhaul of Overseas AI Chip Sales",
+      "summary": "Nvidia CEO Jensen Huang testified before the U.S. House Intelligence Committee on December 10 following intense scrutiny over how advanced artificial intelligence chips were illegally diverted to China. In response to national security concerns, Huang proposed that Nvidia retain ownership of high-end computing systems operating overseas so the company can directly monitor access and prevent unauthorized transfers.",
+      "question": "How do you think governments should balance national security concerns with global technology commerce?",
       "coachLeads": {
-        "friendly": "Hey! Have you heard that a massive AI data center project was just put on hold? It's a really interesting story about the big money behind AI, so let's chat about it!",
-        "energetic": "This is huge news! A giant $45 billion AI data center project just hit the pause button over funding delays. Let's dive into what this means for the tech world!",
-        "calm": "Nscale has temporarily paused building a major AI data center for Anthropic while it secures financing. It offers a fascinating look into the business realities behind the AI boom.",
-        "direct": "Nscale halted work on its $45 billion AI data center campus for Anthropic over funding challenges. Let's discuss how financial constraints could shape the future of AI."
+        "friendly": "Hey, have you heard about Nvidia's CEO testifying before Congress? It's a really fascinating story about AI tech and global policy.",
+        "energetic": "This is major news shaking up the tech world right now! Let's talk about Nvidia's proposed changes to how AI chips are sold around the world.",
+        "calm": "Nvidia's leadership recently addressed U.S. lawmakers regarding AI chip security and export controls. Take a look at the summary, and let's share our thoughts on it.",
+        "direct": "Nvidia's CEO just told Congress the company will overhaul how it tracks overseas AI chips to prevent smuggling. What's your take on this situation?"
       },
       "sources": [
         {
-          "title": "seekingalpha.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwTEJ6eIoSuuKtvE6L46aJWFd4EftbtWCwkRut103mBvn7uq4l_-dwgNkmWvzzdIQpNtdZkBJ8_aIRvF9N6O6_T2HT9X2as6ua2HhfMG3ejUTrSM_siNnWNZ6ZvcywM3xC9LXn2XKOlBnqDcDvBB8LkH5KmgWvWrkf_a4PO9_LPLLswaAlhwwrVuVsRdpfky3-oCwtxXPTwJIlTsiyqI1DLhfJMnPvtGRXYC8XuR-n23ds"
-        },
-        {
-          "title": "resultsense.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoYMTMwykCtKpEGyq_-eDDuz33PRqG0vu5HvMo7HPsS0FPlBXl63RtUcYALa4xNHX0ghHVagZQrNQhQXCJpz5BGce6MqxzAtPaW1YZbEh_-WPSUawZVYSbbOcZwoVCsnsmNvtl5hoilaEmn23C4A99pNgW1aTB_2PIt36EiwEMl_ou-Vc2MIheKeESAnM="
+          "title": "Google News: Technology",
+          "url": "https://news.google.com/search?q=Technology%20top%20news%202026-12-11&hl=en-US&gl=US&ceid=US:en"
         }
       ]
     },
     {
-      "id": "2026-12-10-sports",
+      "id": "2026-12-11-sports",
       "category": "sports",
       "categoryLabel": "Sports",
-      "headline": "Kylian Mbappé Breaks Lionel Messi's Champions League Goal Record",
-      "summary": "Real Madrid forward Kylian Mbappé scored twice in a 4–2 victory over Arsenal on December 9, 2026, helping his club secure a spot in the UEFA Champions League round of 16. The brace took Mbappé to 78 career tournament goals, breaking Lionel Messi's record for the most Champions League goals scored before turning 28 years old.",
-      "question": "Do you think Kylian Mbappé will eventually break the all-time UEFA Champions League goal-scoring record?",
+      "headline": "Real Madrid Defeats Arsenal 4-2 to Maintain Perfect Champions League Record",
+      "summary": "Real Madrid secured a 4-2 victory against Arsenal at Emirates Stadium in Matchday 6 of the UEFA Champions League, powered by two goals from striker Kylian Mbappé. The result keeps the Spanish club at the top of the Champions League standings with a flawless six-match winning streak.",
+      "question": "Do you think Real Madrid has what it takes to win the Champions League trophy this season, or can another European club stop them?",
       "coachLeads": {
-        "friendly": "Hey, have you caught the latest soccer highlights yet? Kylian Mbappé just achieved another major milestone in Europe!",
-        "energetic": "What an incredible night of football! Mbappé just put on a show against Arsenal and broke a legendary record held by Lionel Messi!",
-        "calm": "Here is a notable piece of sports news worth discussing today. Kylian Mbappé has officially passed Lionel Messi for a major Champions League goal milestone.",
-        "direct": "Kylian Mbappé just broke Lionel Messi's Champions League goal record before age 28. Let's talk about what this means for his legacy."
+        "friendly": "Hey, did you catch the big Champions League match between Real Madrid and Arsenal?",
+        "energetic": "What an incredible European clash, with Real Madrid putting on a scoring display in London!",
+        "calm": "Real Madrid delivered another polished performance in Europe, and it's definitely worth talking about.",
+        "direct": "Real Madrid defeated Arsenal 4-2 to stay undefeated in the Champions League, so let's jump right into the details."
       },
       "sources": [
         {
-          "title": "wsls.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyzRVVw2fYRieuEY-GCOGYbLGcUAiACZCs_AZ7GeqNT4TQ-NzJQ0-23e0Iwe_SvJM3HNn_QXFaUhWPXauH6tXF97Gex52aaj7SSTkkKOmbAlUXg5M27h6wpvdsXigjmqfnPsYjOKcHglMsW_BVBU3Cmq_qgbkyJVKuMikPFxP9WixZ-jEhnPv9OxMXu-aBbnClGFPO16DcVKEjE1YT6zUXNbfU15fOw474tO3i2zd9E6BdjnB9GBoopg=="
+          "title": "theguardian.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8bmyTv10orcBUXNOilbcXB3oXXgzVJ3TIgVdXeX1V_ApcKfpmOHRWBNxT8j2GEN_RVNFV0lmFSSt7JkM5gh_NoOobpCshvKK-mWqD8VZmvysM_UV1C8rfcjPkIX9gQxUNq_hW-AK5uV0ORT7BIgeeq5SJyEjtujkH5KBM7XXORz9Yr28jIGFBfq0OhmhOUil4EV_Ex9qnWWg2Vhdd0HHWWQkz1wPoOx24LnG4YB7xzTGD1A-1Thc="
         },
         {
-          "title": "sharjah24.ae",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFo0KBrddICmiKGI3xFYDK9Mw3VWKgvs1CyvMOHuEWJkCTrr8pLc_ubMcldm1DlR_V2KMH6YtpRPqNoeMRU9AJ0dLlHHPfj2xzPQiKcxnEFjKYD5KPG5Yu36lZsj1YUINrCywnEbA=="
+          "title": "asiaobservers.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5ndMrmayK-pRVNJgvHteG9FrCuzxD8o5ZsgQMwVf5ffVKTif7aNx3mE_tuOMRX4i8_2NLAcfrLBPwrUfgsc-twl4Lao55-x8y4aweeo_4BWM-mBE4SboPlJlwU2VCI7Oua1yjQ4cnTrtEQtkSp24Kwg2ybWwNCBcBJK9ohJM6fJK2TA=="
         }
       ]
     },
     {
-      "id": "2026-12-10-entertainment",
+      "id": "2026-12-11-entertainment",
       "category": "entertainment",
       "categoryLabel": "Entertainment",
-      "headline": "Library of Congress Selects 25 Movies for 2026 National Film Registry Preservation",
-      "summary": "On December 9, 2026, the U.S. Library of Congress announced twenty-five motion pictures selected for permanent preservation in the National Film Registry due to their cultural, historical, and aesthetic significance. The new class spans over a century of American cinema and features widely celebrated titles including The Avengers, 9 to 5, Stand by Me, and Finding Nemo.",
-      "question": "Which movie from your childhood or youth do you think holds enough cultural value to be preserved for future generations?",
+      "headline": "Grand Theft Auto VI Wins Game of the Year at The Game Awards 2026",
+      "summary": "Rockstar Games' Grand Theft Auto VI captured the top honor of Game of the Year at the 2026 Game Awards ceremony in Los Angeles. The blockbuster title dominated the annual industry event by winning eight awards out of its nine total nominations, including best game direction and best narrative.",
+      "question": "What qualities do you think make a video game deserving of a Game of the Year title?",
       "coachLeads": {
-        "friendly": "Hey, have you seen the new list of movies selected for historic preservation today? There are some really great classics on it!",
-        "energetic": "Big movie news today! Twenty-five iconic films, including 'The Avengers' and 'Finding Nemo', were just named to the National Film Registry!",
-        "calm": "The Library of Congress released its 2026 film preservation selections today. It is a great moment to talk about movies that have made a lasting cultural impact.",
-        "direct": "The Library of Congress added 25 movies to the National Film Registry today. Let's discuss which film you think deserves to be saved forever."
+        "friendly": "Hey, have you heard the big news from The Game Awards? Grand Theft Auto VI took home the top trophy!",
+        "energetic": "Grand Theft Auto VI just swept The Game Awards and won Game of the Year! Let's talk about the biggest gaming night of the year.",
+        "calm": "The Game Awards wrapped up in Los Angeles, with Grand Theft Auto VI earning the main honor. It is a good time to look back at the biggest releases of the year.",
+        "direct": "Grand Theft Auto VI was named Game of the Year at the 2026 Game Awards after winning eight categories. Here is what you should know about the result."
       },
       "sources": [
         {
-          "title": "dga.org",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxMqkd11jGZCYxjMjJ5EVH5sBkqEpMtb4EMOubnQwcII3cuzQ4j_9CJForQ5NUFl6Tk-NBIsLYGfzSp5sU7H-dnU5AJIEBpebXGTIIF0BH0ggO_o9ptvbwFmRBJGGlh5mMHVL5VACYSADzf9vp8aKl8LHMd2FgrLJQD6ZvYTgBogBaJm0ZiI8R5TJ5myiihRAGdd-GhEpFog=="
-        },
-        {
-          "title": "cfpublic.org",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYQJ251tm1DKdxprT2SYbOYlwbbLTBLOoEIupeQmPk5Xcqv7Ghm7i46f8H3OZPKP3knDDGazVz-Be1O4ffxQMCsL1Q3lsDywwgB3Klxhm-_VVSVjyAEVZwVuGC-IyRVo1AMc_3M7s6Ir0oitkuJaeWk7wD2qDuVwb_jb0W26GBfrg0YAt7SPDsV9TfizG_nyY4JKrUPDvq4Z74M1B3DRWtyLc="
-        },
-        {
-          "title": "983korafm.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIOJ8Sc6HVgHOqbN--QdsjwiBoGxw3EMpxIDemSss2Z2EJOvjpNTUdQVhCkgZpjFZ32yaj_5ODhjIwXb2oSlFUHl94dx4O03Q5u5lHactkEachrRY3-QiHuQ0UkSb37oRheUm9lZzn5RCcvBzucXq7VWDwX0ANt6FDP9Rd8RboMY31B0p6YSu_JwROXIp9HFQB"
+          "title": "Google News: Entertainment",
+          "url": "https://news.google.com/search?q=Entertainment%20top%20news%202026-12-11&hl=en-US&gl=US&ceid=US:en"
         }
       ]
     }
