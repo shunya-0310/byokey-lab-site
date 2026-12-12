@@ -1,96 +1,116 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T10:54:29.591Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T11:07:06.408Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-11-politics_economy",
+      "id": "2026-12-12-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "Gadi Eisenkot Sworn In as Israel's Prime Minister, Ending Netanyahu's Tenure",
-      "summary": "Israel's parliament approved a new government led by former military chief Gadi Eisenkot on Thursday, officially ending Benjamin Netanyahu's long tenure as prime minister. The leadership transition comes as the new administration seeks to rebuild international relations and manage complex security challenges across the region.",
-      "question": "How do you think a change in national leadership might impact a country's foreign relations and domestic policies?",
+      "headline": "Trump Announces Putin Agreed to Holiday Ceasefires and Prisoner Exchange in Ukraine",
+      "summary": "U.S. President Donald Trump announced that Russian President Vladimir Putin agreed to two temporary holiday ceasefires in Ukraine alongside plans for a major prisoner swap. The announcement marks a notable diplomatic development as international representatives continue negotiating broader post-war security arrangements.",
+      "question": "Do you think short-term holiday ceasefires can help build momentum toward lasting peace, or are they usually just temporary breaks in a conflict?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about the major political transition in Israel? It's a fascinating story for us to talk about today.",
-        "energetic": "There's huge global news breaking today about Israel swearing in a new prime minister! Let's dive into what this means for world affairs.",
-        "calm": "A significant leadership change just took place in Israel as a new prime minister took office. Whenever you're ready, let's discuss this political update.",
-        "direct": "Israel's parliament approved a new government, ending Benjamin Netanyahu's term as prime minister. Tell me your thoughts on this major development."
+        "friendly": "Hey, have you caught the latest diplomatic news about the conflict in Ukraine? It's a really interesting topic for us to talk about today.",
+        "energetic": "There's a major new diplomatic update coming out of the Ukraine peace talks! Let me know when you're ready to dive into the details.",
+        "calm": "A significant diplomatic development was announced regarding temporary ceasefires in Ukraine. Let's take a moment to look at the facts and discuss them.",
+        "direct": "President Trump announced that Russia agreed to temporary holiday ceasefires in Ukraine. What are your thoughts on this diplomatic move?"
       },
       "sources": [
         {
-          "title": "aljazeera.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEh0Mj3JBxWyUKchKySTGwiVipzAWXL-9_FZkt5gmP3BZGliOxVUEiXBm3knesPmNXRH1r83Kw7iCf865z_fPwBfiuz-otHw01MAdL-cqUaNpvEGNkEsd7x06pTNx1jYO34RLg_WRgLVr9uwotHNzRso71N7d1jGCopBZK9xmJLL4Jmklary7YfNv0z9H5KrV-rebYVg=="
+          "title": "apnews.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXb5UCCZF2tiyOcgTB4xZ04egmc_mqN4yTp4SmreF15fB95Y-giV46wJGcVhOKD5cWu6OoxZjSQyLk7KIzWNXch8QPxtDErSRB6Ouu5QmhvmIWFX8AUSyF1kfVmdNjGQ9BBWher4-A8miweCKrpngR3FG9EVSyMEoidQ_dq4d5r2ba7nI9I0uAcxoomg78"
         },
         {
-          "title": "thestandard.com.hk",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESPRgOFlwTCyEzeLvzICVacCSNABGZpiiZV1jMepT3IMmCOpX3E1Aoj3LkyGI0IlKemVyEEI5F0JXQSElMwo8zJDJK2PykSC0_W81npEAUOPZyYHOytMRNxG31gFvyiJw5SOwvPL1-uGabhz86UVqpFtiYLvmF9C_s2mO5rIGDJWhMwoqWx6Q="
+          "title": "straitstimes.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHgzO1OpDt-hpPuFQxgdFH8obDwd0dF3NG0riRGvs1uBoaKOzwbMWec8StqEshq6bkUXDF9lw2uz0CAfPTL8ugS6oMR9JPkoZezq6JszhMsSlMGcyY34nhgONzREId-LYPsgrA2XnL0MW3TC09ANoQDz_XXt-rcimS9syiQcoVyvVzp_Y8Nfkr5VPsT3sXWoK5SkssKnuxExRDC0U="
+        },
+        {
+          "title": "baytobaynews.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE69EETys4k7ZDni38xD1HO48r2n6aV-DN5fi4x9zQPMZ8EGyyL0KCsR7-pNfcMdT7psCcFTK1eGOyeGXCsQmS3hW6IgHxX0UuuzOnN16ydsTPDquwD-f0OzIytZIyIjR5mKCwhL4X-kfw5o2LO6VUAwJtyt6DwD-Ofr9xlHg=="
         }
       ]
     },
     {
-      "id": "2026-12-11-technology",
+      "id": "2026-12-12-technology",
       "category": "technology",
       "categoryLabel": "Technology",
-      "headline": "Nvidia CEO Testifies to US Congress and Proposes Overhaul of Overseas AI Chip Sales",
-      "summary": "Nvidia CEO Jensen Huang testified before the U.S. House Intelligence Committee on December 10 following intense scrutiny over how advanced artificial intelligence chips were illegally diverted to China. In response to national security concerns, Huang proposed that Nvidia retain ownership of high-end computing systems operating overseas so the company can directly monitor access and prevent unauthorized transfers.",
-      "question": "How do you think governments should balance national security concerns with global technology commerce?",
+      "headline": "Massive Data Breach Impacts Over 575,000 European Airline Passengers",
+      "summary": "A cyberattack targeting third-party payment provider APEXX has exposed personal details for more than 575,000 passengers across European budget airlines, including Ryanair and Jet2. Airlines confirmed that passenger names and booking references were accessed, leading them to suspend transactions with the payment vendor while investigations continue.",
+      "question": "How do you feel about companies sharing customer details with third-party payment processors?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about Nvidia's CEO testifying before Congress? It's a really fascinating story about AI tech and global policy.",
-        "energetic": "This is major news shaking up the tech world right now! Let's talk about Nvidia's proposed changes to how AI chips are sold around the world.",
-        "calm": "Nvidia's leadership recently addressed U.S. lawmakers regarding AI chip security and export controls. Take a look at the summary, and let's share our thoughts on it.",
-        "direct": "Nvidia's CEO just told Congress the company will overhaul how it tracks overseas AI chips to prevent smuggling. What's your take on this situation?"
+        "friendly": "Hey there! Have you heard about the big cybersecurity incident affecting European airlines today? It's a really interesting story to discuss.",
+        "energetic": "Check this out—a major data breach just hit over half a million airline passengers! Let's jump into this story and practice your English!",
+        "calm": "A major cybersecurity story broke today involving European airlines and a payment provider. Take a look at the details, and let's talk about it whenever you are ready.",
+        "direct": "A third-party data breach just exposed details for hundreds of thousands of airline travelers. Let's discuss how this impacts digital security and travel safety."
       },
       "sources": [
         {
-          "title": "Google News: Technology",
-          "url": "https://news.google.com/search?q=Technology%20top%20news%202026-12-11&hl=en-US&gl=US&ceid=US:en"
+          "title": "moderndiplomacy.eu",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQ_dumOKUapz-WcgfXwdA0pwnL-koET9UlNcEiEb-JL_GaTK3-B76i0bV-NvekR6x9ZZRYCs4AiOICqNiECqUIFP_oxBGFQAuZdZfMJiFQXn6IyYt0DEnIfcazLMXaoPhrXidJ3ayc2xx-k-Vx9MPu3_8IIjzdeUxwqFOt-oPd4xrnD_j4aXSZQosyNcTiNQmaTkI-OwpPePd7tZXdSQ=="
+        },
+        {
+          "title": "tickernews.co",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRKbC5R0FvZK1dB8J6VW8Y1nxC-BaHQuAq9m8olVi8RElcYm-3DL1vzMW_RiSwC_mRyHTzachk7Til7Axjoo-6EnQYhbzwEuMF5iS5tSs3xgq0zLvXWTO69c2MgtqLZJbjwy2UCybdns8k1Toto93aH4K_JV2BEfp4Rj9IavHyEJTO9q3WTku3tARNM2pA"
+        },
+        {
+          "title": "theguardian.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZjBBPwILXeZKTZLHcEmC0xqbVuMUhml8hN3QuhQxrDnsW1C7AZEnmCQKgRxTO86R_Ja7GUjtIqv3v3lBN8XKUaMSBhZKCjDvr9cCg9TkIoD3krDWF5_QOevlykiU63C0CeQS3Ltak0Mx-QSqso8-84dos02FZLFh-dkN0Wb8oMrKPHb9PLS1sSbtkrhlsymAdAUKsBKZat6NNgueMG7Tlbm6zU9wpzA=="
         }
       ]
     },
     {
-      "id": "2026-12-11-sports",
+      "id": "2026-12-12-sports",
       "category": "sports",
       "categoryLabel": "Sports",
-      "headline": "Real Madrid Defeats Arsenal 4-2 to Maintain Perfect Champions League Record",
-      "summary": "Real Madrid secured a 4-2 victory against Arsenal at Emirates Stadium in Matchday 6 of the UEFA Champions League, powered by two goals from striker Kylian Mbappé. The result keeps the Spanish club at the top of the Champions League standings with a flawless six-match winning streak.",
-      "question": "Do you think Real Madrid has what it takes to win the Champions League trophy this season, or can another European club stop them?",
+      "headline": "2027 FIFA Women's World Cup Draw Unveiled in Rio de Janeiro",
+      "summary": "On December 11, 2026, FIFA conducted the group-stage draw for the 2027 Women's World Cup in Rio de Janeiro, establishing the schedule for the 32 participating nations. The draw creates several high-profile group matchups, including a Group H rematch between the four-time champion United States and Sweden.",
+      "question": "Which national team matchup in the group stage are you most interested in following, and why?",
       "coachLeads": {
-        "friendly": "Hey, did you catch the big Champions League match between Real Madrid and Arsenal?",
-        "energetic": "What an incredible European clash, with Real Madrid putting on a scoring display in London!",
-        "calm": "Real Madrid delivered another polished performance in Europe, and it's definitely worth talking about.",
-        "direct": "Real Madrid defeated Arsenal 4-2 to stay undefeated in the Champions League, so let's jump right into the details."
+        "friendly": "Hey, did you catch the news about the Women's World Cup draw today? There are already some fantastic group matchups to discuss!",
+        "energetic": "The 2027 Women's World Cup draw just happened in Brazil, and the group pairings look absolutely incredible! Are you excited for these huge international rematches?",
+        "calm": "FIFA unveiled the 2027 Women's World Cup group stage today in Rio de Janeiro. It gives us our first clear look at how the tournament schedule is taking shape.",
+        "direct": "The group stage for the 2027 FIFA Women's World Cup was officially drawn today. Let's dive right into the key matchups and what they mean for the teams."
+      },
+      "sources": [
+        {
+          "title": "news4jax.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDyE25rGWDyrM8jwjkq-9dkMmjolXW5W8dw1jbbir1QaKNsMfzranLaWLyCWSrWONBMnBuS0AgnkQfdlIUlZieUIcN3RtU_0vW46_ddMOwZzWncxcuRYuT6gZpQRwE2CB6R9y1R5JfA5IC1oUqYAdljA1IQBu2wfNT9I9MQ0sAmqpRMA3L4uIycVcf9Fc3nZt1drHuYenBO_-qrhtDjXLIKKwiymxUVjWZWuLsTSi06Kyb4_uzVvYXnkR6"
+        },
+        {
+          "title": "wuft.org",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpgM-NLFk2FZLVFjrIk3wTejklIVwTbflKQAohHTQTauCO1kTb8Mm39UMyE03mB43YTleqmqGfJqtA4hrsxhLtv-XZFS07Z5s-5kekd4yHc_Oe0T2fiIzzUn8Hg2sOojYqsDb4cESPIWOu6Ml3eHAnG8pO13oZ_dBFYEF8T7o7tkt1y2vdOoyJFZTKItUCdg=="
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-entertainment",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "headline": "Don McLean, Singer-Songwriter Behind 'American Pie,' Dies at Age 81",
+      "summary": "American folk-rock singer-songwriter Don McLean, best known for his landmark 1971 hit 'American Pie,' has died at age 81 following cardiac arrest in California. His passing has prompted global tributes across the music industry as fans and fellow artists honor his lasting cultural legacy.",
+      "question": "Is there a classic song or artist from the past that has had a big impact on your life?",
+      "coachLeads": {
+        "friendly": "Hey! Have you heard about the passing of legendary singer Don McLean? It's a sad day for music fans around the world.",
+        "energetic": "Music fans everywhere are talking about the legacy of Don McLean today! Have you ever listened to his iconic anthem 'American Pie'?",
+        "calm": "Today we are reflecting on the passing of folk icon Don McLean. His music created moments that truly defined an entire era.",
+        "direct": "Folk-rock legend Don McLean has passed away at age 81. Let's discuss his impact on music and pop culture."
       },
       "sources": [
         {
           "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8bmyTv10orcBUXNOilbcXB3oXXgzVJ3TIgVdXeX1V_ApcKfpmOHRWBNxT8j2GEN_RVNFV0lmFSSt7JkM5gh_NoOobpCshvKK-mWqD8VZmvysM_UV1C8rfcjPkIX9gQxUNq_hW-AK5uV0ORT7BIgeeq5SJyEjtujkH5KBM7XXORz9Yr28jIGFBfq0OhmhOUil4EV_Ex9qnWWg2Vhdd0HHWWQkz1wPoOx24LnG4YB7xzTGD1A-1Thc="
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKP9FbkEUMZ8Wr5ImdVcc25NSkMirD0sF1YOCAGXFqnaPe0SVPZXMRTraapOoCmIiY8HyFUS8iT1WUqDhGzK9Ki-N6zm6sUw-OULEIrFV6iVL659YJ3-7AqetwxWSSX1-UWInsm7R8SWKRTSKqvnhOhId9G9PWAXZG8y0XQJe65w=="
         },
         {
-          "title": "asiaobservers.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5ndMrmayK-pRVNJgvHteG9FrCuzxD8o5ZsgQMwVf5ffVKTif7aNx3mE_tuOMRX4i8_2NLAcfrLBPwrUfgsc-twl4Lao55-x8y4aweeo_4BWM-mBE4SboPlJlwU2VCI7Oua1yjQ4cnTrtEQtkSp24Kwg2ybWwNCBcBJK9ohJM6fJK2TA=="
-        }
-      ]
-    },
-    {
-      "id": "2026-12-11-entertainment",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "headline": "Grand Theft Auto VI Wins Game of the Year at The Game Awards 2026",
-      "summary": "Rockstar Games' Grand Theft Auto VI captured the top honor of Game of the Year at the 2026 Game Awards ceremony in Los Angeles. The blockbuster title dominated the annual industry event by winning eight awards out of its nine total nominations, including best game direction and best narrative.",
-      "question": "What qualities do you think make a video game deserving of a Game of the Year title?",
-      "coachLeads": {
-        "friendly": "Hey, have you heard the big news from The Game Awards? Grand Theft Auto VI took home the top trophy!",
-        "energetic": "Grand Theft Auto VI just swept The Game Awards and won Game of the Year! Let's talk about the biggest gaming night of the year.",
-        "calm": "The Game Awards wrapped up in Los Angeles, with Grand Theft Auto VI earning the main honor. It is a good time to look back at the biggest releases of the year.",
-        "direct": "Grand Theft Auto VI was named Game of the Year at the 2026 Game Awards after winning eight categories. Here is what you should know about the result."
-      },
-      "sources": [
+          "title": "cbsnews.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWkJEiuUVXilODTgCf3niJpjUI--CwNDXGt4uoL14WXb-abxIUmjzwOw1HJ1GHE7Eg4dSVTWKpNvtEOUMHn97vW_NmgA8xY3gmmvFsKljGTG6VXkCEFK5a5XwiFIs7Z8WCiHIyZsYNUVSpL8P9lJrDC7U9OrP6x0_9nJRWN6g="
+        },
         {
-          "title": "Google News: Entertainment",
-          "url": "https://news.google.com/search?q=Entertainment%20top%20news%202026-12-11&hl=en-US&gl=US&ceid=US:en"
+          "title": "arcamax.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqoIlV4JsgX7k-GBEfEsIkdwvk9_JepfvciZnxArUohKf2CYdiYAzKG0DgUQ4i5pQNfgLWDzKqVJp6GK2AEiICw_RfT42Q79hMmLniro96kvQgFg879acgKeXu1C04JKqnYbTMOCGeFHekzDaxVWjC1HAzij5D2Q=="
         }
       ]
     }
