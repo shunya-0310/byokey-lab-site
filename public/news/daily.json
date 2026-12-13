@@ -1,116 +1,108 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T11:07:06.408Z",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T09:06:03.410Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-12-politics_economy",
+      "id": "2026-12-13-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "Trump Announces Putin Agreed to Holiday Ceasefires and Prisoner Exchange in Ukraine",
-      "summary": "U.S. President Donald Trump announced that Russian President Vladimir Putin agreed to two temporary holiday ceasefires in Ukraine alongside plans for a major prisoner swap. The announcement marks a notable diplomatic development as international representatives continue negotiating broader post-war security arrangements.",
-      "question": "Do you think short-term holiday ceasefires can help build momentum toward lasting peace, or are they usually just temporary breaks in a conflict?",
+      "headline": "Belgian Prime Minister Bart De Wever Resigns After Budget Deadlock",
+      "summary": "Belgian Prime Minister Bart De Wever submitted his government's resignation on Saturday after his five-party coalition failed to reach an agreement on next year's budget. King Philippe accepted the resignation and tasked the administration to serve in a caretaker capacity, leaving the nation in heightened political and economic uncertainty.",
+      "question": "How do you think leaders should balance the need for fiscal discipline with maintaining political unity?",
       "coachLeads": {
-        "friendly": "Hey, have you caught the latest diplomatic news about the conflict in Ukraine? It's a really interesting topic for us to talk about today.",
-        "energetic": "There's a major new diplomatic update coming out of the Ukraine peace talks! Let me know when you're ready to dive into the details.",
-        "calm": "A significant diplomatic development was announced regarding temporary ceasefires in Ukraine. Let's take a moment to look at the facts and discuss them.",
-        "direct": "President Trump announced that Russia agreed to temporary holiday ceasefires in Ukraine. What are your thoughts on this diplomatic move?"
+        "friendly": "Hey there! Have you heard about the major political story out of Europe, where Belgium's prime minister just resigned?",
+        "energetic": "Check this out! Belgium's government just collapsed after coalition budget talks broke down!",
+        "calm": "Here is an important political story to focus on today. Belgium's prime minister has stepped down following a budget deadlock.",
+        "direct": "Belgium's prime minister resigned on Saturday after failing to pass a national budget. This is worth discussing."
       },
       "sources": [
         {
-          "title": "apnews.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXb5UCCZF2tiyOcgTB4xZ04egmc_mqN4yTp4SmreF15fB95Y-giV46wJGcVhOKD5cWu6OoxZjSQyLk7KIzWNXch8QPxtDErSRB6Ouu5QmhvmIWFX8AUSyF1kfVmdNjGQ9BBWher4-A8miweCKrpngR3FG9EVSyMEoidQ_dq4d5r2ba7nI9I0uAcxoomg78"
+          "title": "theguardian.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzcOaWAhjPWDg74k9DDv342ngqSKQtjF8cSTgNfoFClvjK-4ilRqgdGZDhLSba5gPalDHnkHLks6txfELuMZnTb6kfAjjEXlOYcrmvheM2aY5m39_xyGG9Nrok3lDIyaZ-w1XuGZEKOjkA1FWWfaHXUEk0sF0O-cF34I6gXJDdCxAtBo3y7VAY5VVat5vSCwTQxF3cj3td3vakGE0rs_Rb"
         },
         {
-          "title": "straitstimes.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHgzO1OpDt-hpPuFQxgdFH8obDwd0dF3NG0riRGvs1uBoaKOzwbMWec8StqEshq6bkUXDF9lw2uz0CAfPTL8ugS6oMR9JPkoZezq6JszhMsSlMGcyY34nhgONzREId-LYPsgrA2XnL0MW3TC09ANoQDz_XXt-rcimS9syiQcoVyvVzp_Y8Nfkr5VPsT3sXWoK5SkssKnuxExRDC0U="
-        },
-        {
-          "title": "baytobaynews.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE69EETys4k7ZDni38xD1HO48r2n6aV-DN5fi4x9zQPMZ8EGyyL0KCsR7-pNfcMdT7psCcFTK1eGOyeGXCsQmS3hW6IgHxX0UuuzOnN16ydsTPDquwD-f0OzIytZIyIjR5mKCwhL4X-kfw5o2LO6VUAwJtyt6DwD-Ofr9xlHg=="
+          "title": "jpost.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE97IXGryqZbhqhuUOhHPnicMzNyGXzlCZTQxzN5QfNWOcbK0uT4-Bp6gsylUzAoya1C7sJ0fFD6tPqsLOps5cGzzsL90zebe5OdrRDvVeo4hrw0Qvv6SRPpjSeNzct_eNf5dtj4KQVRg=="
         }
       ]
     },
     {
-      "id": "2026-12-12-technology",
+      "id": "2026-12-13-technology",
       "category": "technology",
       "categoryLabel": "Technology",
-      "headline": "Massive Data Breach Impacts Over 575,000 European Airline Passengers",
-      "summary": "A cyberattack targeting third-party payment provider APEXX has exposed personal details for more than 575,000 passengers across European budget airlines, including Ryanair and Jet2. Airlines confirmed that passenger names and booking references were accessed, leading them to suspend transactions with the payment vendor while investigations continue.",
-      "question": "How do you feel about companies sharing customer details with third-party payment processors?",
+      "headline": "US Orders Federal Cyber Review as AI-Driven Attacks Hit State Systems",
+      "summary": "President Donald Trump signed a presidential memorandum directing a broad federal cybersecurity review after AI-powered cyberattacks disrupted state unemployment and payroll systems across the United States. The federal response comes as states like Maryland declared emergencies following rapid digital disruptions targeting public infrastructure.",
+      "question": "How do you think governments and businesses should protect their digital systems against rapidly evolving AI threats?",
       "coachLeads": {
-        "friendly": "Hey there! Have you heard about the big cybersecurity incident affecting European airlines today? It's a really interesting story to discuss.",
-        "energetic": "Check this out—a major data breach just hit over half a million airline passengers! Let's jump into this story and practice your English!",
-        "calm": "A major cybersecurity story broke today involving European airlines and a payment provider. Take a look at the details, and let's talk about it whenever you are ready.",
-        "direct": "A third-party data breach just exposed details for hundreds of thousands of airline travelers. Let's discuss how this impacts digital security and travel safety."
+        "friendly": "Hey, have you caught up on the latest tech news? It looks like AI-driven cyberattacks are prompting some major security action right now.",
+        "energetic": "Check this out! A major wave of AI cyber threats just triggered a top-level government security review today!",
+        "calm": "This is worth looking into today. Rising concerns over AI-assisted cyberattacks have led to a broad federal security review.",
+        "direct": "The US government ordered a wide-reaching cybersecurity review following AI-driven attacks on state systems. Let's discuss what this means."
       },
       "sources": [
         {
-          "title": "moderndiplomacy.eu",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQ_dumOKUapz-WcgfXwdA0pwnL-koET9UlNcEiEb-JL_GaTK3-B76i0bV-NvekR6x9ZZRYCs4AiOICqNiECqUIFP_oxBGFQAuZdZfMJiFQXn6IyYt0DEnIfcazLMXaoPhrXidJ3ayc2xx-k-Vx9MPu3_8IIjzdeUxwqFOt-oPd4xrnD_j4aXSZQosyNcTiNQmaTkI-OwpPePd7tZXdSQ=="
+          "title": "pbs.org",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFO6XWz7TcXn-T609uq8gDrehk7y7fsd5n6bcevDswnkEYCQVcvCLc_V6XRjkSrxb7fDQDFVrQ3dh4MEwy-w_e8_WPyJ7dSPczIvcNVE2feu8pedPQC2_LoI0tNyis3DWY4MIErokZEr2Lpbx22GzYmQk9-rP5PYdFc_sHA0IJQ2m1K10Gdqsuiyj4nvjIL-QQAzwp5k5U662CHRJcZ8trUOhx3Ug=="
         },
         {
-          "title": "tickernews.co",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRKbC5R0FvZK1dB8J6VW8Y1nxC-BaHQuAq9m8olVi8RElcYm-3DL1vzMW_RiSwC_mRyHTzachk7Til7Axjoo-6EnQYhbzwEuMF5iS5tSs3xgq0zLvXWTO69c2MgtqLZJbjwy2UCybdns8k1Toto93aH4K_JV2BEfp4Rj9IavHyEJTO9q3WTku3tARNM2pA"
-        },
-        {
-          "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZjBBPwILXeZKTZLHcEmC0xqbVuMUhml8hN3QuhQxrDnsW1C7AZEnmCQKgRxTO86R_Ja7GUjtIqv3v3lBN8XKUaMSBhZKCjDvr9cCg9TkIoD3krDWF5_QOevlykiU63C0CeQS3Ltak0Mx-QSqso8-84dos02FZLFh-dkN0Wb8oMrKPHb9PLS1sSbtkrhlsymAdAUKsBKZat6NNgueMG7Tlbm6zU9wpzA=="
+          "title": "time.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsgIk5R5Ql96TutW7w6THciuTGNs_4graiXqbNd4xuYMK47wt7Hh4JtbZ1DnFkADBxLTT6pQ_XX4zlmA-Fs4I5fowQVCULfrn8tIUrTEpcT-5qbk_WT7w-lXSeQM9QzLwS4k5xEmdh1fiHZhL65r6XFfwegSMoYb2P34O7Scav3bSgW8JcNnmVbOfnPNTL0h9gRkT5womY6ve1Bzl9MZO05uP3hNXZ"
         }
       ]
     },
     {
-      "id": "2026-12-12-sports",
+      "id": "2026-12-13-sports",
       "category": "sports",
       "categoryLabel": "Sports",
-      "headline": "2027 FIFA Women's World Cup Draw Unveiled in Rio de Janeiro",
-      "summary": "On December 11, 2026, FIFA conducted the group-stage draw for the 2027 Women's World Cup in Rio de Janeiro, establishing the schedule for the 32 participating nations. The draw creates several high-profile group matchups, including a Group H rematch between the four-time champion United States and Sweden.",
-      "question": "Which national team matchup in the group stage are you most interested in following, and why?",
+      "headline": "Ohio State Wide Receiver Jeremiah Smith Wins the 2026 Heisman Trophy",
+      "summary": "On December 12, 2026, Ohio State wide receiver Jeremiah Smith was awarded the 92nd Heisman Trophy in New York City after leading college football with 1,572 receiving yards and 20 touchdown catches. Smith appeared on a record 96.35% of all ballots, becoming Ohio State's eighth Heisman winner and a rare wide receiver to claim the sport's top individual honor.",
+      "question": "What qualities or achievements do you think make an athlete stand out as the most valuable player in a team sport?",
       "coachLeads": {
-        "friendly": "Hey, did you catch the news about the Women's World Cup draw today? There are already some fantastic group matchups to discuss!",
-        "energetic": "The 2027 Women's World Cup draw just happened in Brazil, and the group pairings look absolutely incredible! Are you excited for these huge international rematches?",
-        "calm": "FIFA unveiled the 2027 Women's World Cup group stage today in Rio de Janeiro. It gives us our first clear look at how the tournament schedule is taking shape.",
-        "direct": "The group stage for the 2027 FIFA Women's World Cup was officially drawn today. Let's dive right into the key matchups and what they mean for the teams."
+        "friendly": "Hey, did you hear about college football's biggest individual honor? Ohio State wide receiver Jeremiah Smith just won the 2026 Heisman Trophy after a record-breaking season!",
+        "energetic": "This is major news from the sports world! Wide receiver Jeremiah Smith blew away the competition to capture the legendary Heisman Trophy!",
+        "calm": "In case you missed it over the weekend, the Heisman Trophy ceremony took place in New York. Ohio State receiver Jeremiah Smith was named the 2026 winner after a remarkable year.",
+        "direct": "Ohio State wide receiver Jeremiah Smith has officially won the 2026 Heisman Trophy. Let me know if you want to talk about why his historic season made headlines."
       },
       "sources": [
         {
-          "title": "news4jax.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDyE25rGWDyrM8jwjkq-9dkMmjolXW5W8dw1jbbir1QaKNsMfzranLaWLyCWSrWONBMnBuS0AgnkQfdlIUlZieUIcN3RtU_0vW46_ddMOwZzWncxcuRYuT6gZpQRwE2CB6R9y1R5JfA5IC1oUqYAdljA1IQBu2wfNT9I9MQ0sAmqpRMA3L4uIycVcf9Fc3nZt1drHuYenBO_-qrhtDjXLIKKwiymxUVjWZWuLsTSi06Kyb4_uzVvYXnkR6"
+          "title": "heisman.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFStNcxyh-mqnIB3xlF_pcQgh9kcONknCF2cSDU6jbLS8_Klz2MWUkh86pepr0hR5GQ_wZWYdIUDELPROZ_QgsjD6ji4C6iqSj8Kbg2RBEH9_L3tEFL8T3MylzcnnpI1pppBWENcepf-Cx_IfxT"
         },
         {
-          "title": "wuft.org",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpgM-NLFk2FZLVFjrIk3wTejklIVwTbflKQAohHTQTauCO1kTb8Mm39UMyE03mB43YTleqmqGfJqtA4hrsxhLtv-XZFS07Z5s-5kekd4yHc_Oe0T2fiIzzUn8Hg2sOojYqsDb4cESPIWOu6Ml3eHAnG8pO13oZ_dBFYEF8T7o7tkt1y2vdOoyJFZTKItUCdg=="
+          "title": "247sports.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVVhUpxadWTRNwv195Hpc-v-MQ4z8psRrbkF_99CpQaqJWDjuhaAvs_O0T6t4Dv7gzDuv_9P0Qh4WxbPfbNJEN-XRBW6Thqm3T9ytpYo4tdwc798w58FL9zQqj0maCW2ifRvOIqehFuKWiAbj4Fw4Iiw_192HijGPPRmJlXJtKM_aDQnVyIf_PtITR9FrTW9SL-vH_18vBFG32fpNBXP74_pK4w2Ma3gw3-gAhUEl3xwrF6HVA75A9op_RRHhbqGSlLK8mV64B2mNDJ-UuFIRN"
         }
       ]
     },
     {
-      "id": "2026-12-12-entertainment",
+      "id": "2026-12-13-entertainment",
       "category": "entertainment",
       "categoryLabel": "Entertainment",
-      "headline": "Don McLean, Singer-Songwriter Behind 'American Pie,' Dies at Age 81",
-      "summary": "American folk-rock singer-songwriter Don McLean, best known for his landmark 1971 hit 'American Pie,' has died at age 81 following cardiac arrest in California. His passing has prompted global tributes across the music industry as fans and fellow artists honor his lasting cultural legacy.",
-      "question": "Is there a classic song or artist from the past that has had a big impact on your life?",
+      "headline": "Grand Theft Auto VI Dominates The Game Awards 2026 with Game of the Year Win",
+      "summary": "Rockstar Games' Grand Theft Auto VI took home the coveted Game of the Year award at the 2026 Game Awards ceremony in Los Angeles. The blockbuster title dominated the annual event by winning eight awards out of its nine nominations, including top honors for narrative and direction.",
+      "question": "Why do you think video games have grown to become such major global cultural events alongside movies and music?",
       "coachLeads": {
-        "friendly": "Hey! Have you heard about the passing of legendary singer Don McLean? It's a sad day for music fans around the world.",
-        "energetic": "Music fans everywhere are talking about the legacy of Don McLean today! Have you ever listened to his iconic anthem 'American Pie'?",
-        "calm": "Today we are reflecting on the passing of folk icon Don McLean. His music created moments that truly defined an entire era.",
-        "direct": "Folk-rock legend Don McLean has passed away at age 81. Let's discuss his impact on music and pop culture."
+        "friendly": "Hey there! Did you catch the big news from the entertainment world this week?",
+        "energetic": "This is huge news for gaming and pop culture! Grand Theft Auto VI completely swept the annual Game Awards!",
+        "calm": "There is a notable story from the culture sector today. Let's talk about the big winners at this year's Game Awards.",
+        "direct": "Grand Theft Auto VI just won Game of the Year and seven other awards. Let's discuss why this news matters."
       },
       "sources": [
         {
-          "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKP9FbkEUMZ8Wr5ImdVcc25NSkMirD0sF1YOCAGXFqnaPe0SVPZXMRTraapOoCmIiY8HyFUS8iT1WUqDhGzK9Ki-N6zm6sUw-OULEIrFV6iVL659YJ3-7AqetwxWSSX1-UWInsm7R8SWKRTSKqvnhOhId9G9PWAXZG8y0XQJe65w=="
+          "title": "wikipedia.org",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcyOYGORFgjqVEYraD4KVKp6Ojz6MR2g83XH3PgY5gb6HTt0gEfm5xzL6nhiZj_XjSfkkrGszKInWJ6lZnU_GQ5GwfkoU8eJG9izbKNLDVNwAAotMu1z_vDGEB0YMfK6KIcrWnEIPe"
         },
         {
-          "title": "cbsnews.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWkJEiuUVXilODTgCf3niJpjUI--CwNDXGt4uoL14WXb-abxIUmjzwOw1HJ1GHE7Eg4dSVTWKpNvtEOUMHn97vW_NmgA8xY3gmmvFsKljGTG6VXkCEFK5a5XwiFIs7Z8WCiHIyZsYNUVSpL8P9lJrDC7U9OrP6x0_9nJRWN6g="
+          "title": "epicgames.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWKdl3h_kOZf2n37H6SCR9D0GZ3dIRdoE5HSmsih9DX4adrd3nLrNtauqX63xR34gHJN_QQaj4W83nENOep95ZK2Z_Q3mfEjH79m6Pmz4chv-Y7LkbHIDjWUghOlkbrFMdKYAcaSUBXNTducARGKB_fFK7Zm-XjS4qqPNAgD6M1uT6yVPQWGzxdF68"
         },
         {
-          "title": "arcamax.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqoIlV4JsgX7k-GBEfEsIkdwvk9_JepfvciZnxArUohKf2CYdiYAzKG0DgUQ4i5pQNfgLWDzKqVJp6GK2AEiICw_RfT42Q79hMmLniro96kvQgFg879acgKeXu1C04JKqnYbTMOCGeFHekzDaxVWjC1HAzij5D2Q=="
+          "title": "pushsquare.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ9Mfr0c-vi0p9FlW_R0pTkotuh-WkszuzR9yH9QDTeSlzBjXFeEqgceBdT0Djz2wUQSGoxwNc8uqYR4PQfPmqCPLJ1Q5it_c3L6FK-lPbg7OyFX4HEz7X08JsDuJXInD2Je6IDpo7F7FE4b3IUYS1JNerkGnt2w=="
         }
       ]
     }
