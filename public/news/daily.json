@@ -1,108 +1,108 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T09:06:03.410Z",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T09:30:27.153Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-13-politics_economy",
+      "id": "2026-12-14-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "Belgian Prime Minister Bart De Wever Resigns After Budget Deadlock",
-      "summary": "Belgian Prime Minister Bart De Wever submitted his government's resignation on Saturday after his five-party coalition failed to reach an agreement on next year's budget. King Philippe accepted the resignation and tasked the administration to serve in a caretaker capacity, leaving the nation in heightened political and economic uncertainty.",
-      "question": "How do you think leaders should balance the need for fiscal discipline with maintaining political unity?",
+      "headline": "World Leaders Gather in Miami for G20 Summit Diplomacy",
+      "summary": "Global leaders have convened in Miami for the G20 Summit to tackle pressing issues around international trade, geopolitical security, and technology governance. Early diplomatic side meetings include talks between European Union leaders and Chinese President Xi Jinping aimed at addressing economic imbalances and global stability.",
+      "question": "What major global issue do you think world leaders should prioritize most when they meet at international summits?",
       "coachLeads": {
-        "friendly": "Hey there! Have you heard about the major political story out of Europe, where Belgium's prime minister just resigned?",
-        "energetic": "Check this out! Belgium's government just collapsed after coalition budget talks broke down!",
-        "calm": "Here is an important political story to focus on today. Belgium's prime minister has stepped down following a budget deadlock.",
-        "direct": "Belgium's prime minister resigned on Saturday after failing to pass a national budget. This is worth discussing."
+        "friendly": "Hey, have you heard about the G20 Summit kicking off in Miami? It's a great chance for us to talk about world diplomacy.",
+        "energetic": "World leaders are meeting in Florida right now for the G20 Summit! Let's dive into these major political talks together.",
+        "calm": "Global leaders have gathered in Miami for the G20 Summit. This is a timely topic if you'd like to practice discussing international policy.",
+        "direct": "The G20 Summit is underway in Miami with global trade and security on the agenda. Let's discuss what this means for international relations."
       },
       "sources": [
         {
           "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzcOaWAhjPWDg74k9DDv342ngqSKQtjF8cSTgNfoFClvjK-4ilRqgdGZDhLSba5gPalDHnkHLks6txfELuMZnTb6kfAjjEXlOYcrmvheM2aY5m39_xyGG9Nrok3lDIyaZ-w1XuGZEKOjkA1FWWfaHXUEk0sF0O-cF34I6gXJDdCxAtBo3y7VAY5VVat5vSCwTQxF3cj3td3vakGE0rs_Rb"
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiw2QPXav16pjyyijJvkDgeSGjmllBZu_-SVyrGJOP9L6y22WQJmvPfzcLJMFrq4HaFQLaf1K5vFaxzqHjEPkTd0r89o73ez6vQhD-nvLQFWzlQTU9TE5vrdwXF_LQHcpDUQrX-bghR-ayqnfj6ZOpYvmHIZ5CIu84ioTn7zR35Kh6xLw90BQHOVdBk1nIlJY0gdFLHZd7qky83Y9DV-gqh5EKGxFqEQw-g2o3eeZJVjKpbyQcQICrNn_qyg9ZDXcMERLY"
         },
         {
-          "title": "jpost.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE97IXGryqZbhqhuUOhHPnicMzNyGXzlCZTQxzN5QfNWOcbK0uT4-Bp6gsylUzAoya1C7sJ0fFD6tPqsLOps5cGzzsL90zebe5OdrRDvVeo4hrw0Qvv6SRPpjSeNzct_eNf5dtj4KQVRg=="
+          "title": "europa.eu",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH77K0LgydMJQ6D2fqu8GTkjgZK1pw974fc0W873N2cEQ-sTsTXEPBsFSaThAxQGkr7eRZ1qpKZuETdvkq1E6SQPtf62YYJVijJjSrGLj5ezXhqI4xjivuF4-1FgqNg_ygg_iJVlg4QcBTYWqN_nXVqXAaMnVKESX8Y5-0MBrrf-WMx84EknZi1_NYAkidrVoBjGdO1EIlHmFFMYw-NaMvD-Qq70JPEb-kqeUMzVuZtwqTj9dVlMhvCrTwL4EoC7cILSLNLTzH99QKrqwy3I0fAtLGQVMW11mro4vPn2H8WRQvnGi2TukmGfd_O5UzGegMHQGRBjzcvFpXpr6zUHZJa9_uKTV089Px3UuhEoLSm1Tvf"
+        },
+        {
+          "title": "investing.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-rv_NjI9Yc2yAZkTkQ9wiwK7vNMYzFJyNdcjVcnlQdNAsu99XCR67OAonBwFy-IInOCqiGG4a2drD_S8oLkGQO0zIgwRUmGx8iKWuJk9XcuaVjIrDVZZRvgv7CfIcMCjxKjR7alo9vuIJV9nlrjGyv9T94vsZL-cvDx4L4szq-0KaS7Y8aVZ4zQLjTM2sxF_aDfSQTC_5fOkj3D7oJDHk-yD0"
         }
       ]
     },
     {
-      "id": "2026-12-13-technology",
+      "id": "2026-12-14-technology",
       "category": "technology",
       "categoryLabel": "Technology",
-      "headline": "US Orders Federal Cyber Review as AI-Driven Attacks Hit State Systems",
-      "summary": "President Donald Trump signed a presidential memorandum directing a broad federal cybersecurity review after AI-powered cyberattacks disrupted state unemployment and payroll systems across the United States. The federal response comes as states like Maryland declared emergencies following rapid digital disruptions targeting public infrastructure.",
-      "question": "How do you think governments and businesses should protect their digital systems against rapidly evolving AI threats?",
+      "headline": "Global Microsoft Azure Storage Outage Disrupts Business Operations and Flights Worldwide",
+      "summary": "A major Microsoft Azure storage outage on December 14 caused widespread technical disruptions and forced airlines to cancel hundreds of flights. Microsoft announced that engineers resolved the storage issue and confirmed the incident was not caused by a cyberattack.",
+      "question": "How do you think critical infrastructure and companies should handle their reliance on a few major cloud service providers?",
       "coachLeads": {
-        "friendly": "Hey, have you caught up on the latest tech news? It looks like AI-driven cyberattacks are prompting some major security action right now.",
-        "energetic": "Check this out! A major wave of AI cyber threats just triggered a top-level government security review today!",
-        "calm": "This is worth looking into today. Rising concerns over AI-assisted cyberattacks have led to a broad federal security review.",
-        "direct": "The US government ordered a wide-reaching cybersecurity review following AI-driven attacks on state systems. Let's discuss what this means."
+        "friendly": "Hey, did you hear about the massive Microsoft cloud outage today? It is surprising how much one glitch can impact daily life.",
+        "energetic": "Imagine hundreds of flights cancelled all because of a cloud storage bug! This breaking tech story is definitely worth talking about.",
+        "calm": "A widespread Microsoft Azure outage disrupted global systems today before engineers brought services back online. It raises some interesting points about technology reliance.",
+        "direct": "Microsoft Azure suffered a major global outage today that disrupted airlines and enterprise software. Let's discuss the implications of cloud dependence."
       },
       "sources": [
         {
-          "title": "pbs.org",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFO6XWz7TcXn-T609uq8gDrehk7y7fsd5n6bcevDswnkEYCQVcvCLc_V6XRjkSrxb7fDQDFVrQ3dh4MEwy-w_e8_WPyJ7dSPczIvcNVE2feu8pedPQC2_LoI0tNyis3DWY4MIErokZEr2Lpbx22GzYmQk9-rP5PYdFc_sHA0IJQ2m1K10Gdqsuiyj4nvjIL-QQAzwp5k5U662CHRJcZ8trUOhx3Ug=="
-        },
-        {
-          "title": "time.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsgIk5R5Ql96TutW7w6THciuTGNs_4graiXqbNd4xuYMK47wt7Hh4JtbZ1DnFkADBxLTT6pQ_XX4zlmA-Fs4I5fowQVCULfrn8tIUrTEpcT-5qbk_WT7w-lXSeQM9QzLwS4k5xEmdh1fiHZhL65r6XFfwegSMoYb2P34O7Scav3bSgW8JcNnmVbOfnPNTL0h9gRkT5womY6ve1Bzl9MZO05uP3hNXZ"
+          "title": "thehindu.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiBe07tk39KKKD63W3x6JCJWrmhNttr7AkWTgjtfW4Jx4_75v-ESBIaoA_3zh1SOEiRllwHB20R_o0YQTKmZ4SX1DFu3UzAtYA2Bg6gDPO7SE8ISdZ-1aSNzaig-yObxU9BqYGkyRszTL2LYzXIqAbKU8iL7nTkpg6PL3W5pZsqh5i5LGPetvuQ4MXNiP_DHyhasRm15TJUd4v7yJaCc1j92h4NRBzLyteZB8lgdkiKDLNyS7CmKpi219Ks76OMw=="
         }
       ]
     },
     {
-      "id": "2026-12-13-sports",
+      "id": "2026-12-14-sports",
       "category": "sports",
       "categoryLabel": "Sports",
-      "headline": "Ohio State Wide Receiver Jeremiah Smith Wins the 2026 Heisman Trophy",
-      "summary": "On December 12, 2026, Ohio State wide receiver Jeremiah Smith was awarded the 92nd Heisman Trophy in New York City after leading college football with 1,572 receiving yards and 20 touchdown catches. Smith appeared on a record 96.35% of all ballots, becoming Ohio State's eighth Heisman winner and a rare wide receiver to claim the sport's top individual honor.",
-      "question": "What qualities or achievements do you think make an athlete stand out as the most valuable player in a team sport?",
+      "headline": "Italy Defeats Spain 3-1 to Win First FIFA U-17 World Cup Title",
+      "summary": "Italy claimed their first-ever FIFA U-17 World Cup championship after defeating Spain 3-1 in the final in Qatar on December 13. The historic victory makes headlines today as it completes a rare double for the young Italian squad, who also won the European U-17 championship earlier this year.",
+      "question": "What qualities do you think young athletes need most to stay focused and succeed in a major international tournament?",
       "coachLeads": {
-        "friendly": "Hey, did you hear about college football's biggest individual honor? Ohio State wide receiver Jeremiah Smith just won the 2026 Heisman Trophy after a record-breaking season!",
-        "energetic": "This is major news from the sports world! Wide receiver Jeremiah Smith blew away the competition to capture the legendary Heisman Trophy!",
-        "calm": "In case you missed it over the weekend, the Heisman Trophy ceremony took place in New York. Ohio State receiver Jeremiah Smith was named the 2026 winner after a remarkable year.",
-        "direct": "Ohio State wide receiver Jeremiah Smith has officially won the 2026 Heisman Trophy. Let me know if you want to talk about why his historic season made headlines."
+        "friendly": "Hey, have you heard about the big soccer final that took place over the weekend?",
+        "energetic": "Italy just made history by winning their very first U-17 World Cup title, and it is huge news in international sports!",
+        "calm": "If you follow international sports, there was a major tournament final in Qatar yesterday where Italy secured a decisive victory.",
+        "direct": "Italy defeated Spain 3-1 on Sunday to claim their first-ever FIFA U-17 World Cup championship."
       },
       "sources": [
         {
-          "title": "heisman.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFStNcxyh-mqnIB3xlF_pcQgh9kcONknCF2cSDU6jbLS8_Klz2MWUkh86pepr0hR5GQ_wZWYdIUDELPROZ_QgsjD6ji4C6iqSj8Kbg2RBEH9_L3tEFL8T3MylzcnnpI1pppBWENcepf-Cx_IfxT"
+          "title": "fifa.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPobmFHA4J3zJgP4g9o8iB-iPMvzDuWJrRdantvEX7a5FE13BsB5aRaUSQRUFIzHP-AptBgOntI8gwvf0C7uDFe2qZT1yl5OGf5wXvfcsNltDAA6N39J0wai90BlWSb_9U0kGaVfyesuOerVvUwSDqbUBRJWKW96jm7m5YOH26W9CLCpVtLDDuyxq6CpXfDubVcYcPpoKKad4DJssaVBacvY_IEZJWt6GMnJmfS7E="
         },
         {
-          "title": "247sports.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVVhUpxadWTRNwv195Hpc-v-MQ4z8psRrbkF_99CpQaqJWDjuhaAvs_O0T6t4Dv7gzDuv_9P0Qh4WxbPfbNJEN-XRBW6Thqm3T9ytpYo4tdwc798w58FL9zQqj0maCW2ifRvOIqehFuKWiAbj4Fw4Iiw_192HijGPPRmJlXJtKM_aDQnVyIf_PtITR9FrTW9SL-vH_18vBFG32fpNBXP74_pK4w2Ma3gw3-gAhUEl3xwrF6HVA75A9op_RRHhbqGSlLK8mV64B2mNDJ-UuFIRN"
+          "title": "channelnewsasia.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAongQ17GwNt5hmep-T1pyQudVfb9F0Tz78j2IinIAawchBfpKQIAIBymF2StOS2egGmF3u2lZ2EvcLh_wJ21LpBsHsoMC_8eUUXNRTzZWTAuSugIY3nubpKM5WQJwWGJNxpZfZsVfSc20lQD2-kaUa8RH1pVUG92rfdmghKeoOQO9AvEQ6nQFd-EkAhaqjuR72tpf"
         }
       ]
     },
     {
-      "id": "2026-12-13-entertainment",
+      "id": "2026-12-14-entertainment",
       "category": "entertainment",
       "categoryLabel": "Entertainment",
-      "headline": "Grand Theft Auto VI Dominates The Game Awards 2026 with Game of the Year Win",
-      "summary": "Rockstar Games' Grand Theft Auto VI took home the coveted Game of the Year award at the 2026 Game Awards ceremony in Los Angeles. The blockbuster title dominated the annual event by winning eight awards out of its nine nominations, including top honors for narrative and direction.",
-      "question": "Why do you think video games have grown to become such major global cultural events alongside movies and music?",
+      "headline": "Faith-Based Film 'Zero A.D.' Tops North American Weekend Box Office",
+      "summary": "Angel Studios' biblical drama 'Zero A.D.: The Birth of Christ' debuted at number one at the North American box office over the weekend with an estimated $14 million in ticket sales. The film narrowly unseated 'The Hunger Games: Sunrise on the Reaping' from the top spot right before major holiday blockbusters hit theaters.",
+      "question": "Do you prefer watching movies in a theater or streaming them at home, and what makes that experience special for you?",
       "coachLeads": {
-        "friendly": "Hey there! Did you catch the big news from the entertainment world this week?",
-        "energetic": "This is huge news for gaming and pop culture! Grand Theft Auto VI completely swept the annual Game Awards!",
-        "calm": "There is a notable story from the culture sector today. Let's talk about the big winners at this year's Game Awards.",
-        "direct": "Grand Theft Auto VI just won Game of the Year and seven other awards. Let's discuss why this news matters."
+        "friendly": "Hey, have you checked out the latest movie box office numbers from this weekend? There is a fresh story at the top of the charts worth talking about!",
+        "energetic": "A brand-new movie just took the number one spot at the box office! Let's jump right into what is happening in theaters this week.",
+        "calm": "There was an unexpected shift at the top of the weekend box office chart. It is an interesting moment to talk about what draws audiences into theaters.",
+        "direct": "A new release just dethroned the top movie at the weekend box office. Let's discuss your movie habits and what you like to watch."
       },
       "sources": [
         {
-          "title": "wikipedia.org",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcyOYGORFgjqVEYraD4KVKp6Ojz6MR2g83XH3PgY5gb6HTt0gEfm5xzL6nhiZj_XjSfkkrGszKInWJ6lZnU_GQ5GwfkoU8eJG9izbKNLDVNwAAotMu1z_vDGEB0YMfK6KIcrWnEIPe"
+          "title": "411mania.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjHd5y6LxkCI8aS7hOntAI5QrbSJgilabPYBx4zTp7IpsTrEFt8bL_Epcgzh1SwMITUDYRrcAU9ABIER_6_Ojq4hY4H6I7UN2dFyUw4AL5dtiDxD3LGpRg-hYZce7D2DI_qGAGEY5sbd2rhMAKbWBfSRLL7K6XWZmOsK31jBVJxk-RPBYOOA=="
         },
         {
-          "title": "epicgames.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWKdl3h_kOZf2n37H6SCR9D0GZ3dIRdoE5HSmsih9DX4adrd3nLrNtauqX63xR34gHJN_QQaj4W83nENOep95ZK2Z_Q3mfEjH79m6Pmz4chv-Y7LkbHIDjWUghOlkbrFMdKYAcaSUBXNTducARGKB_fFK7Zm-XjS4qqPNAgD6M1uT6yVPQWGzxdF68"
+          "title": "mapmytimes.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAmeDwhnAJv-zjpuuwFMVkF6vPuTMt79HGDWivTE7yq0XB4WLb9DRMsa8Xc1yDPaCShTBpZ6ltBiGIp6SVjfvYSZ5dCbmgNc512__q2s8RDlJXIRhmw-iKGhjhe_Nxi5F8ro5wjhI8dbEIrDLKLwuRycvTX4s6LatnVly-olRLZChAu0j6aj2VRyWeA3Vi12-J5-UgW47rAftUoO52-DXlyl8LuxYuuSfk_A=="
         },
         {
-          "title": "pushsquare.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ9Mfr0c-vi0p9FlW_R0pTkotuh-WkszuzR9yH9QDTeSlzBjXFeEqgceBdT0Djz2wUQSGoxwNc8uqYR4PQfPmqCPLJ1Q5it_c3L6FK-lPbg7OyFX4HEz7X08JsDuJXInD2Je6IDpo7F7FE4b3IUYS1JNerkGnt2w=="
+          "title": "wdwnt.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_BR-U2Z7EQVH3JD06kbgcrufL6oJ20tjBj-OKulHTNvWPj0lYu3NAOeuT5xkuxYMeCnD8kJCtaKvZWLtqjYlgs9cLkkyyxwHvIE9U8yv9iiUDRJGlIrVBmHSrsfiJ2wOK0IWBiI3ceKuo4XM428m8NRORQWl1ZdRvYz9jZCnFPRQg81SvmLxm9Y0m9K_Zt5vFy6hqFCNWA3TiJu6YX6HBbrAY4bIhVJTlUZ-Lc2NZn91x5UnvjO9zY3MLlH7fhC9OWkvTVA=="
         }
       ]
     }
