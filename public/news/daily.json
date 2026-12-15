@@ -1,108 +1,112 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T09:30:27.153Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T15:24:48.749Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-14-politics_economy",
+      "id": "2026-12-16-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "World Leaders Gather in Miami for G20 Summit Diplomacy",
-      "summary": "Global leaders have convened in Miami for the G20 Summit to tackle pressing issues around international trade, geopolitical security, and technology governance. Early diplomatic side meetings include talks between European Union leaders and Chinese President Xi Jinping aimed at addressing economic imbalances and global stability.",
-      "question": "What major global issue do you think world leaders should prioritize most when they meet at international summits?",
+      "headline": "U.S. and Vietnam Sign Landmark Trade Deal at G20 Summit",
+      "summary": "During the Group of 20 summit in Florida, the United States and Vietnam signed a major bilateral trade agreement aimed at eliminating tariffs on U.S. exports and easing market barriers. The agreement includes multi-billion-dollar deals for Vietnam to purchase American Boeing aircraft, defense equipment, and agricultural goods.",
+      "question": "How do you think large international trade agreements impact global economic stability and everyday consumers?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about the G20 Summit kicking off in Miami? It's a great chance for us to talk about world diplomacy.",
-        "energetic": "World leaders are meeting in Florida right now for the G20 Summit! Let's dive into these major political talks together.",
-        "calm": "Global leaders have gathered in Miami for the G20 Summit. This is a timely topic if you'd like to practice discussing international policy.",
-        "direct": "The G20 Summit is underway in Miami with global trade and security on the agenda. Let's discuss what this means for international relations."
+        "friendly": "Hey, have you heard about the new trade deal signed at the G20 summit? It's a major step forward for economic ties between the U.S. and Vietnam.",
+        "energetic": "Check this out! A major trade agreement between the U.S. and Vietnam was just signed at the G20 summit, and it's making huge waves in the business world today!",
+        "calm": "The G20 summit brought a key economic development today with a new trade deal between the U.S. and Vietnam. It's a great story to unpack together.",
+        "direct": "The U.S. and Vietnam just finalized a significant trade agreement at the G20 summit in Florida. Let's talk about what happened and why it matters."
       },
       "sources": [
         {
-          "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiw2QPXav16pjyyijJvkDgeSGjmllBZu_-SVyrGJOP9L6y22WQJmvPfzcLJMFrq4HaFQLaf1K5vFaxzqHjEPkTd0r89o73ez6vQhD-nvLQFWzlQTU9TE5vrdwXF_LQHcpDUQrX-bghR-ayqnfj6ZOpYvmHIZ5CIu84ioTn7zR35Kh6xLw90BQHOVdBk1nIlJY0gdFLHZd7qky83Y9DV-gqh5EKGxFqEQw-g2o3eeZJVjKpbyQcQICrNn_qyg9ZDXcMERLY"
+          "title": "whitehouse.gov",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPvm7Kc0afhui7CgIMJ_K4bNWMejEGM1KbmeeUqngItypT_T-Fz2ZBFDVCYqw-P59LY8ZlpXTXWa6Zu_F47Tw8-bNcCjomxc8pmr7NwOiWKKxURLwpVghZVi6SS7tN4nxY5UyKy_PGGDukRbMEzEuFG7OCrr4J8A2ktcYvia_9EJb0AQoUvyK1r1knmV6kYxTqIA7s75VL0G1gShgd9yQ9vHVBbeYL3hEU9TDYc_MI0aLIfQo1wENnr5Gybyvq9GnfUNANhkNzgXx2dQrnxFffV5f8CgeHQ1K8WJmG7QwQkULpyFQmdPc1kdPuVWV143DEniIy5oSNf9lW"
         },
         {
-          "title": "europa.eu",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH77K0LgydMJQ6D2fqu8GTkjgZK1pw974fc0W873N2cEQ-sTsTXEPBsFSaThAxQGkr7eRZ1qpKZuETdvkq1E6SQPtf62YYJVijJjSrGLj5ezXhqI4xjivuF4-1FgqNg_ygg_iJVlg4QcBTYWqN_nXVqXAaMnVKESX8Y5-0MBrrf-WMx84EknZi1_NYAkidrVoBjGdO1EIlHmFFMYw-NaMvD-Qq70JPEb-kqeUMzVuZtwqTj9dVlMhvCrTwL4EoC7cILSLNLTzH99QKrqwy3I0fAtLGQVMW11mro4vPn2H8WRQvnGi2TukmGfd_O5UzGegMHQGRBjzcvFpXpr6zUHZJa9_uKTV089Px3UuhEoLSm1Tvf"
-        },
-        {
-          "title": "investing.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-rv_NjI9Yc2yAZkTkQ9wiwK7vNMYzFJyNdcjVcnlQdNAsu99XCR67OAonBwFy-IInOCqiGG4a2drD_S8oLkGQO0zIgwRUmGx8iKWuJk9XcuaVjIrDVZZRvgv7CfIcMCjxKjR7alo9vuIJV9nlrjGyv9T94vsZL-cvDx4L4szq-0KaS7Y8aVZ4zQLjTM2sxF_aDfSQTC_5fOkj3D7oJDHk-yD0"
+          "title": "washingtonpost.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlLR05JhVjV1nHXB-jl-Rw6EZ3g2f1GsXnrHHnM50k00H11o2q_Uxb32_zL_VKbn34crmhgIb5XF90XYF_GqUjdRXKD6JE2M5OJnNV-yNlb_toTam9vPJCes8aT1VTtP7ZhxuRzWxGPTZVHtKpC7KcMXh-jhBENIWiqZoAqi0IzveNumAfwwscMCbxWt6YIWB_JAalRgNBOJZrI21uryJbf7x9wvbAZb_8ZxB-zDybrV5xXXem2jh4-Q=="
         }
       ]
     },
     {
-      "id": "2026-12-14-technology",
+      "id": "2026-12-16-technology",
       "category": "technology",
       "categoryLabel": "Technology",
-      "headline": "Global Microsoft Azure Storage Outage Disrupts Business Operations and Flights Worldwide",
-      "summary": "A major Microsoft Azure storage outage on December 14 caused widespread technical disruptions and forced airlines to cancel hundreds of flights. Microsoft announced that engineers resolved the storage issue and confirmed the incident was not caused by a cyberattack.",
-      "question": "How do you think critical infrastructure and companies should handle their reliance on a few major cloud service providers?",
+      "headline": "AI-Powered Cyberattack Breaches NASA and U.S. Government Agencies",
+      "summary": "Cybersecurity researchers revealed that an AI-driven hacking campaign compromised over 80 U.S. government servers, including systems at NASA and key Department of Energy facilities. The rapid breach exploited a newly disclosed Microsoft web server vulnerability to steal login credentials and internal files, sparking urgent warnings about automated cyber threats.",
+      "question": "How do you think organizations should balance adopting artificial intelligence with defending against AI-driven security risks?",
       "coachLeads": {
-        "friendly": "Hey, did you hear about the massive Microsoft cloud outage today? It is surprising how much one glitch can impact daily life.",
-        "energetic": "Imagine hundreds of flights cancelled all because of a cloud storage bug! This breaking tech story is definitely worth talking about.",
-        "calm": "A widespread Microsoft Azure outage disrupted global systems today before engineers brought services back online. It raises some interesting points about technology reliance.",
-        "direct": "Microsoft Azure suffered a major global outage today that disrupted airlines and enterprise software. Let's discuss the implications of cloud dependence."
+        "friendly": "Hey, did you catch the news about that major cyberattack on NASA? It's definitely worth talking about how AI is changing online security.",
+        "energetic": "Check this out! AI-driven hackers just breached major U.S. government servers including NASA, and it's sending shockwaves through the tech world!",
+        "calm": "There is an important cybersecurity update today regarding an AI-assisted breach of several government agencies. Let's break down what happened and what it means.",
+        "direct": "AI tools were just used in a massive cyberattack targeting NASA and other federal agencies. We should discuss the implications of this event today."
       },
       "sources": [
         {
-          "title": "thehindu.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiBe07tk39KKKD63W3x6JCJWrmhNttr7AkWTgjtfW4Jx4_75v-ESBIaoA_3zh1SOEiRllwHB20R_o0YQTKmZ4SX1DFu3UzAtYA2Bg6gDPO7SE8ISdZ-1aSNzaig-yObxU9BqYGkyRszTL2LYzXIqAbKU8iL7nTkpg6PL3W5pZsqh5i5LGPetvuQ4MXNiP_DHyhasRm15TJUd4v7yJaCc1j92h4NRBzLyteZB8lgdkiKDLNyS7CmKpi219Ks76OMw=="
+          "title": "canadianinquirer.net",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMwPoEvvEikctkVstUrMbfJs7bkiEu7dv-1KQOwtO7sk59dQbD6YVDPmULsv4oA7eAcNI4RAKVMmmr-hYDK0A6UqB7kpfETZaOVbfGAtKHRj0NgMLhHRky-H5I9HHw8jDuvZ34gBL9soId5tuwolt97phiIhz7x_XauzkqqOe_BnrxpO8aBAwRRRvz44b6Pg0sdm8fsIbNF6CEZKDY7TxNum4VUUqAMr9B8gQWJ55uqw=="
+        },
+        {
+          "title": "techtimes.co.uk",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEsESBdU-pYx4h5bdoBfoRFeVTo-pfmamI6xqqrcmSA2hqkAe2ENKLi5UCu2xonHd1HaC6CZ_iYJ3XQx_VuVsAqobdEWlCdjspwo1Hnn-e8htQZkqet_ln4Y_kOBTBLooF80ukH_nuS30hb4b6N5DUP1A5I4ggcAwqXURxjfCnsLnxhuaBtw=="
+        },
+        {
+          "title": "theonlinecitizen.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgn-4YZ1U0mSa5fmPpAr24ayLvp4BT-iR1DnwCz7zBtrRZHGY4ZqnixqJv1bw_GbFZNAZWfAjW0Naal-nS_xVBpgGHPO9YqkL_QuO1tJMViYi2ODeZz7zel-s4OQCDs5kQoHV5I6nNkc9foxwjCy46Eadtk4FvMTDByE05H6u5Q5OMYeq5n23LY1n5jdR6ZhbgAhb-16Y_YOeZAgX6XULHs2yNtwzlZfijYN7LPCwMjDOf5eSCJ-pbKi9Col9UIGNdjCOH1IBgRBwvuBUIOac="
         }
       ]
     },
     {
-      "id": "2026-12-14-sports",
+      "id": "2026-12-16-sports",
       "category": "sports",
       "categoryLabel": "Sports",
-      "headline": "Italy Defeats Spain 3-1 to Win First FIFA U-17 World Cup Title",
-      "summary": "Italy claimed their first-ever FIFA U-17 World Cup championship after defeating Spain 3-1 in the final in Qatar on December 13. The historic victory makes headlines today as it completes a rare double for the young Italian squad, who also won the European U-17 championship earlier this year.",
-      "question": "What qualities do you think young athletes need most to stay focused and succeed in a major international tournament?",
+      "headline": "European Soccer Bodies Agree on Mandatory Rest Periods to Protect Players from Overload",
+      "summary": "On December 15, major European football organizations, including UEFA and players' union FIFPRO Europe, adopted a landmark joint resolution guaranteeing athletes a mandatory three-week off-season break and at least two full days of rest between matches. The policy directly addresses rising concerns over player fatigue from congested match schedules and will serve as Europe's official proposal for FIFA's future international calendars.",
+      "question": "Do you think setting mandatory rest periods will help improve player performance and reduce injuries in modern sports?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about the big soccer final that took place over the weekend?",
-        "energetic": "Italy just made history by winning their very first U-17 World Cup title, and it is huge news in international sports!",
-        "calm": "If you follow international sports, there was a major tournament final in Qatar yesterday where Italy secured a decisive victory.",
-        "direct": "Italy defeated Spain 3-1 on Sunday to claim their first-ever FIFA U-17 World Cup championship."
+        "friendly": "Did you hear about the new rest rules for European soccer players? It looks like they are finally getting some guaranteed time off to recover!",
+        "energetic": "Check this out! Major European football organizations just united to enforce mandatory breaks and protect players from burnout!",
+        "calm": "European soccer leaders have reached a significant agreement on player rest rules. It is an important step toward safeguarding athlete health amidst packed schedules.",
+        "direct": "European soccer bodies just instituted mandatory rest rules, including a three-week off-season break. Let's talk about how this could impact top-level sports."
       },
       "sources": [
         {
-          "title": "fifa.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPobmFHA4J3zJgP4g9o8iB-iPMvzDuWJrRdantvEX7a5FE13BsB5aRaUSQRUFIzHP-AptBgOntI8gwvf0C7uDFe2qZT1yl5OGf5wXvfcsNltDAA6N39J0wai90BlWSb_9U0kGaVfyesuOerVvUwSDqbUBRJWKW96jm7m5YOH26W9CLCpVtLDDuyxq6CpXfDubVcYcPpoKKad4DJssaVBacvY_IEZJWt6GMnJmfS7E="
+          "title": "anews.com.tr",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAdn1q2qGhXRVateJvAMomvgX0wjWQ2XTIG8idCKq8dZbtbjhCSlbnpzojgfyukzzWGJe3UHdwJCG2ki_jv-YModBbuzlpZ8TMEmmFoLUv_avgcj9ptTJ1g3-QzAN9JNgXP6zEI5nZK4WLqCzJwgDsobyWwlu4Lr2-2be28yxWQEJP7T2tHltccrd-hZVJN3iiBQcLQUn-U28ieNvPm9DyNk5FK9_NKQ=="
         },
         {
-          "title": "channelnewsasia.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAongQ17GwNt5hmep-T1pyQudVfb9F0Tz78j2IinIAawchBfpKQIAIBymF2StOS2egGmF3u2lZ2EvcLh_wJ21LpBsHsoMC_8eUUXNRTzZWTAuSugIY3nubpKM5WQJwWGJNxpZfZsVfSc20lQD2-kaUa8RH1pVUG92rfdmghKeoOQO9AvEQ6nQFd-EkAhaqjuR72tpf"
+          "title": "karlobag.eu",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFARq9wHEcZCXXmq7Dxia0Y0_RlMnDUwUay7eznUqWv0XSMKhxhTn7gM5lCFLqy70kdcAHVSbCvS4CGQumZlZhM7h3X11yVuULmb0-Zsf1VCqSMZjrdGbPzOmHd6qR_j7y86klPKGMGpdgm5I72MmqDeI_sK_yWjY2_AsoOAcn_nefQc6aej27n3d2JS9z7JXx7DAvp_yRml1UpXxcccZDXkRRVv0Mm2_y0v4="
+        },
+        {
+          "title": "newsday.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHofYczqk8SuoIwP62EtN8EYxHJE4lmm3bqNlWYuWge7I2u_qZpjX_HxSduYJygojBRYhPDw-Hbi1qcVnBSHpjYdvuQ1eynuK3qAcnd-qtaIw2Ih9byfRXDvpBPgXtMxY0l_U8nKk1TAXtc8q1t1xCzHWrmP8l071M25KBsNTZq-kMl"
         }
       ]
     },
     {
-      "id": "2026-12-14-entertainment",
+      "id": "2026-12-16-entertainment",
       "category": "entertainment",
       "categoryLabel": "Entertainment",
-      "headline": "Faith-Based Film 'Zero A.D.' Tops North American Weekend Box Office",
-      "summary": "Angel Studios' biblical drama 'Zero A.D.: The Birth of Christ' debuted at number one at the North American box office over the weekend with an estimated $14 million in ticket sales. The film narrowly unseated 'The Hunger Games: Sunrise on the Reaping' from the top spot right before major holiday blockbusters hit theaters.",
-      "question": "Do you prefer watching movies in a theater or streaming them at home, and what makes that experience special for you?",
+      "headline": "Robert Downey Jr. Honored with Star on Hollywood Walk of Fame",
+      "summary": "On December 15, 2026, Oscar-winning actor Robert Downey Jr. received the 2,866th star on the Hollywood Walk of Fame during a ceremony in Los Angeles. Longtime collaborators Jon Favreau and Jodie Foster joined the event as guest speakers to celebrate his decades-long career in film.",
+      "question": "Which performance or movie role of Robert Downey Jr. do you find most memorable, and why?",
       "coachLeads": {
-        "friendly": "Hey, have you checked out the latest movie box office numbers from this weekend? There is a fresh story at the top of the charts worth talking about!",
-        "energetic": "A brand-new movie just took the number one spot at the box office! Let's jump right into what is happening in theaters this week.",
-        "calm": "There was an unexpected shift at the top of the weekend box office chart. It is an interesting moment to talk about what draws audiences into theaters.",
-        "direct": "A new release just dethroned the top movie at the weekend box office. Let's discuss your movie habits and what you like to watch."
+        "friendly": "Hey, did you hear that Robert Downey Jr. just got his star on the Hollywood Walk of Fame today?",
+        "energetic": "Huge news from Hollywood today! Robert Downey Jr. officially received his long-awaited star on the Walk of Fame!",
+        "calm": "Robert Downey Jr. was honored with a star on the Hollywood Walk of Fame today. It's a nice opportunity to look back on his career.",
+        "direct": "Robert Downey Jr. received his star on the Hollywood Walk of Fame today. Let's talk about your favorite movies of his."
       },
       "sources": [
         {
-          "title": "411mania.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjHd5y6LxkCI8aS7hOntAI5QrbSJgilabPYBx4zTp7IpsTrEFt8bL_Epcgzh1SwMITUDYRrcAU9ABIER_6_Ojq4hY4H6I7UN2dFyUw4AL5dtiDxD3LGpRg-hYZce7D2DI_qGAGEY5sbd2rhMAKbWBfSRLL7K6XWZmOsK31jBVJxk-RPBYOOA=="
+          "title": "indiatimes.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE01JWZ4Z5kAzu3Mg5ugQIFESKOfQ_jC3mWr_sxGiOp2a_0KPXj_n2lqksRW5eHQlLgp85tPLCaJUHZbsKfAO6OKzy118Sd0wjMoQeE2P2fjZwx-8H-vkm6YgP5iWBRZPvkrwjAwBAFtlS-T3gfKvBJ7jq4EHsMnkoHlW1zxdmh1JbNPJx4wPPmC_4zP9X6rhzTCbvxYhVE-cFHM3n8WoFiPAsyk_KINBlLxA03pX6nnsNESzli8JIfFx2cLoN08SvGSMcf7J3ePFhAYt_reOMctfs7e-HfUGYLIx8IDFk4OXClGBP-SKx_ddzrskmS5u9b_hosfroRbF2ADmy0Eo7-wqC4YfUKyronJVh-dFOgqHK_Mfn0yR_rrqM="
         },
         {
-          "title": "mapmytimes.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAmeDwhnAJv-zjpuuwFMVkF6vPuTMt79HGDWivTE7yq0XB4WLb9DRMsa8Xc1yDPaCShTBpZ6ltBiGIp6SVjfvYSZ5dCbmgNc512__q2s8RDlJXIRhmw-iKGhjhe_Nxi5F8ro5wjhI8dbEIrDLKLwuRycvTX4s6LatnVly-olRLZChAu0j6aj2VRyWeA3Vi12-J5-UgW47rAftUoO52-DXlyl8LuxYuuSfk_A=="
-        },
-        {
-          "title": "wdwnt.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_BR-U2Z7EQVH3JD06kbgcrufL6oJ20tjBj-OKulHTNvWPj0lYu3NAOeuT5xkuxYMeCnD8kJCtaKvZWLtqjYlgs9cLkkyyxwHvIE9U8yv9iiUDRJGlIrVBmHSrsfiJ2wOK0IWBiI3ceKuo4XM428m8NRORQWl1ZdRvYz9jZCnFPRQg81SvmLxm9Y0m9K_Zt5vFy6hqFCNWA3TiJu6YX6HBbrAY4bIhVJTlUZ-Lc2NZn91x5UnvjO9zY3MLlH7fhC9OWkvTVA=="
+          "title": "ma.to",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwT2-oo4QTpc4RG_zH4RXt_IKFdB1KanVcSi7XSYytB8n7e0g8vY1IQ9RAG7k6kUV-qNQJQmW_2Ztu9g2W6cF7i8xtvRRQxwiiVSuYsTfLdDKkvGhHBI3OXA3zYRdN30EKYsUwebibI1tBscuTn-YT-yR9__ro"
         }
       ]
     }
