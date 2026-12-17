@@ -1,120 +1,104 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T09:29:57.756Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T01:46:44.520Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-16-politics_economy",
+      "id": "2026-12-17-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "2026 G20 Summit Concludes in Miami with Doral Declaration and High-Level U.S.-China Talks",
-      "summary": "The 2026 G20 Summit concluded in Miami with the release of the Doral Declaration, focusing on global economic growth, energy security, and artificial intelligence. Following the gathering, U.S. President Donald Trump and Chinese President Xi Jinping held bilateral talks over dinner to discuss trade, semiconductor cooperation, and technology guardrails.",
-      "question": "How do you think international leaders should collaborate to balance technological innovation with global security?",
+      "headline": "Russia and Ukraine Execute Largest Prisoner Swap of the War",
+      "summary": "Russia and Ukraine have exchanged 1,000 prisoners of war in a U.S.-brokered deal, marking the largest prisoner swap since the conflict began. This major diplomatic development brings hundreds of captives home on both sides while focusing global attention on potential peace negotiations.",
+      "question": "What role do major prisoner exchanges play in building momentum toward broader diplomatic peace talks?",
       "coachLeads": {
-        "friendly": "Hey! The G20 summit in Miami just wrapped up with some major international agreements—have you heard the news yet?",
-        "energetic": "World leaders just finished big negotiations in Florida, including high-stakes talks on AI and global trade! Let's dive right into what happened.",
-        "calm": "The G20 summit recently wrapped up in Miami, bringing global economic policies and technology discussions into focus.",
-        "direct": "The 2026 G20 summit just concluded in Miami with a final declaration and key U.S.-China talks."
+        "friendly": "Hey there! Have you heard about the huge prisoner swap between Russia and Ukraine today?",
+        "energetic": "Check this out! Russia and Ukraine just completed their biggest prisoner exchange yet, and it is making global headlines!",
+        "calm": "A major diplomatic milestone occurred today as Russia and Ukraine completed a landmark prisoner exchange. It is a story well worth discussing.",
+        "direct": "Russia and Ukraine have completed a historic 1,000-person prisoner exchange. Let's talk about what this means for ongoing diplomatic efforts."
       },
       "sources": [
         {
-          "title": "cbsnews.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUaIeKPUcHUwuslXF2B-qSrg7RynQKoXkX4sflvYI1NaYdR5orfTVKO7iS9b3qO1WKsIR5uCVb2-1RZa3sadEXie3yq9ti8CaaiAMsJmFMSAEpdD8fi8N8bjkd5qSo_d1mhNmir8cRSqwMBuZMvfJXpuMOsrkQokybTlLg7RBxBbDavIwXjL828DAU8xHk6I47n_dM01itZQ=="
+          "title": "youtube.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEi8LcJ4w9dLtVtWaOovUH52ZDWxx24jNH3LI-RmwZLB5BUIwEUzYNBhkgWmbdB4UCNmXwComlitieIZP-e0dMFYLmysO9Lv97CSSvbplZ9Iw8lM8D77Z-X1OvK2SbuGjE="
         },
         {
-          "title": "people.cn",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsSjeYYMZZAWF5NCRaoGz6M84uAWaZ8m6bdHDDWnSVXbcskqzIQp4TTBc3vsi2hLtGFNyNZI3IRUDjDxtAX4QmaCMFrfJnmq-WQz4j9vFwZnCjVy3emK6tf5mVkbCBGTye2KgWEqIow8wHudKw"
-        },
-        {
-          "title": "ft.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQqjrxwe5Mn1lgHcgXJO5gKMJ810TIxUDQVUtflhVkFs5s_2Ys77GNRqPWiH57RNoD8r34ezm60peyicGRPnYYm50PtNMvX4O2-gdwmPou7I5_8EZeD7L85IeNviG6mpyZepnsb09LOEftlCDxXu1JUdfH_lI2JUHEWQ8okVJmrZnYl-I="
+          "title": "fdd.org",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9aQ2DXH48qIX80HnGVRMqKFmUSJO5FMHF-uuepMj7OlWD8Lxi64C9TOzTc7JclKxcjs9BOZaETGQCBG-wiSHl7SD_9ZLqhSEbiXl5ud9gN861Va88AN4d2e_6PI4YT_XBumWEFXdtIh-K"
         }
       ]
     },
     {
-      "id": "2026-12-16-technology",
+      "id": "2026-12-17-technology",
       "category": "technology",
       "categoryLabel": "Technology",
-      "headline": "AI-Powered Cyberattack Targets NASA and Dozens of U.S. Agencies",
-      "summary": "Reports revealed that an artificial intelligence-driven cyberattack breached network systems across roughly 80 U.S. government entities, including NASA and the Department of Energy, by exploiting a Microsoft web server vulnerability. The widespread intrusion has drawn global attention as automated AI frameworks increasingly accelerate the speed and scale of cyber threats.",
-      "question": "How do you think organizations and governments should prepare for cyberattacks driven by artificial intelligence?",
+      "headline": "Four US States Sue Major Tech Firms to Block Unregulated Frontier AI",
+      "summary": "A bipartisan group of four U.S. state attorneys general filed a federal lawsuit against leading American and Chinese AI developers, including OpenAI, Google, Meta, Anthropic, and DeepSeek. The suit seeks an injunction to pause the training and release of high-risk artificial intelligence models until independent safety oversight is established.",
+      "question": "Do you think governments should have the authority to pause advanced AI development until strict safety checks are in place?",
       "coachLeads": {
-        "friendly": "Hey there! Have you seen the news about an AI cyberattack hitting NASA? It's a really interesting topic to dive into today.",
-        "energetic": "Check this out! AI is making major waves in cybersecurity after hackers targeted dozens of U.S. agencies, including NASA! Let's talk about what this means!",
-        "calm": "There's a significant story unfolding today about an AI-assisted cyberattack on NASA and other U.S. agencies. Take a look when you're ready, and we can discuss it together.",
-        "direct": "A major AI-driven cyberattack recently struck NASA and nearly 80 U.S. government agencies. Let me know your thoughts on how security teams should respond."
+        "friendly": "Hey, did you hear about the four states suing major AI companies over safety concerns? It is a really interesting story, and I would love to chat about it!",
+        "energetic": "This is huge news—four state attorneys general just sued top American and Chinese AI labs to demand independent safety oversight! Let's dive right into what this means for tech.",
+        "calm": "A significant federal lawsuit was filed against leading AI companies regarding safety regulations. Whenever you are ready, we can talk about your views on technology safety.",
+        "direct": "Four U.S. state attorneys general sued major AI companies to halt unregulated releases until safety controls are established. What is your perspective on regulating AI?"
       },
       "sources": [
         {
-          "title": "wbal.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKpQEroGWIBYHZHKMVNMudUnpo60thW5jSIfRK3zmIEIbjEDU4fyLmPZqs3hFOZlCHFl8T52WEYkWZCC21zu3EKCtY-Y_MDRnIFAI6B9gMz8BhmwHD8gUdXs8hp8NzECa0KtnFDV6xDZad0XsxaexvmzNnTgMso_LaKB4khLkUz1f2h7HPipJtVEAsT5Q_VxwYUhgD41j2CeoyLFEcQTegYwAT-g=="
-        },
-        {
-          "title": "usaherald.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQvOZCJkiFQXxPNhLf9Y2mns8s0YJNkTA_WBoTzAyRNmbt_H1leqjCFlC5J183dpF2QNd_dG1qYlN2KDoErBWh_FeW1G_By_etgWR9sa3faoLVE21zVaeqdhPGKvsI1dJCUKvZWsnI6TAuwID_cDSHT4e7EeUt8VezTCZ5"
+          "title": "transparencycoalition.ai",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3g2fXM7Bbyyb7-WpsUkdr9alwhn_zIChUIyRZumrVhRu1fPfD5V-IlmNV5DGdHzJ1b6_XAiegKpY_MJW8xziHvLLkfAhkebRh3RH9geh9vmzgg_ECvW2gnNy3nyupiYNlXFUtGfi_zDOMqJ0rrkaNY_4jRiVXCHMoFNTf8dvxJ00PCJMRx6YmTFl6be0pjiaowbxIiwrAUn0VhRuzkoLYwo4AuLMp6I30M54GlPy-EW9ua-AEA9r95Q=="
         },
         {
           "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSASOqAp8nc6CoGHi2Ioe4StukAuN-EHy3R1FvsBbUlRYVqQ6enD8GAtCZxsysUeJzsBdSod17iQcg2hqDsQ0yZIlA4B6kIj0eNcqycF4mSjAT9vM7XMgfJNnQ1g2kRywqTdutMZ2jxpv1OwSqEAK3n-pC36GlCyv8Ixl7Yxbeuh1JJb1kacucbVEOKpuGjcrb73IJbw=="
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZH-84PRf7UdcO411X_p3tK6srLJGTOGOCw83Kto5FXnHYPWj4BY_kx6gQbzANUgSh7v6SB69WAkWNgPAzAZma1ad_vNuT6mk5Di3Jy90do2M0PuUPnJgwSxlDIuWjJk1ufZ87GxkgfgB3NdHDEZQ9BpyyDE26CD-roeMdsld36qtGF2s="
+        },
+        {
+          "title": "ri.gov",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElKSc8CNwN0sBdEo-b7ImVaoBHsWFIDWfIoOnlnImNeJOmEECMdY9Jn-zqN3iIa8IsYq5g9AghcS8BlhOgCmyjkBW20KI_3bPL4cU4"
         }
       ]
     },
     {
-      "id": "2026-12-16-sports",
+      "id": "2026-12-17-sports",
       "category": "sports",
       "categoryLabel": "Sports",
-      "headline": "U.S. House Passes Landmark Protect College Sports Act to Regulate Athlete Compensation",
-      "summary": "On December 15, 2026, the U.S. House of Representatives passed the Protect College Sports Act in a 218–205 vote to establish the first nationwide federal framework for college athletics. The proposed legislation now returns to the Senate in a bid to enact uniform national rules for student-athlete endorsement deals, revenue sharing, and coaching contract buyouts.",
-      "question": "Do you think nationwide rules and spending caps are necessary for college sports, or should individual universities decide how to pay their athletes?",
+      "headline": "Paris Saint-Germain Retains FIFA Intercontinental Cup Title with 2–0 Victory Over Mamelodi Sundowns",
+      "summary": "Paris Saint-Germain defeated South African side Mamelodi Sundowns 2–0 in Qatar on Wednesday to claim their second consecutive FIFA Intercontinental Cup title. Goals from Ferran Torres and substitute Quentin Ndjantou secured the championship for the European champions.",
+      "question": "What do you think helps top football clubs maintain high performance levels when playing in major international tournaments?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about the big college sports legislation that just passed in the U.S. House?",
-        "energetic": "This is major news for college sports! Lawmakers in Washington just voted to pass a historic overhaul of athlete compensation!",
-        "calm": "There is a significant update in sports policy today as U.S. lawmakers vote to standardize rules for college athletics.",
-        "direct": "The U.S. House just passed a landmark college sports reform bill. Let's break down what this means for student-athletes."
+        "friendly": "Hey, did you hear about the big football final yesterday? Paris Saint-Germain just won another major international trophy!",
+        "energetic": "What a night in Qatar! Paris Saint-Germain just defended their FIFA Intercontinental Cup title with an impressive victory!",
+        "calm": "Paris Saint-Germain won the FIFA Intercontinental Cup with a 2–0 win over Mamelodi Sundowns. It's worth discussing how top clubs stay competitive on the global stage.",
+        "direct": "PSG beat Mamelodi Sundowns 2–0 on Wednesday to retain the Intercontinental Cup. Let's talk about what stood out to you from this match."
       },
       "sources": [
         {
-          "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_3QpJJ5w18cFurK8ihLz8OediilmOM7ixqSXjroXXRSPHRnBw85izRJAnsuqwsyFE5E7PRgJtL1O_-CHmpsPJ_nH7EUElIBv5Sv-bVrZiuzPqPjJh5R9oye3h-lM1l6Z4fc3UPY1wCGRw809mYdrS2qt3KXf-1l_tu2L6093XoKrrcYgSUmKGb4Rl7tPOC3fgSGAh"
-        },
-        {
-          "title": "house.gov",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5psA_QK0_CnApiMi8UfUtxKcINcSZlkW0W_ZlRFgu9wq3705U5_2eb2T58o5PL-jiv89CrSF4BIHtS2zkmpZnobZ2ClpknUD6ar8rKx79bDJBdCAy9DGC6tQ7DpXDdS5VRnrNV-cxyKpo1RFGmnnUmKduPPDd8s9sE3he_D6WS4Pz5Q=="
-        },
-        {
-          "title": "cbsnews.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYLUCd_Gwb51FvbdfAvMyDTm2htlC2QclSgeJpzS0wK3zHDjVt9zZRM80X453-Swh0J9CBvw--O-Uo1nFjYZAKYSq_3tMNsHQL5_Kpj5pRqNzWwyzpM6AKOHI6lsNkuGP_v6KIXh16I-seyswuLfZZYkEWLXYB8jyljC4="
+          "title": "Google News: Sports",
+          "url": "https://news.google.com/search?q=Sports%20top%20news%202026-12-17&hl=en-US&gl=US&ceid=US:en"
         }
       ]
     },
     {
-      "id": "2026-12-16-entertainment",
+      "id": "2026-12-17-entertainment",
       "category": "entertainment",
       "categoryLabel": "Entertainment",
-      "headline": "Christopher Nolan's 'The Odyssey' Leads 99th Oscar Shortlists Across 12 Categories",
-      "summary": "On December 15, 2026, the Academy of Motion Picture Arts and Sciences announced its shortlists across 12 categories for the 99th Academy Awards. Director Christopher Nolan's epic film \"The Odyssey\" led all contenders by appearing on seven shortlists, narrowing down the field ahead of official nominations in January.",
-      "question": "Which movie or film category are you most interested in following as the awards season moves forward?",
+      "headline": "The Academy Reveals Shortlists for the 99th Oscars, Led by Christopher Nolan's 'The Odyssey'",
+      "summary": "The Academy of Motion Picture Arts and Sciences released its official shortlists across 12 categories for the 99th Academy Awards, narrowing down contenders before final nominations in January. Director Christopher Nolan's film \"The Odyssey\" led all contenders with seven shortlist selections, followed closely by titles including \"Dune: Part Three\" and \"La Bola Negra\".",
+      "question": "Which movies or actors are you hoping to see nominated during this movie awards season, and why?",
       "coachLeads": {
-        "friendly": "Hey, have you had a chance to look at the new Oscar shortlists released today?",
-        "energetic": "Awards season is officially building momentum with the release of the latest Oscar shortlists!",
-        "calm": "The Academy has published its shortlists in twelve categories, offering a preview of this year's top movie contenders.",
-        "direct": "The Academy of Motion Picture Arts and Sciences released its shortlists in 12 categories for the 99th Oscars."
+        "friendly": "Hey! The Oscar shortlists were just released, and film fans are already talking about which movies might win. Have you seen any big movies recently?",
+        "energetic": "Big news for film lovers! The Academy just dropped the official shortlist for the next Oscars, and Christopher Nolan's latest epic is leading the pack!",
+        "calm": "The Oscar race is officially taking shape now that the Academy has announced its shortlists across 12 categories. It is a good time to look at the top films of the year.",
+        "direct": "The Academy has officially released its shortlists for the 99th Academy Awards. Let's discuss which movies are making news this awards season."
       },
       "sources": [
         {
           "title": "oscars.org",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETfx61_WgI6wEL2dDRtZu_UpHMb9S9LMkP-vTCri6EjFubqIzjwakOFLLhakLT-eZEu45kOufCaCqsaQic77ZT91I-nNMak2yv8Q0jYjtdpuOAuBgQuadw3UxvDXVDkSP1vt22tnTLr-MyrPLbZPIpBHTwpRU2S0knN_D8wo8AO5eJVWWpc5eTyw=="
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSHcxJntOdcPtLRA_4Ex1Z9T6KOHe9oala4rkAukqDDWnIgC7TcdM1hFWQPnYDa9NRwXjEYIED1aBlGyqD3SDUAusC1HUW61xUhmxMrHahluXjUpDVTE1KfK9vLtCfjrgRxxJFvqfSGxNTbJj7O8B1jrm3v3emIGLFaosdB2v9W3iUMYQrn4TM1w=="
         },
         {
-          "title": "krmg.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeMYF8ID_XVuxELtvfpJo5iVsNCLPQT2H6uIQK0rC3Iot8fi4Fds3DDxWbENFecERBAnb5GkGupNcg5PU64-aPfEu_hnOCw8hpv7m_ONZF-VM8y4HSxC7Fr2atWa0tXpAMNJ4-cxRxKt6nafz5sH8n7UiTyGl5sf_cxJO1rTqx1pA5tje8zxa8WPlt9EDk1Fu8OxhYcxEFQtjbEAG-FD1DBuUU15hVmv8="
-        },
-        {
-          "title": "oscars.org",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHX1B9MtFUkq4NMCMthtFXJkRn93U8qLUWxJlsyIhjtnZZ9eABX3Asz2KD3Tv5Iq1ytd3i29UbARTkfESMnYYjVykCWTJCTLd8hAgYZaBEV-0dDm8EzcJ8ZRid40W_WF6lEEF3zIyOBIZ_nWlVQSA=="
+          "title": "flickdirect.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFGh5tcf_s0P_aWvj6D8GEFskor1krYYkqj1w-3MCkPnkT5vtO8xBp7fiTxX020BJahGWjOeoTfHcBPE0NSbSW1kTzSurm5a73Uwqyy7lx8BjXC2k0UornSSQl8QyguoblsIb8o5b7-nAq3diLXZasB9UTtpnK6Lkn39CWeAhnnYKpcZC8-T-TwhUbbPzYC6KV_8rCzeLonS6JVXc0aK7ZNtc="
         }
       ]
     }
