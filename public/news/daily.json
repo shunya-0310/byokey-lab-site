@@ -1,104 +1,104 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T01:46:44.520Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T00:35:28.397Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-17-politics_economy",
+      "id": "2026-12-18-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "Russia and Ukraine Execute Largest Prisoner Swap of the War",
-      "summary": "Russia and Ukraine have exchanged 1,000 prisoners of war in a U.S.-brokered deal, marking the largest prisoner swap since the conflict began. This major diplomatic development brings hundreds of captives home on both sides while focusing global attention on potential peace negotiations.",
-      "question": "What role do major prisoner exchanges play in building momentum toward broader diplomatic peace talks?",
+      "headline": "U.S. Congress Overrides Presidential Veto to Enact Epstein Transparency Law",
+      "summary": "In a rare bipartisan move, both the U.S. House of Representatives and Senate voted overwhelmingly to override President Donald Trump's veto of the Epstein Files Transparency Act. The historic vote officially enacts the legislation into law, requiring the federal government to release additional records related to Jeffrey Epstein.",
+      "question": "What do you think about lawmakers overriding executive decisions to mandate transparency on high-profile public matters?",
       "coachLeads": {
-        "friendly": "Hey there! Have you heard about the huge prisoner swap between Russia and Ukraine today?",
-        "energetic": "Check this out! Russia and Ukraine just completed their biggest prisoner exchange yet, and it is making global headlines!",
-        "calm": "A major diplomatic milestone occurred today as Russia and Ukraine completed a landmark prisoner exchange. It is a story well worth discussing.",
-        "direct": "Russia and Ukraine have completed a historic 1,000-person prisoner exchange. Let's talk about what this means for ongoing diplomatic efforts."
+        "friendly": "Hey, have you heard about Congress overriding a presidential veto today? It's definitely a fascinating story worth talking about.",
+        "energetic": "This is huge news out of Washington! Congress just delivered a massive bipartisan vote to override a presidential veto and pass a major transparency law.",
+        "calm": "Congress voted today to override a presidential veto and enact a new transparency law. Let's take a moment to look over the details together.",
+        "direct": "Lawmakers just overrode President Trump's veto to pass the Epstein files bill into law. Let me know your thoughts on this move."
+      },
+      "sources": [
+        {
+          "title": "Google News: Politics & Economy",
+          "url": "https://news.google.com/search?q=Politics%20%26%20Economy%20top%20news%202026-12-18&hl=en-US&gl=US&ceid=US:en"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-technology",
+      "category": "technology",
+      "categoryLabel": "Technology",
+      "headline": "US Justice Department Confirms AI-Assisted Cyberattack on Emergency System",
+      "summary": "The U.S. Department of Justice confirmed a cyberattack on a legacy crisis communications system after hackers used AI-assisted tools to exploit a newly patched Microsoft software flaw. Security researchers revealed the intruders accessed database files containing contact information of federal law enforcement personnel, highlighting a growing global threat from rapid, automated cyberattacks.",
+      "question": "How do you think organizations should balance the benefits of adopting AI with the potential cybersecurity risks it creates?",
+      "coachLeads": {
+        "friendly": "Hey, have you heard about the recent AI-powered cyberattack on the U.S. Justice Department? It's a really timely story worth diving into today.",
+        "energetic": "Check this out—hackers just used AI tools to breach a U.S. government emergency platform! It's a major wake-up call for the entire tech world.",
+        "calm": "The U.S. Department of Justice recently confirmed an AI-driven breach of its crisis alert system. It's an important story to reflect on as artificial intelligence evolves.",
+        "direct": "The U.S. Justice Department confirmed an AI-assisted breach of an emergency alert system. Let's discuss what this means for digital security moving forward."
+      },
+      "sources": [
+        {
+          "title": "cybersecuritydive.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1DK0ZrLMEgkHhen2CG5c9flBtlB3o7qbhW5M_XNfD4VIjPdjB-w18WWckW6OmZ9Hdp5Z9dpOmIjHCEsx8b9B9fo4X12NXvFfy_1xz8aBjNXRNxo4O6HeDYaQJbP3iZvdSFx_P4XZPWnLLKLVFBOOGTOLzOu4ukbzROUQHbGxHgZK8PBl10dPpub65EU8dvb1bemOpBb6U3HqLbOtslzPa7Dpz"
+        },
+        {
+          "title": "securityweek.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2pJDbfVD1f9_iruDPqVOKDP99RAXkCpymjeB8m6uUN31vBjGCToF5ox9JqOablaWiEFWbpgWZ0jCt4FpmESnsfCADoyqAU_N6FRLdy-O5YIc5_QgXTlG1xqvgDMampf5cRMFH-1JOV6UpJNGJNOd8F6TmJ8kvSj-1BYztDt8_jWMNn11FlgXPFR-5hI2iTTqBvFDvg0Q="
+        },
+        {
+          "title": "thehackernews.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvIqDPQfQWWqF8zHe7SzjF5EIGPXijPHjNYHuJmbAAUaX0_-7D5c18bHAyS75zM9wmDW3rp_yHX0pDvj99zTU_1sr3MrKL3OYf7DN3QNU0urnh1bkxitUNdUWi6KkEh-WZFu9MjZKxBe558iveEAXUxjL40xSAID085hJ06BrTvjU="
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-sports",
+      "category": "sports",
+      "categoryLabel": "Sports",
+      "headline": "Paris Saint-Germain Retains FIFA Intercontinental Cup Title with 2-0 Win",
+      "summary": "French club Paris Saint-Germain defeated South Africa's Mamelodi Sundowns 2-0 in Qatar to win their second consecutive FIFA Intercontinental Cup trophy. Goals from Ferran Torres and Quentin Ndjantou secured the victory, making headlines worldwide as the European champions capped off another dominant international run.",
+      "question": "What factors do you think help European football clubs stay so dominant in global tournaments against champions from other continents?",
+      "coachLeads": {
+        "friendly": "Hey, did you hear about the big global football final in Qatar? PSG just picked up another major trophy!",
+        "energetic": "What an impressive performance! Paris Saint-Germain just defended their FIFA Intercontinental Cup title with a clean 2-0 win!",
+        "calm": "Paris Saint-Germain won another international championship yesterday by defeating Mamelodi Sundowns. It is a great result to talk about today.",
+        "direct": "PSG just won back-to-back FIFA Intercontinental Cup titles after beating Mamelodi Sundowns 2-0. Let's look at what this win means for international sports."
       },
       "sources": [
         {
           "title": "youtube.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEi8LcJ4w9dLtVtWaOovUH52ZDWxx24jNH3LI-RmwZLB5BUIwEUzYNBhkgWmbdB4UCNmXwComlitieIZP-e0dMFYLmysO9Lv97CSSvbplZ9Iw8lM8D77Z-X1OvK2SbuGjE="
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhnbtJSJhN_lDuFlLy0NWQ-rdBVLhh1Exn5S-eq_kDFMrUwmOhGGrRV_NcNJFcyJD7spkKO6eRqzVFyfH0qCYYtCJfq-cEBp5XUXknnuesu1FY_VudQti2RElH8163p48="
         },
         {
-          "title": "fdd.org",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9aQ2DXH48qIX80HnGVRMqKFmUSJO5FMHF-uuepMj7OlWD8Lxi64C9TOzTc7JclKxcjs9BOZaETGQCBG-wiSHl7SD_9ZLqhSEbiXl5ud9gN861Va88AN4d2e_6PI4YT_XBumWEFXdtIh-K"
+          "title": "psg.fr",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtgeTHGrKlqhCvAFxx1LKjWhNjd1XNhCdNTskxozOHeddx_JNx3iui2_2Xv38BL3ImRh2imdmj22lLTvki0GICIeDKj1Q4apKBfDX3haVDASi9mWuQAItK6K_MkTGBho7zcUHHoGWiXVKUpcZDzF7Vcl3B31WTl1KDycd4yN7p2AlTN5eUYGYtzbfbX4kFDsdvrOSkkIhUMArmtGCI-pHD0TQrhrC16tWPom0YhmeZkHA="
+        },
+        {
+          "title": "dailysabah.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQicpx1D_ABgKYD0cRmFlpC09rwuOLLWNJIHeGyvJ8sPnNYlf_yiMpi2127yz5D1zZh4UH_j7NuF_3FhlTvmaIilPGq_hzxkpzAUifmx03oJaPXAw6c3l45PbHTpE5hpknrWz9RweJGAdExIJSChOIhnceut6XdiGAoUaZblRSnCmdScST2PrkGkjEgeGf0Y7UpAw0w506OeeHf4bHQrXDk_I0Juc="
         }
       ]
     },
     {
-      "id": "2026-12-17-technology",
-      "category": "technology",
-      "categoryLabel": "Technology",
-      "headline": "Four US States Sue Major Tech Firms to Block Unregulated Frontier AI",
-      "summary": "A bipartisan group of four U.S. state attorneys general filed a federal lawsuit against leading American and Chinese AI developers, including OpenAI, Google, Meta, Anthropic, and DeepSeek. The suit seeks an injunction to pause the training and release of high-risk artificial intelligence models until independent safety oversight is established.",
-      "question": "Do you think governments should have the authority to pause advanced AI development until strict safety checks are in place?",
-      "coachLeads": {
-        "friendly": "Hey, did you hear about the four states suing major AI companies over safety concerns? It is a really interesting story, and I would love to chat about it!",
-        "energetic": "This is huge news—four state attorneys general just sued top American and Chinese AI labs to demand independent safety oversight! Let's dive right into what this means for tech.",
-        "calm": "A significant federal lawsuit was filed against leading AI companies regarding safety regulations. Whenever you are ready, we can talk about your views on technology safety.",
-        "direct": "Four U.S. state attorneys general sued major AI companies to halt unregulated releases until safety controls are established. What is your perspective on regulating AI?"
-      },
-      "sources": [
-        {
-          "title": "transparencycoalition.ai",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3g2fXM7Bbyyb7-WpsUkdr9alwhn_zIChUIyRZumrVhRu1fPfD5V-IlmNV5DGdHzJ1b6_XAiegKpY_MJW8xziHvLLkfAhkebRh3RH9geh9vmzgg_ECvW2gnNy3nyupiYNlXFUtGfi_zDOMqJ0rrkaNY_4jRiVXCHMoFNTf8dvxJ00PCJMRx6YmTFl6be0pjiaowbxIiwrAUn0VhRuzkoLYwo4AuLMp6I30M54GlPy-EW9ua-AEA9r95Q=="
-        },
-        {
-          "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZH-84PRf7UdcO411X_p3tK6srLJGTOGOCw83Kto5FXnHYPWj4BY_kx6gQbzANUgSh7v6SB69WAkWNgPAzAZma1ad_vNuT6mk5Di3Jy90do2M0PuUPnJgwSxlDIuWjJk1ufZ87GxkgfgB3NdHDEZQ9BpyyDE26CD-roeMdsld36qtGF2s="
-        },
-        {
-          "title": "ri.gov",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElKSc8CNwN0sBdEo-b7ImVaoBHsWFIDWfIoOnlnImNeJOmEECMdY9Jn-zqN3iIa8IsYq5g9AghcS8BlhOgCmyjkBW20KI_3bPL4cU4"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-sports",
-      "category": "sports",
-      "categoryLabel": "Sports",
-      "headline": "Paris Saint-Germain Retains FIFA Intercontinental Cup Title with 2–0 Victory Over Mamelodi Sundowns",
-      "summary": "Paris Saint-Germain defeated South African side Mamelodi Sundowns 2–0 in Qatar on Wednesday to claim their second consecutive FIFA Intercontinental Cup title. Goals from Ferran Torres and substitute Quentin Ndjantou secured the championship for the European champions.",
-      "question": "What do you think helps top football clubs maintain high performance levels when playing in major international tournaments?",
-      "coachLeads": {
-        "friendly": "Hey, did you hear about the big football final yesterday? Paris Saint-Germain just won another major international trophy!",
-        "energetic": "What a night in Qatar! Paris Saint-Germain just defended their FIFA Intercontinental Cup title with an impressive victory!",
-        "calm": "Paris Saint-Germain won the FIFA Intercontinental Cup with a 2–0 win over Mamelodi Sundowns. It's worth discussing how top clubs stay competitive on the global stage.",
-        "direct": "PSG beat Mamelodi Sundowns 2–0 on Wednesday to retain the Intercontinental Cup. Let's talk about what stood out to you from this match."
-      },
-      "sources": [
-        {
-          "title": "Google News: Sports",
-          "url": "https://news.google.com/search?q=Sports%20top%20news%202026-12-17&hl=en-US&gl=US&ceid=US:en"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-entertainment",
+      "id": "2026-12-18-entertainment",
       "category": "entertainment",
       "categoryLabel": "Entertainment",
-      "headline": "The Academy Reveals Shortlists for the 99th Oscars, Led by Christopher Nolan's 'The Odyssey'",
-      "summary": "The Academy of Motion Picture Arts and Sciences released its official shortlists across 12 categories for the 99th Academy Awards, narrowing down contenders before final nominations in January. Director Christopher Nolan's film \"The Odyssey\" led all contenders with seven shortlist selections, followed closely by titles including \"Dune: Part Three\" and \"La Bola Negra\".",
-      "question": "Which movies or actors are you hoping to see nominated during this movie awards season, and why?",
+      "headline": "Avengers: Doomsday Tops $100 Million Internationally Ahead of U.S. Premiere",
+      "summary": "Marvel Studios' 'Avengers: Doomsday' generated $101.3 million across 28 international markets on its first day of release ahead of its North American theatrical launch. The film set opening-day box office records in several countries, including the United Kingdom, as its global theatrical rollout gets underway.",
+      "question": "Do you prefer watching massive superhero movies in a packed theater on opening day, or would you rather wait to stream them at home?",
       "coachLeads": {
-        "friendly": "Hey! The Oscar shortlists were just released, and film fans are already talking about which movies might win. Have you seen any big movies recently?",
-        "energetic": "Big news for film lovers! The Academy just dropped the official shortlist for the next Oscars, and Christopher Nolan's latest epic is leading the pack!",
-        "calm": "The Oscar race is officially taking shape now that the Academy has announced its shortlists across 12 categories. It is a good time to look at the top films of the year.",
-        "direct": "The Academy has officially released its shortlists for the 99th Academy Awards. Let's discuss which movies are making news this awards season."
+        "friendly": "Hey there! Have you heard about the huge box office numbers for the new Avengers movie today?",
+        "energetic": "The new Avengers movie just opened overseas with a massive hundred-million-dollar day! Are you excited to see this one in theaters?",
+        "calm": "Marvel's latest film, Avengers: Doomsday, has officially begun its global release with strong international box office results. It is worth looking at how blockbuster films are performing right now.",
+        "direct": "Avengers: Doomsday made over $100 million overseas on day one. What are your thoughts on big superhero movies dominating the news today?"
       },
       "sources": [
         {
-          "title": "oscars.org",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSHcxJntOdcPtLRA_4Ex1Z9T6KOHe9oala4rkAukqDDWnIgC7TcdM1hFWQPnYDa9NRwXjEYIED1aBlGyqD3SDUAusC1HUW61xUhmxMrHahluXjUpDVTE1KfK9vLtCfjrgRxxJFvqfSGxNTbJj7O8B1jrm3v3emIGLFaosdB2v9W3iUMYQrn4TM1w=="
-        },
-        {
-          "title": "flickdirect.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFGh5tcf_s0P_aWvj6D8GEFskor1krYYkqj1w-3MCkPnkT5vtO8xBp7fiTxX020BJahGWjOeoTfHcBPE0NSbSW1kTzSurm5a73Uwqyy7lx8BjXC2k0UornSSQl8QyguoblsIb8o5b7-nAq3diLXZasB9UTtpnK6Lkn39CWeAhnnYKpcZC8-T-TwhUbbPzYC6KV_8rCzeLonS6JVXc0aK7ZNtc="
+          "title": "comicbook.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOZ6Em3gcirud1kqtvl9WH-RZcIg3W8u9siGPL9etz0cD1tnC_Oy2HvpDkx9xl1Di0JNW-MbU6B25BxcCHqJ3ATHtaFJ7qdL8RHEHtyXMbqrlQu-KpTPfTdWn-CotsYWSIXpkeEZ4BQ8R9skxLb0S9ww3mPi37NNw5JCH4IgTcmh39M2-kJ_oK4Ee5lQgGB4URUFLyaV2Dxv6kmr-holM="
         }
       ]
     }
