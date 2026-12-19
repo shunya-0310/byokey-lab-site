@@ -1,104 +1,108 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T00:35:28.397Z",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T00:29:50.496Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-18-politics_economy",
+      "id": "2026-12-19-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "U.S. Congress Overrides Presidential Veto to Enact Epstein Transparency Law",
-      "summary": "In a rare bipartisan move, both the U.S. House of Representatives and Senate voted overwhelmingly to override President Donald Trump's veto of the Epstein Files Transparency Act. The historic vote officially enacts the legislation into law, requiring the federal government to release additional records related to Jeffrey Epstein.",
-      "question": "What do you think about lawmakers overriding executive decisions to mandate transparency on high-profile public matters?",
+      "headline": "U.S. Congress Overrides Presidential Veto to Enact Epstein Records Law",
+      "summary": "The U.S. Senate and House of Representatives voted overwhelmingly to override President Donald Trump's veto of legislation mandating the release of government records related to Jeffrey Epstein. This rare bipartisan action officially enacts the transparency bill into law, allowing lawmakers, state attorneys general, and survivors to pursue legal mechanisms for full disclosure.",
+      "question": "What do you think is the best way for governments to balance public transparency with privacy concerns when handling sensitive investigation files?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about Congress overriding a presidential veto today? It's definitely a fascinating story worth talking about.",
-        "energetic": "This is huge news out of Washington! Congress just delivered a massive bipartisan vote to override a presidential veto and pass a major transparency law.",
-        "calm": "Congress voted today to override a presidential veto and enact a new transparency law. Let's take a moment to look over the details together.",
-        "direct": "Lawmakers just overrode President Trump's veto to pass the Epstein files bill into law. Let me know your thoughts on this move."
+        "friendly": "Hey, have you heard about the big political news today? Congress just overrode a presidential veto to pass a major transparency bill!",
+        "energetic": "This is a massive government story unfolding right now! Lawmakers just voted to override a presidential veto and force the release of high-profile files!",
+        "calm": "There is a significant policy update from Washington today. Congress has officially overridden a presidential veto to turn a government disclosure bill into law.",
+        "direct": "Congress just overrode President Trump's veto of the Epstein records transparency bill. Let's discuss what this means for government oversight."
       },
       "sources": [
         {
-          "title": "Google News: Politics & Economy",
-          "url": "https://news.google.com/search?q=Politics%20%26%20Economy%20top%20news%202026-12-18&hl=en-US&gl=US&ceid=US:en"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-technology",
-      "category": "technology",
-      "categoryLabel": "Technology",
-      "headline": "US Justice Department Confirms AI-Assisted Cyberattack on Emergency System",
-      "summary": "The U.S. Department of Justice confirmed a cyberattack on a legacy crisis communications system after hackers used AI-assisted tools to exploit a newly patched Microsoft software flaw. Security researchers revealed the intruders accessed database files containing contact information of federal law enforcement personnel, highlighting a growing global threat from rapid, automated cyberattacks.",
-      "question": "How do you think organizations should balance the benefits of adopting AI with the potential cybersecurity risks it creates?",
-      "coachLeads": {
-        "friendly": "Hey, have you heard about the recent AI-powered cyberattack on the U.S. Justice Department? It's a really timely story worth diving into today.",
-        "energetic": "Check this out—hackers just used AI tools to breach a U.S. government emergency platform! It's a major wake-up call for the entire tech world.",
-        "calm": "The U.S. Department of Justice recently confirmed an AI-driven breach of its crisis alert system. It's an important story to reflect on as artificial intelligence evolves.",
-        "direct": "The U.S. Justice Department confirmed an AI-assisted breach of an emergency alert system. Let's discuss what this means for digital security moving forward."
-      },
-      "sources": [
-        {
-          "title": "cybersecuritydive.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1DK0ZrLMEgkHhen2CG5c9flBtlB3o7qbhW5M_XNfD4VIjPdjB-w18WWckW6OmZ9Hdp5Z9dpOmIjHCEsx8b9B9fo4X12NXvFfy_1xz8aBjNXRNxo4O6HeDYaQJbP3iZvdSFx_P4XZPWnLLKLVFBOOGTOLzOu4ukbzROUQHbGxHgZK8PBl10dPpub65EU8dvb1bemOpBb6U3HqLbOtslzPa7Dpz"
+          "title": "aa.com.tr",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRqsS3VA5fwXcB23ael1wMWcM6BhAjgyJEqFpKlyFCRNR8Gvh0HfVkfeYHMMLvnxJ51DRyil1Kqtlso1-dfkwCt_krS7KrH8n7Do_CXOwHsA5VgyWdKSXVMVYmYTia6thh4nSnXrZMX0Kez3200Fw3X1i2d6E="
         },
-        {
-          "title": "securityweek.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2pJDbfVD1f9_iruDPqVOKDP99RAXkCpymjeB8m6uUN31vBjGCToF5ox9JqOablaWiEFWbpgWZ0jCt4FpmESnsfCADoyqAU_N6FRLdy-O5YIc5_QgXTlG1xqvgDMampf5cRMFH-1JOV6UpJNGJNOd8F6TmJ8kvSj-1BYztDt8_jWMNn11FlgXPFR-5hI2iTTqBvFDvg0Q="
-        },
-        {
-          "title": "thehackernews.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvIqDPQfQWWqF8zHe7SzjF5EIGPXijPHjNYHuJmbAAUaX0_-7D5c18bHAyS75zM9wmDW3rp_yHX0pDvj99zTU_1sr3MrKL3OYf7DN3QNU0urnh1bkxitUNdUWi6KkEh-WZFu9MjZKxBe558iveEAXUxjL40xSAID085hJ06BrTvjU="
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-sports",
-      "category": "sports",
-      "categoryLabel": "Sports",
-      "headline": "Paris Saint-Germain Retains FIFA Intercontinental Cup Title with 2-0 Win",
-      "summary": "French club Paris Saint-Germain defeated South Africa's Mamelodi Sundowns 2-0 in Qatar to win their second consecutive FIFA Intercontinental Cup trophy. Goals from Ferran Torres and Quentin Ndjantou secured the victory, making headlines worldwide as the European champions capped off another dominant international run.",
-      "question": "What factors do you think help European football clubs stay so dominant in global tournaments against champions from other continents?",
-      "coachLeads": {
-        "friendly": "Hey, did you hear about the big global football final in Qatar? PSG just picked up another major trophy!",
-        "energetic": "What an impressive performance! Paris Saint-Germain just defended their FIFA Intercontinental Cup title with a clean 2-0 win!",
-        "calm": "Paris Saint-Germain won another international championship yesterday by defeating Mamelodi Sundowns. It is a great result to talk about today.",
-        "direct": "PSG just won back-to-back FIFA Intercontinental Cup titles after beating Mamelodi Sundowns 2-0. Let's look at what this win means for international sports."
-      },
-      "sources": [
         {
           "title": "youtube.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhnbtJSJhN_lDuFlLy0NWQ-rdBVLhh1Exn5S-eq_kDFMrUwmOhGGrRV_NcNJFcyJD7spkKO6eRqzVFyfH0qCYYtCJfq-cEBp5XUXknnuesu1FY_VudQti2RElH8163p48="
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ_8ixK4XrdD4NhvLdiyMlRS_yyXhVnH3aahwNkZCEdOii20DDm-OI0jMyZ5-wFX9zO3cJMy-Jhhq2OZHNgnREZB6rJ21TsYIeH_y-3o_6Uu2EBwXT_ZH5u--aZ2IX0SN_"
         },
         {
-          "title": "psg.fr",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtgeTHGrKlqhCvAFxx1LKjWhNjd1XNhCdNTskxozOHeddx_JNx3iui2_2Xv38BL3ImRh2imdmj22lLTvki0GICIeDKj1Q4apKBfDX3haVDASi9mWuQAItK6K_MkTGBho7zcUHHoGWiXVKUpcZDzF7Vcl3B31WTl1KDycd4yN7p2AlTN5eUYGYtzbfbX4kFDsdvrOSkkIhUMArmtGCI-pHD0TQrhrC16tWPom0YhmeZkHA="
-        },
-        {
-          "title": "dailysabah.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQicpx1D_ABgKYD0cRmFlpC09rwuOLLWNJIHeGyvJ8sPnNYlf_yiMpi2127yz5D1zZh4UH_j7NuF_3FhlTvmaIilPGq_hzxkpzAUifmx03oJaPXAw6c3l45PbHTpE5hpknrWz9RweJGAdExIJSChOIhnceut6XdiGAoUaZblRSnCmdScST2PrkGkjEgeGf0Y7UpAw0w506OeeHf4bHQrXDk_I0Juc="
+          "title": "apnews.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFynbKT6U-PUGfumbQ2PRAonZLFQB_CqJOaAR7bUURSJH81S9VF_i5PxOi5guIsuaB8yigDiqTTCdJ2PmvFy2eJUsqpRaer4mH0mhgGFN2PZVv5YzE9Vg4O04tk5w1nZaWYJXHpPKjn6mhjI2sDhaR1kQ=="
         }
       ]
     },
     {
-      "id": "2026-12-18-entertainment",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "headline": "Avengers: Doomsday Tops $100 Million Internationally Ahead of U.S. Premiere",
-      "summary": "Marvel Studios' 'Avengers: Doomsday' generated $101.3 million across 28 international markets on its first day of release ahead of its North American theatrical launch. The film set opening-day box office records in several countries, including the United Kingdom, as its global theatrical rollout gets underway.",
-      "question": "Do you prefer watching massive superhero movies in a packed theater on opening day, or would you rather wait to stream them at home?",
+      "id": "2026-12-19-technology",
+      "category": "technology",
+      "categoryLabel": "Technology",
+      "headline": "Lead Google DeepMind AI Safety Researcher Resigns Over Risk Concerns",
+      "summary": "Neel Nanda, head of Google DeepMind's mechanistic interpretability team, announced his resignation after warning that rapid AI development could trigger a catastrophic safety incident. His high-profile exit to join an independent evaluation organization highlights growing concerns that autonomous AI models are outstripping current safety controls.",
+      "question": "Do you think tech companies should slow down AI development to focus on safety, or continue advancing the technology rapidly?",
       "coachLeads": {
-        "friendly": "Hey there! Have you heard about the huge box office numbers for the new Avengers movie today?",
-        "energetic": "The new Avengers movie just opened overseas with a massive hundred-million-dollar day! Are you excited to see this one in theaters?",
-        "calm": "Marvel's latest film, Avengers: Doomsday, has officially begun its global release with strong international box office results. It is worth looking at how blockbuster films are performing right now.",
-        "direct": "Avengers: Doomsday made over $100 million overseas on day one. What are your thoughts on big superhero movies dominating the news today?"
+        "friendly": "Hey there! Have you heard about the big AI safety resignation making headlines today?",
+        "energetic": "Check out this major breaking story from the AI world today! It's a fascinating topic that everyone is talking about.",
+        "calm": "A leading AI safety researcher just stepped down from Google DeepMind. This news raises important questions worth exploring together.",
+        "direct": "A top Google DeepMind researcher quit today, warning about uncontrolled AI risks. Let's talk about what this means."
       },
       "sources": [
         {
-          "title": "comicbook.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOZ6Em3gcirud1kqtvl9WH-RZcIg3W8u9siGPL9etz0cD1tnC_Oy2HvpDkx9xl1Di0JNW-MbU6B25BxcCHqJ3ATHtaFJ7qdL8RHEHtyXMbqrlQu-KpTPfTdWn-CotsYWSIXpkeEZ4BQ8R9skxLb0S9ww3mPi37NNw5JCH4IgTcmh39M2-kJ_oK4Ee5lQgGB4URUFLyaV2Dxv6kmr-holM="
+          "title": "theguardian.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0aTnBJ6YuP4yWUgS1tJsygRSaTFSmsxFa8y9j34i8nACKq2fpScuwmwxe3jaxnMyvrX137VTwBh3oI2SHT-PooiGL5_-KeIlDtpjQHzovttZl54elH7XWzA9_sSHv8KtQpyIl-oc4NAf6UUYoTCcdEYRj8YoJ7_lzmwlT0H6w9hKq9E12Z6NpvEqcpFg="
+        },
+        {
+          "title": "nacionale.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHIrEQXSAmjyENUWz3llhASzC05QWgnJky-SjQ6o8_51wGqlXoNvk1rs5NeepzzYXR7Qme_FVmQ-xQiWN7whSrdIlhQSgsP-cCmMZ0HaTgsoieXRunrpqowbIw0XD_sAU9p-7MKmGaDDpMQbBjmley7B7EMS_-OSCzKvTCMzdROVKUe3kEJcBKlJvULvg0g_AYqZqHoYkzdWFqHuMhRYg="
+        },
+        {
+          "title": "thedefiant.io",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvx0cvv1eDAEm2HJm2tP9UtLJFfnR7OggS-w1oupI01OwOzc0kqOST86b_3sVS7567WyBYe74ljEeWOWfua475bVcgMlmUErtKiphjuBVFe0F1dnNJHIl91_8O3u3OfmrnWVY2AdhIPG2MW2EhMRSLZEElQfDEtdm7sMhsliSy9iFXSiVd6y3ehQ=="
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-sports",
+      "category": "sports",
+      "categoryLabel": "Sports",
+      "headline": "Netflix Secures U.S. Broadcast Rights for 2030 and 2034 Men's World Cups",
+      "summary": "FIFA officially announced a landmark agreement granting Netflix exclusive U.S. media rights to stream all matches of the 2030 and 2034 Men's World Cups in both English and Spanish. The deal has made major headlines as U.S. lawmakers quickly voiced concerns about placing a widely watched global tournament behind a subscription paywall.",
+      "question": "How do you feel about major international sports tournaments moving from traditional free television to paid streaming platforms?",
+      "coachLeads": {
+        "friendly": "Hey, have you heard about this big shake-up in sports broadcasting? Netflix just picked up the World Cup rights!",
+        "energetic": "This is massive news for global football fans! Netflix just scored exclusive U.S. rights for future World Cups!",
+        "calm": "There is a very interesting debate unfolding in international sports today. Let me fill you in on the details.",
+        "direct": "Netflix just signed a major deal with FIFA for future World Cup coverage. This is worth talking about."
+      },
+      "sources": [
+        {
+          "title": "pna.gov.ph",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIsRCWcCx30lFzdK9bri7l1oG_4OwvjTV2-7SQnI4HAYc9cB4EGNYsgajgdo8gKUhZonL20YGUpDY-45T3WNVK9sM2EMtGx67cMNwDyWdGzpiNgTHXMQ6d2Ju5cJl0NyqiEoOjtKCGm53kSTSPUDfBZCZQMsSqwfGzdQrlUHdFCxWI0_eCz3nDOFVakcyxr4q9UQ=="
+        },
+        {
+          "title": "arabnews.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGa2CxLhUOsWMH17SjiCISB-tHCLqOeBbet1mhjC-Ph8QhLzIGbQcYymiAgrf0ZaD7xHhdxIDXjeLfiN4gQt8Rl55Rrx-8ZtgrRQE1eF1forJ69shhBLzDdmveLyGgnVCvZA_RFEWf8vRsrLgCCQszrXqb8k8YfQJ0XQnw9WNYN1bJfooJ0b0fzVO9GQMA0RbqzFvim2BHTh7VDli5I"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-entertainment",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "headline": "Marvel Studios Releases 'Avengers: Doomsday' in Theaters Worldwide",
+      "summary": "Marvel Studios officially released its major superhero crossover film \"Avengers: Doomsday\" in theaters worldwide on December 18, 2026. Directed by the Russo brothers, the film features Robert Downey Jr. returning to the Marvel Cinematic Universe as the villain Doctor Doom.",
+      "question": "Are you excited to watch major superhero movies in theaters, or do you prefer waiting to stream them at home?",
+      "coachLeads": {
+        "friendly": "Hey, have you heard the big entertainment news? Marvel's new blockbuster 'Avengers: Doomsday' just arrived in theaters!",
+        "energetic": "The newest Marvel movie is finally out in theaters today! This massive film launch is definitely worth talking about.",
+        "calm": "Marvel's 'Avengers: Doomsday' officially opened in theaters today. It's a great topic if you enjoy discussing current pop culture trends.",
+        "direct": "Marvel's 'Avengers: Doomsday' hit theaters worldwide today. Let's talk about how you feel about big cinema releases."
+      },
+      "sources": [
+        {
+          "title": "wikipedia.org",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEX5iIhJzCo6uWWU4a2gsDvr8PXEq-sgXaYefGqxcCvgenJxObMk67LpS6jpqB_v4_50f3o2sDnIcuzaqOeYHoFB1m0ruTyjw-qAgw7IvCfZ2mWvswhANQz9epZ-asNab7P8EFC2-g="
         }
       ]
     }
