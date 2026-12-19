@@ -1,108 +1,108 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T00:29:50.496Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-19T23:52:16.756Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-19-politics_economy",
+      "id": "2026-12-20-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "U.S. Congress Overrides Presidential Veto to Enact Epstein Records Law",
-      "summary": "The U.S. Senate and House of Representatives voted overwhelmingly to override President Donald Trump's veto of legislation mandating the release of government records related to Jeffrey Epstein. This rare bipartisan action officially enacts the transparency bill into law, allowing lawmakers, state attorneys general, and survivors to pursue legal mechanisms for full disclosure.",
-      "question": "What do you think is the best way for governments to balance public transparency with privacy concerns when handling sensitive investigation files?",
+      "headline": "Romania Accuses Russia of Black Sea Ship Strikes and Downs Drone in NATO Airspace",
+      "summary": "Romanian President Nicușor Dan publicly blamed Russia for drone attacks that damaged three commercial cargo vessels in the Black Sea near Romania's coast. Shortly after, Romanian F-16 fighter jets intercepted and shot down an intruding drone over the Black Sea, raising widespread international concerns over regional security and shipping safety.",
+      "question": "How do you think international leaders should respond when regional conflicts spill over into neutral commercial shipping routes?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about the big political news today? Congress just overrode a presidential veto to pass a major transparency bill!",
-        "energetic": "This is a massive government story unfolding right now! Lawmakers just voted to override a presidential veto and force the release of high-profile files!",
-        "calm": "There is a significant policy update from Washington today. Congress has officially overridden a presidential veto to turn a government disclosure bill into law.",
-        "direct": "Congress just overrode President Trump's veto of the Epstein records transparency bill. Let's discuss what this means for government oversight."
+        "friendly": "Hey, have you heard about the latest security developments in the Black Sea? It is a very important story that is worth talking about today.",
+        "energetic": "Check out this major breaking news from Eastern Europe! It is a big developing story with global trade implications that we should dive into.",
+        "calm": "There has been a significant incident regarding maritime security in Europe. Let's take a look at the facts and talk through what it means.",
+        "direct": "This report on the Black Sea drone incidents is essential news today. Let's break down what happened and discuss its impact on international diplomacy."
       },
       "sources": [
         {
-          "title": "aa.com.tr",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRqsS3VA5fwXcB23ael1wMWcM6BhAjgyJEqFpKlyFCRNR8Gvh0HfVkfeYHMMLvnxJ51DRyil1Kqtlso1-dfkwCt_krS7KrH8n7Do_CXOwHsA5VgyWdKSXVMVYmYTia6thh4nSnXrZMX0Kez3200Fw3X1i2d6E="
+          "title": "wmbdradio.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBg5skt_6ZQUqZ28ixMGpj4in22NEG866OpHSWy1F3r2aeD1TaU_nPoZ1f5Ohn27gUgzMfVSHycxumPxtNe5YUkcKr8JGrw6nNqdxrJVCa5WMWhhia3PgdE9wJ60v5igD3CSJOib9zSe_kCZSQrebpYMPMg5XPLPuXITgEZ-CF399m6GgFxmGILT2xlziouiiExHmwazgc7twGQgbDvBqYUMhwIA=="
+        },
+        {
+          "title": "cbc.ca",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcy7ArkQGGJvTrJZLd3bYAxkNVnJQb5OHX_KUHKYKEhGScNlRktEFH68DxsPp_eSKZENeylgyse4fpeeuqJ5crvxCo5IxtzCLcK7q4VTGW0Fvot4EK2dyJRrRV6feC3KzbyTczhWzMmOLUE5oHRrusUldpnALa7HyI8Pi2K6GDgY0qmLUjZzaa4A=="
+        },
+        {
+          "title": "kyivindependent.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbdeumBJXFGvOWCQCx64w9jJq0dM70DiHzlx1XBuUpe_CYLdzp2fYrpuw372n6qv2f8xelrk2XzM6VkqUcdPFacNzXdheVMmAQKpTNtXREbr-57wGF15MFS2STFZvfosR0Xl9BPbq_AnbVfRVl5CAiL9ADthTIaADbBnLMMq6qPDjdZ70--Ns="
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-technology",
+      "category": "technology",
+      "categoryLabel": "Technology",
+      "headline": "U.S. Congress Passes NASA Authorization Act to Support Permanent Moon Base",
+      "summary": "The U.S. Congress has officially passed the NASA Authorization Act of 2026, sending the major space policy bill to the president's desk following final approval in the Senate. This landmark legislation makes headlines now because it authorizes $26 billion for NASA, extends International Space Station operations through 2032, and directs the agency to establish a permanent human outpost on the Moon under the Artemis program.",
+      "question": "What are your thoughts on governments investing billions of dollars into building a permanent base on the Moon?",
+      "coachLeads": {
+        "friendly": "Hey, did you catch the big news about Congress passing a major new space bill for NASA? It officially sets the stage for building a permanent human base on the Moon!",
+        "energetic": "Big developments in space exploration today! Congress just cleared a massive NASA authorization bill that paves the way for a permanent lunar base!",
+        "calm": "Congress has passed the NASA Authorization Act of 2026, sending it to the president's desk. It establishes clear long-term goals for space exploration, including extending the space station and returning to the Moon.",
+        "direct": "Congress just approved the NASA Authorization Act of 2026. The bill authorizes $26 billion for NASA, extends space station operations to 2032, and directs the creation of a permanent Moon base."
+      },
+      "sources": [
+        {
+          "title": "spacetoday.net",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5A9Z0srYmcz3GZPkiHBWChMLAuZr-sdvDJOczdQdDVx6PQpSsqHRQvAREuBgRg7WR8rSRZCuPRCEut_4piIBDgviNszTudrpHwOL-i5tDviRKI4VUf5sKBuRo4xw="
+        },
+        {
+          "title": "einpresswire.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGM5MzSeeTrkpDFn3tlYVnnqWt7XJz-dCAH5KuwHpLCQ7FoAguxTgsSY-Vl4CEixogP8KAahuzIiSPYegBWTxduDJN7hFjdzU9Ug4uNHqR4pdTjwIz5wib2ImzpeW-quYYACgtX7DDcDBHWzsq7fYW7D3IZo72fHFzldDmfJu2njvboBEzBaxLOloa0_sjv_gLK9BMiurixsSkRpTs4qBB7gro="
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-sports",
+      "category": "sports",
+      "categoryLabel": "Sports",
+      "headline": "Vancouver Whitecaps Defeat New England Revolution to Win First MLS Cup Title",
+      "summary": "The Vancouver Whitecaps secured their first Major League Soccer championship with a 1-0 victory over the New England Revolution at BC Place. Substitute defender Mathías Laborda scored the decisive goal in the second half to deliver the historic title in front of a sold-out home crowd of over 54,000 fans.",
+      "question": "What do you think makes a championship victory in front of a home crowd so memorable for fans and players?",
+      "coachLeads": {
+        "friendly": "Hey, did you catch the big match? Vancouver just won their first-ever MLS championship!",
+        "energetic": "What an incredible finish to the soccer season! The Whitecaps just captured their first MLS Cup title in front of a packed house!",
+        "calm": "Vancouver secured a historic 1-0 victory to claim their first MLS Cup. It's a huge moment for Canadian soccer worth taking a look at.",
+        "direct": "The Vancouver Whitecaps beat New England 1-0 to win their first MLS title. Let's discuss what this championship means for the team."
+      },
+      "sources": [
+        {
+          "title": "mlssoccer.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4-cJm6Farvs1RbdacsgpHtTFySHE0qynzD7h846_rJk3RpF06lgUDUwUwEGKy3M4qe6upuGA79nD4i3ajc1EjBbV3b6SzO9EoNUGeGI4YqmJQ12803kg6sJPINvlGqXBfqyQh9guyrKMmLg_WwWnyoNXNpcITAyTsuTa9dOxpSHZgF1gvD6Ympth42DhES5I="
+        },
+        {
+          "title": "aljazeera.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPAnLQHzeIzVdtl7hn6cOUtJ7b2oMqdIWTMW5WRCA3OzYtBtLsKBxxcFsmOs2zbNAdtSIaZ6opedVzIyqJH9mCwUxGkjPtxh-JDV9QCoErNrveDi-UJMEcVTOKyto494KPH58rT541YSu_Mxd6GZ1RuzvfP3DzWcqQLUa9jtaSDYgKHLIAalBwYLqL2-4lze0RPykHekauF59-DlNRCD0X9rro1Y52Catg"
         },
         {
           "title": "youtube.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ_8ixK4XrdD4NhvLdiyMlRS_yyXhVnH3aahwNkZCEdOii20DDm-OI0jMyZ5-wFX9zO3cJMy-Jhhq2OZHNgnREZB6rJ21TsYIeH_y-3o_6Uu2EBwXT_ZH5u--aZ2IX0SN_"
-        },
-        {
-          "title": "apnews.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFynbKT6U-PUGfumbQ2PRAonZLFQB_CqJOaAR7bUURSJH81S9VF_i5PxOi5guIsuaB8yigDiqTTCdJ2PmvFy2eJUsqpRaer4mH0mhgGFN2PZVv5YzE9Vg4O04tk5w1nZaWYJXHpPKjn6mhjI2sDhaR1kQ=="
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbE-zVzDQ4ihBlW3kyPQLNMZMbKUjLn76zC-rOmAhYB9_ZA7PDkpxTc677y2SYumjthxC9hzpKRXHuWtsHNzsmFyojqE8HTMfNbRVqMVihO3p4P8T7Jfqt95sQ-MV1j3B8"
         }
       ]
     },
     {
-      "id": "2026-12-19-technology",
-      "category": "technology",
-      "categoryLabel": "Technology",
-      "headline": "Lead Google DeepMind AI Safety Researcher Resigns Over Risk Concerns",
-      "summary": "Neel Nanda, head of Google DeepMind's mechanistic interpretability team, announced his resignation after warning that rapid AI development could trigger a catastrophic safety incident. His high-profile exit to join an independent evaluation organization highlights growing concerns that autonomous AI models are outstripping current safety controls.",
-      "question": "Do you think tech companies should slow down AI development to focus on safety, or continue advancing the technology rapidly?",
-      "coachLeads": {
-        "friendly": "Hey there! Have you heard about the big AI safety resignation making headlines today?",
-        "energetic": "Check out this major breaking story from the AI world today! It's a fascinating topic that everyone is talking about.",
-        "calm": "A leading AI safety researcher just stepped down from Google DeepMind. This news raises important questions worth exploring together.",
-        "direct": "A top Google DeepMind researcher quit today, warning about uncontrolled AI risks. Let's talk about what this means."
-      },
-      "sources": [
-        {
-          "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0aTnBJ6YuP4yWUgS1tJsygRSaTFSmsxFa8y9j34i8nACKq2fpScuwmwxe3jaxnMyvrX137VTwBh3oI2SHT-PooiGL5_-KeIlDtpjQHzovttZl54elH7XWzA9_sSHv8KtQpyIl-oc4NAf6UUYoTCcdEYRj8YoJ7_lzmwlT0H6w9hKq9E12Z6NpvEqcpFg="
-        },
-        {
-          "title": "nacionale.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHIrEQXSAmjyENUWz3llhASzC05QWgnJky-SjQ6o8_51wGqlXoNvk1rs5NeepzzYXR7Qme_FVmQ-xQiWN7whSrdIlhQSgsP-cCmMZ0HaTgsoieXRunrpqowbIw0XD_sAU9p-7MKmGaDDpMQbBjmley7B7EMS_-OSCzKvTCMzdROVKUe3kEJcBKlJvULvg0g_AYqZqHoYkzdWFqHuMhRYg="
-        },
-        {
-          "title": "thedefiant.io",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvx0cvv1eDAEm2HJm2tP9UtLJFfnR7OggS-w1oupI01OwOzc0kqOST86b_3sVS7567WyBYe74ljEeWOWfua475bVcgMlmUErtKiphjuBVFe0F1dnNJHIl91_8O3u3OfmrnWVY2AdhIPG2MW2EhMRSLZEElQfDEtdm7sMhsliSy9iFXSiVd6y3ehQ=="
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-sports",
-      "category": "sports",
-      "categoryLabel": "Sports",
-      "headline": "Netflix Secures U.S. Broadcast Rights for 2030 and 2034 Men's World Cups",
-      "summary": "FIFA officially announced a landmark agreement granting Netflix exclusive U.S. media rights to stream all matches of the 2030 and 2034 Men's World Cups in both English and Spanish. The deal has made major headlines as U.S. lawmakers quickly voiced concerns about placing a widely watched global tournament behind a subscription paywall.",
-      "question": "How do you feel about major international sports tournaments moving from traditional free television to paid streaming platforms?",
-      "coachLeads": {
-        "friendly": "Hey, have you heard about this big shake-up in sports broadcasting? Netflix just picked up the World Cup rights!",
-        "energetic": "This is massive news for global football fans! Netflix just scored exclusive U.S. rights for future World Cups!",
-        "calm": "There is a very interesting debate unfolding in international sports today. Let me fill you in on the details.",
-        "direct": "Netflix just signed a major deal with FIFA for future World Cup coverage. This is worth talking about."
-      },
-      "sources": [
-        {
-          "title": "pna.gov.ph",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIsRCWcCx30lFzdK9bri7l1oG_4OwvjTV2-7SQnI4HAYc9cB4EGNYsgajgdo8gKUhZonL20YGUpDY-45T3WNVK9sM2EMtGx67cMNwDyWdGzpiNgTHXMQ6d2Ju5cJl0NyqiEoOjtKCGm53kSTSPUDfBZCZQMsSqwfGzdQrlUHdFCxWI0_eCz3nDOFVakcyxr4q9UQ=="
-        },
-        {
-          "title": "arabnews.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGa2CxLhUOsWMH17SjiCISB-tHCLqOeBbet1mhjC-Ph8QhLzIGbQcYymiAgrf0ZaD7xHhdxIDXjeLfiN4gQt8Rl55Rrx-8ZtgrRQE1eF1forJ69shhBLzDdmveLyGgnVCvZA_RFEWf8vRsrLgCCQszrXqb8k8YfQJ0XQnw9WNYN1bJfooJ0b0fzVO9GQMA0RbqzFvim2BHTh7VDli5I"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-entertainment",
+      "id": "2026-12-20-entertainment",
       "category": "entertainment",
       "categoryLabel": "Entertainment",
-      "headline": "Marvel Studios Releases 'Avengers: Doomsday' in Theaters Worldwide",
-      "summary": "Marvel Studios officially released its major superhero crossover film \"Avengers: Doomsday\" in theaters worldwide on December 18, 2026. Directed by the Russo brothers, the film features Robert Downey Jr. returning to the Marvel Cinematic Universe as the villain Doctor Doom.",
-      "question": "Are you excited to watch major superhero movies in theaters, or do you prefer waiting to stream them at home?",
+      "headline": "China Cancels 'Dune: Part Three' Screenings Over Dalai Lama Comments",
+      "summary": "Chinese movie theaters and organizers canceled premiere events and pre-screenings for 'Dune: Part Three' across several major cities on Saturday. The sudden cancellations occurred following online controversy over remarks made by the film's costume designer regarding the Dalai Lama.",
+      "question": "How do you think international film studios should balance artistic expression with local political and cultural sensitivities?",
       "coachLeads": {
-        "friendly": "Hey, have you heard the big entertainment news? Marvel's new blockbuster 'Avengers: Doomsday' just arrived in theaters!",
-        "energetic": "The newest Marvel movie is finally out in theaters today! This massive film launch is definitely worth talking about.",
-        "calm": "Marvel's 'Avengers: Doomsday' officially opened in theaters today. It's a great topic if you enjoy discussing current pop culture trends.",
-        "direct": "Marvel's 'Avengers: Doomsday' hit theaters worldwide today. Let's talk about how you feel about big cinema releases."
+        "friendly": "Hey, have you heard about the sudden movie event cancellations in China today? It's a really interesting story to chat about!",
+        "energetic": "Did you see the huge film news breaking right now? China just pulled premiere events for the new Dune movie, and everyone is talking about it!",
+        "calm": "There is a notable cultural news story unfolding today regarding movie screenings in China. Take a quick look, and we can discuss your thoughts on it.",
+        "direct": "China just canceled promotional events for 'Dune: Part Three' after comments by the costume designer sparked controversy. Let me know what you think about this story."
       },
       "sources": [
         {
-          "title": "wikipedia.org",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEX5iIhJzCo6uWWU4a2gsDvr8PXEq-sgXaYefGqxcCvgenJxObMk67LpS6jpqB_v4_50f3o2sDnIcuzaqOeYHoFB1m0ruTyjw-qAgw7IvCfZ2mWvswhANQz9epZ-asNab7P8EFC2-g="
+          "title": "news4jax.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTDWCLRkUq7rwj3TdIwA4nzZiXvj-DuIemNwJ87AwkEryKIb5RISNTKHuvsXs9sIr921YHBH-XbbkNRjruw3OcPCOIpRl7UQvLVRTn25EpDnEQk6gdgxQPPTq5IqE8I01AX85Ui5EZKXdoNdWk6uvXKjvDO54CCAGazCCsfQTD6K2jf3ChCcgZD3HgSjdoOVvcB9K4FoU4AMARM4HJEuv4otzt"
         }
       ]
     }
