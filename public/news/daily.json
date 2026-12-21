@@ -1,108 +1,108 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-19T23:52:16.756Z",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T00:23:36.975Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-20-politics_economy",
+      "id": "2026-12-21-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "Romania Accuses Russia of Black Sea Ship Strikes and Downs Drone in NATO Airspace",
-      "summary": "Romanian President Nicușor Dan publicly blamed Russia for drone attacks that damaged three commercial cargo vessels in the Black Sea near Romania's coast. Shortly after, Romanian F-16 fighter jets intercepted and shot down an intruding drone over the Black Sea, raising widespread international concerns over regional security and shipping safety.",
-      "question": "How do you think international leaders should respond when regional conflicts spill over into neutral commercial shipping routes?",
+      "headline": "Israeli Prime Minister Eisenkot Condemns Violent Anti-Government Protests in Tel Aviv",
+      "summary": "Israeli Prime Minister Gadi Eisenkot condemned violent weekend demonstrations in Tel Aviv that injured dozens of police officers and led to numerous arrests. Former Prime Minister Benjamin Netanyahu has been accused of inciting the unrest after calling the new coalition government illegitimate and urging supporters to take to the streets.",
+      "question": "How do you think democratic nations should balance the right to protest with the need to protect political stability during major government transitions?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about the latest security developments in the Black Sea? It is a very important story that is worth talking about today.",
-        "energetic": "Check out this major breaking news from Eastern Europe! It is a big developing story with global trade implications that we should dive into.",
-        "calm": "There has been a significant incident regarding maritime security in Europe. Let's take a look at the facts and talk through what it means.",
-        "direct": "This report on the Black Sea drone incidents is essential news today. Let's break down what happened and discuss its impact on international diplomacy."
+        "friendly": "Hey! Have you seen what's happening with the political situation in Israel right now? It is a really interesting story to chat about today.",
+        "energetic": "Check this out! Massive political protests in Tel Aviv are making global headlines. Let's dive right into what's going on!",
+        "calm": "There is a major political story developing in Israel following recent government shifts and mass protests. It raises some thoughtful questions about democracy and leadership.",
+        "direct": "Israel's new prime minister just condemned violent protests stirred up by his predecessor. This is a key world news topic worth discussing."
       },
       "sources": [
         {
-          "title": "wmbdradio.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBg5skt_6ZQUqZ28ixMGpj4in22NEG866OpHSWy1F3r2aeD1TaU_nPoZ1f5Ohn27gUgzMfVSHycxumPxtNe5YUkcKr8JGrw6nNqdxrJVCa5WMWhhia3PgdE9wJ60v5igD3CSJOib9zSe_kCZSQrebpYMPMg5XPLPuXITgEZ-CF399m6GgFxmGILT2xlziouiiExHmwazgc7twGQgbDvBqYUMhwIA=="
+          "title": "pbs.org",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkl5i9G1ADWIVl67Cn40cpwLJXap1NR141zRodelTSmKSPoCRSLWH5pNnbYNOCShAyFUDgu8B4-CwyKLQPVZ1tTCaTkarZp6U0NQvP5r9qu6IEd_NMbLV1is7ofo256FO7HGbaqq6BEcXSjP_h9pLJHFFczCYtMH64VuOQ9okf5OXIBB8-bZCEsA91lws6_kS0krHh74XGZbgNL7I-w4MkZ6FH"
         },
         {
-          "title": "cbc.ca",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcy7ArkQGGJvTrJZLd3bYAxkNVnJQb5OHX_KUHKYKEhGScNlRktEFH68DxsPp_eSKZENeylgyse4fpeeuqJ5crvxCo5IxtzCLcK7q4VTGW0Fvot4EK2dyJRrRV6feC3KzbyTczhWzMmOLUE5oHRrusUldpnALa7HyI8Pi2K6GDgY0qmLUjZzaa4A=="
-        },
-        {
-          "title": "kyivindependent.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbdeumBJXFGvOWCQCx64w9jJq0dM70DiHzlx1XBuUpe_CYLdzp2fYrpuw372n6qv2f8xelrk2XzM6VkqUcdPFacNzXdheVMmAQKpTNtXREbr-57wGF15MFS2STFZvfosR0Xl9BPbq_AnbVfRVl5CAiL9ADthTIaADbBnLMMq6qPDjdZ70--Ns="
+          "title": "theguardian.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVAzf0eVMIA9IRp866kHNjrYlYeg9ZFlZ71TnUcd1hdoO5qv563xY7K7yTO9kuKP7uEGgNHNFN96qURA9gownE1fgOK0W3gL38g3ldNHHo-OQClKoIQ2-uZpB1xRFSB_uBIFmcjgZU8L8tCRM2CIlFfAH-pf4Jo5rb-bWdOd-v5crTm3pwNZ1qP1yONcXx9m2W6-jbPECHFGEHQo5E9OIuJCChhSljCF5bqYk="
         }
       ]
     },
     {
-      "id": "2026-12-20-technology",
+      "id": "2026-12-21-technology",
       "category": "technology",
       "categoryLabel": "Technology",
-      "headline": "U.S. Congress Passes NASA Authorization Act to Support Permanent Moon Base",
-      "summary": "The U.S. Congress has officially passed the NASA Authorization Act of 2026, sending the major space policy bill to the president's desk following final approval in the Senate. This landmark legislation makes headlines now because it authorizes $26 billion for NASA, extends International Space Station operations through 2032, and directs the agency to establish a permanent human outpost on the Moon under the Artemis program.",
-      "question": "What are your thoughts on governments investing billions of dollars into building a permanent base on the Moon?",
+      "headline": "U.S. Senate Passes Sweeping AI Chip Export Control Package",
+      "summary": "The U.S. Senate unanimously passed a major legislative package establishing strict export controls on advanced artificial intelligence chips and semiconductor equipment. The measure now moves to the House of Representatives for a fast-track vote on Monday following heightened congressional scrutiny over international tech transfers.",
+      "question": "How do you think governments should balance national security concerns with the global development of new technology?",
       "coachLeads": {
-        "friendly": "Hey, did you catch the big news about Congress passing a major new space bill for NASA? It officially sets the stage for building a permanent human base on the Moon!",
-        "energetic": "Big developments in space exploration today! Congress just cleared a massive NASA authorization bill that paves the way for a permanent lunar base!",
-        "calm": "Congress has passed the NASA Authorization Act of 2026, sending it to the president's desk. It establishes clear long-term goals for space exploration, including extending the space station and returning to the Moon.",
-        "direct": "Congress just approved the NASA Authorization Act of 2026. The bill authorizes $26 billion for NASA, extends space station operations to 2032, and directs the creation of a permanent Moon base."
+        "friendly": "Hey, have you heard about the latest move in tech policy? The U.S. Senate just passed a major bill on AI chip exports!",
+        "energetic": "Check this out! The U.S. Senate just made a massive move by unanimously passing new AI chip export controls!",
+        "calm": "This is a significant tech policy development worth discussing. The U.S. Senate has unanimously passed new restrictions on AI chip exports.",
+        "direct": "The U.S. Senate just passed major export controls on advanced AI chips, sending the bill to the House. Let's dive into what this means."
       },
       "sources": [
         {
-          "title": "spacetoday.net",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5A9Z0srYmcz3GZPkiHBWChMLAuZr-sdvDJOczdQdDVx6PQpSsqHRQvAREuBgRg7WR8rSRZCuPRCEut_4piIBDgviNszTudrpHwOL-i5tDviRKI4VUf5sKBuRo4xw="
+          "title": "emergent.sh",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGxS3GcyGv1kwVJDkmKDxqkk5WTF0RMIO5gSqBGbcNak9qdLQOdICO4gmjKxkHp6tGk7dDqnoJWGODbL7Uo2gOthxEDz_humaemzYdDZIEerI7sIN6WqOJ_oEK9rSBlVmseD57LDh7LVWJSPrtv2c9DKJ14TihcLWeUg=="
         },
         {
-          "title": "einpresswire.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGM5MzSeeTrkpDFn3tlYVnnqWt7XJz-dCAH5KuwHpLCQ7FoAguxTgsSY-Vl4CEixogP8KAahuzIiSPYegBWTxduDJN7hFjdzU9Ug4uNHqR4pdTjwIz5wib2ImzpeW-quYYACgtX7DDcDBHWzsq7fYW7D3IZo72fHFzldDmfJu2njvboBEzBaxLOloa0_sjv_gLK9BMiurixsSkRpTs4qBB7gro="
+          "title": "10tv.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8MNNY8FGtMkxSx9KD-C3nfb2NZj0PpUsSRAf1GHxIoBG9KVS6lV6Mt9yuXlnlh0FGEInbUsVXg5l4aztk9rAJA6PK5-XTQzZIvObygIKx0ojK-HLC6IiNbbzjd4g7e-oGwHEcUJhtArsR4RzRjKzGKlDfyKpwTKWTLeIpJ3_yMKEfliWmoo4DuQIITUYzWHePTgXcVxPiNZeyfjcJA5QS3Jb8WJ5txYckW0ZIWzBBFe4s15qTAkn9OyNc4JQEwvf9tNygnTxW-MaO"
         }
       ]
     },
     {
-      "id": "2026-12-20-sports",
+      "id": "2026-12-21-sports",
       "category": "sports",
       "categoryLabel": "Sports",
-      "headline": "Vancouver Whitecaps Defeat New England Revolution to Win First MLS Cup Title",
-      "summary": "The Vancouver Whitecaps secured their first Major League Soccer championship with a 1-0 victory over the New England Revolution at BC Place. Substitute defender Mathías Laborda scored the decisive goal in the second half to deliver the historic title in front of a sold-out home crowd of over 54,000 fans.",
-      "question": "What do you think makes a championship victory in front of a home crowd so memorable for fans and players?",
+      "headline": "Arsenal Beats Manchester United 3-2 as United Drops to Bottom of Premier League",
+      "summary": "Defending Premier League champions Arsenal secured a 3-2 victory over Manchester United at Emirates Stadium on Sunday, powered by goals from Christos Tzolis, Piero Hincapie, and Kai Havertz. The result pushed Arsenal six points clear at the top of the table while sending 13-time champions Manchester United to the bottom of the league standings.",
+      "question": "Why do you think a historic club like Manchester United is struggling so much this season?",
       "coachLeads": {
-        "friendly": "Hey, did you catch the big match? Vancouver just won their first-ever MLS championship!",
-        "energetic": "What an incredible finish to the soccer season! The Whitecaps just captured their first MLS Cup title in front of a packed house!",
-        "calm": "Vancouver secured a historic 1-0 victory to claim their first MLS Cup. It's a huge moment for Canadian soccer worth taking a look at.",
-        "direct": "The Vancouver Whitecaps beat New England 1-0 to win their first MLS title. Let's discuss what this championship means for the team."
+        "friendly": "Hey, have you caught the latest Premier League results yet? Arsenal just pulled off a huge win over Manchester United, and there is a lot to break down!",
+        "energetic": "What a dramatic match at the Emirates Stadium! Arsenal won 3-2 against Manchester United, sending shockwaves through the Premier League table!",
+        "calm": "Arsenal took a 3-2 win over Manchester United on Sunday. It is a significant result that changes the standings at both ends of the table.",
+        "direct": "Arsenal beat Manchester United 3-2 on Sunday. This win puts Arsenal six points clear at the top while United drops to last place."
       },
       "sources": [
         {
-          "title": "mlssoccer.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4-cJm6Farvs1RbdacsgpHtTFySHE0qynzD7h846_rJk3RpF06lgUDUwUwEGKy3M4qe6upuGA79nD4i3ajc1EjBbV3b6SzO9EoNUGeGI4YqmJQ12803kg6sJPINvlGqXBfqyQh9guyrKMmLg_WwWnyoNXNpcITAyTsuTa9dOxpSHZgF1gvD6Ympth42DhES5I="
+          "title": "nbcsports.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEecGI4TL6cxoTePUzoojBpHK8_4e8_mN6Dl6ivUitxzdjy3RoKlCLDNA4U68QvQkwZuzB2cnNE1WwVrxmE9J96iyHQQ-RTVqtRPgTM2AHRL5oc0zCg9uiS7tlDJqo7ANtCv2KNH73BbjDwzwxvELIcRojd_gVBgmH5wVC18VjamKZoobRrOvimRRywK8we2Tz6XbL1dKhPR39y94TiwrYyr2MU8WWLKVm9zWbiXsXtKMLT"
         },
         {
           "title": "aljazeera.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPAnLQHzeIzVdtl7hn6cOUtJ7b2oMqdIWTMW5WRCA3OzYtBtLsKBxxcFsmOs2zbNAdtSIaZ6opedVzIyqJH9mCwUxGkjPtxh-JDV9QCoErNrveDi-UJMEcVTOKyto494KPH58rT541YSu_Mxd6GZ1RuzvfP3DzWcqQLUa9jtaSDYgKHLIAalBwYLqL2-4lze0RPykHekauF59-DlNRCD0X9rro1Y52Catg"
-        },
-        {
-          "title": "youtube.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbE-zVzDQ4ihBlW3kyPQLNMZMbKUjLn76zC-rOmAhYB9_ZA7PDkpxTc677y2SYumjthxC9hzpKRXHuWtsHNzsmFyojqE8HTMfNbRVqMVihO3p4P8T7Jfqt95sQ-MV1j3B8"
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFS8fMNwiXExw4DSyHFUuXWIcu1enHhDZz1Tw4ws0GsUK0ItEFOEhETyqDMyhDKuWpfL-pCjXKRHUMg_yv1gfE81xCsm0ylg4XaC5CGGpsGFzPt1BDDzOr1NLazPbDPwKfOj1SB1A28IxOZmpH_wrNR2pRkqxQFuysmYE3wb4fD3WZmZUQR8UpZHJ31Qehl5CVTWzM7vq-L-6oI02ICNnhs7R4AAG7lvCy4EFHt"
         }
       ]
     },
     {
-      "id": "2026-12-20-entertainment",
+      "id": "2026-12-21-entertainment",
       "category": "entertainment",
       "categoryLabel": "Entertainment",
-      "headline": "China Cancels 'Dune: Part Three' Screenings Over Dalai Lama Comments",
-      "summary": "Chinese movie theaters and organizers canceled premiere events and pre-screenings for 'Dune: Part Three' across several major cities on Saturday. The sudden cancellations occurred following online controversy over remarks made by the film's costume designer regarding the Dalai Lama.",
-      "question": "How do you think international film studios should balance artistic expression with local political and cultural sensitivities?",
+      "headline": "Avengers: Doomsday Sets All-Time Domestic Box Office Debut Record",
+      "summary": "Marvel Studios' \"Avengers: Doomsday\" earned an estimated $365 million domestically over its debut weekend, setting the record for the highest North American box office opening in history. Combined with the launch of \"Dune: Part Three,\" total ticket sales surpassed $460 million to mark the biggest overall box office weekend ever recorded.",
+      "question": "Do you prefer watching major blockbuster movies in a crowded theater, or do you enjoy waiting to stream them at home?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about the sudden movie event cancellations in China today? It's a really interesting story to chat about!",
-        "energetic": "Did you see the huge film news breaking right now? China just pulled premiere events for the new Dune movie, and everyone is talking about it!",
-        "calm": "There is a notable cultural news story unfolding today regarding movie screenings in China. Take a quick look, and we can discuss your thoughts on it.",
-        "direct": "China just canceled promotional events for 'Dune: Part Three' after comments by the costume designer sparked controversy. Let me know what you think about this story."
+        "friendly": "Hey there! If you enjoy keeping up with pop culture, you might be interested to know that moviegoers just broke an all-time box office record.",
+        "energetic": "Did you hear about the massive record set at movie theaters this weekend? 'Avengers: Doomsday' just scored the biggest domestic opening weekend in history!",
+        "calm": "The film industry reached a major landmark over the weekend. 'Avengers: Doomsday' led a historic surge in moviegoing with a record-breaking domestic debut.",
+        "direct": "'Avengers: Doomsday' just set the record for the biggest domestic box office debut of all time. Let's talk about what brought audiences back to theaters in such huge numbers."
       },
       "sources": [
         {
-          "title": "news4jax.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTDWCLRkUq7rwj3TdIwA4nzZiXvj-DuIemNwJ87AwkEryKIb5RISNTKHuvsXs9sIr921YHBH-XbbkNRjruw3OcPCOIpRl7UQvLVRTn25EpDnEQk6gdgxQPPTq5IqE8I01AX85Ui5EZKXdoNdWk6uvXKjvDO54CCAGazCCsfQTD6K2jf3ChCcgZD3HgSjdoOVvcB9K4FoU4AMARM4HJEuv4otzt"
+          "title": "thewaltdisneycompany.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH8sDe5V5h3hvYtLWdaBKamtqz0PXQ81BgYLQfHrbxzp4_svGCDEDDF7soOiQQdQ5tR5qkHd43HwvUIOEapqouueY_P_QoZ10sfHHo1ZmEnVDlcGnAdwerVoRzRrd9YWriOjP5uTbT_dFxumF58dctDAJfI8EAz0SWf9OyvRMs77YHiI8WolAV"
+        },
+        {
+          "title": "citynews.ca",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpbvVM7f7TnxbQ6hdN6slJe68qKrIW9vZGv8TgSsLht2lO-xC9l1pTZ_rbAx9zTfzTp1HJfvGFEOMGUX7hKIRe31RWZPjzXMBXph9xYY64Wqf_ilBGwELSDHAcNtcagpmIaw9vcKR-YC7AeHF58M4jZIuIe2leXjdpEGvHVPb-CEU67ZAtMsGUdRQFZFkmI7xRTdraUDiFB83sq77uEwW_8J_vEt6-WE_kVYh_8TkNrfi9aCE="
+        },
+        {
+          "title": "mlq.ai",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpSumknnVk8jAp42_nr1MifSK70mlmQopEsAnCu9aoJqja__n_Q4ibeWh2VH_zP9z1DA0-5PF_iSW3uXFYIYXh7PRTUq2NAnnxwlNaGHTB0Klgeg4aOGdTJjV8nXIaQS0SPJDA_uSKq7JXRmWPXRO1iLzUGIPxTzrBGDtPrCjElArctL7-h8oz12P9rVLCdg=="
         }
       ]
     }
