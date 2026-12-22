@@ -1,108 +1,116 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T00:23:36.975Z",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T02:40:28.500Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-21-politics_economy",
+      "id": "2026-12-22-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "Israeli Prime Minister Eisenkot Condemns Violent Anti-Government Protests in Tel Aviv",
-      "summary": "Israeli Prime Minister Gadi Eisenkot condemned violent weekend demonstrations in Tel Aviv that injured dozens of police officers and led to numerous arrests. Former Prime Minister Benjamin Netanyahu has been accused of inciting the unrest after calling the new coalition government illegitimate and urging supporters to take to the streets.",
-      "question": "How do you think democratic nations should balance the right to protest with the need to protect political stability during major government transitions?",
+      "headline": "U.S. House Unanimously Passes Sweeping AI Chip Export Restrictions",
+      "summary": "On December 21, 2026, the U.S. House of Representatives voted 331-0 to pass the Export Controls Modernization Act, sending a bipartisan package of strict AI chip export restrictions to President Donald Trump. The legislation mandates location-verification tracking for exported processors and restricts sales of advanced semiconductor technology to foreign adversaries such as China following congressional scrutiny over Nvidia.",
+      "question": "How do you think stricter international trade controls on artificial intelligence technology might affect global innovation and diplomacy?",
       "coachLeads": {
-        "friendly": "Hey! Have you seen what's happening with the political situation in Israel right now? It is a really interesting story to chat about today.",
-        "energetic": "Check this out! Massive political protests in Tel Aviv are making global headlines. Let's dive right into what's going on!",
-        "calm": "There is a major political story developing in Israel following recent government shifts and mass protests. It raises some thoughtful questions about democracy and leadership.",
-        "direct": "Israel's new prime minister just condemned violent protests stirred up by his predecessor. This is a key world news topic worth discussing."
+        "friendly": "Hey, have you caught the latest news about the new U.S. tech policy? It's a great topic to practice discussing international trade and technology!",
+        "energetic": "Congress just made a huge bipartisan move on AI technology trade! Let's jump in and talk about what this means for the global tech market.",
+        "calm": "There is a major new policy update today regarding international AI chip trade. Take a moment to read over it, and we can chat about it together.",
+        "direct": "The U.S. House unanimously voted to tighten export controls on advanced AI hardware. Let's break down this story and share your thoughts."
       },
       "sources": [
         {
-          "title": "pbs.org",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkl5i9G1ADWIVl67Cn40cpwLJXap1NR141zRodelTSmKSPoCRSLWH5pNnbYNOCShAyFUDgu8B4-CwyKLQPVZ1tTCaTkarZp6U0NQvP5r9qu6IEd_NMbLV1is7ofo256FO7HGbaqq6BEcXSjP_h9pLJHFFczCYtMH64VuOQ9okf5OXIBB8-bZCEsA91lws6_kS0krHh74XGZbgNL7I-w4MkZ6FH"
-        },
-        {
-          "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVAzf0eVMIA9IRp866kHNjrYlYeg9ZFlZ71TnUcd1hdoO5qv563xY7K7yTO9kuKP7uEGgNHNFN96qURA9gownE1fgOK0W3gL38g3ldNHHo-OQClKoIQ2-uZpB1xRFSB_uBIFmcjgZU8L8tCRM2CIlFfAH-pf4Jo5rb-bWdOd-v5crTm3pwNZ1qP1yONcXx9m2W6-jbPECHFGEHQo5E9OIuJCChhSljCF5bqYk="
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-technology",
-      "category": "technology",
-      "categoryLabel": "Technology",
-      "headline": "U.S. Senate Passes Sweeping AI Chip Export Control Package",
-      "summary": "The U.S. Senate unanimously passed a major legislative package establishing strict export controls on advanced artificial intelligence chips and semiconductor equipment. The measure now moves to the House of Representatives for a fast-track vote on Monday following heightened congressional scrutiny over international tech transfers.",
-      "question": "How do you think governments should balance national security concerns with the global development of new technology?",
-      "coachLeads": {
-        "friendly": "Hey, have you heard about the latest move in tech policy? The U.S. Senate just passed a major bill on AI chip exports!",
-        "energetic": "Check this out! The U.S. Senate just made a massive move by unanimously passing new AI chip export controls!",
-        "calm": "This is a significant tech policy development worth discussing. The U.S. Senate has unanimously passed new restrictions on AI chip exports.",
-        "direct": "The U.S. Senate just passed major export controls on advanced AI chips, sending the bill to the House. Let's dive into what this means."
-      },
-      "sources": [
-        {
-          "title": "emergent.sh",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGxS3GcyGv1kwVJDkmKDxqkk5WTF0RMIO5gSqBGbcNak9qdLQOdICO4gmjKxkHp6tGk7dDqnoJWGODbL7Uo2gOthxEDz_humaemzYdDZIEerI7sIN6WqOJ_oEK9rSBlVmseD57LDh7LVWJSPrtv2c9DKJ14TihcLWeUg=="
-        },
-        {
-          "title": "10tv.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8MNNY8FGtMkxSx9KD-C3nfb2NZj0PpUsSRAf1GHxIoBG9KVS6lV6Mt9yuXlnlh0FGEInbUsVXg5l4aztk9rAJA6PK5-XTQzZIvObygIKx0ojK-HLC6IiNbbzjd4g7e-oGwHEcUJhtArsR4RzRjKzGKlDfyKpwTKWTLeIpJ3_yMKEfliWmoo4DuQIITUYzWHePTgXcVxPiNZeyfjcJA5QS3Jb8WJ5txYckW0ZIWzBBFe4s15qTAkn9OyNc4JQEwvf9tNygnTxW-MaO"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-sports",
-      "category": "sports",
-      "categoryLabel": "Sports",
-      "headline": "Arsenal Beats Manchester United 3-2 as United Drops to Bottom of Premier League",
-      "summary": "Defending Premier League champions Arsenal secured a 3-2 victory over Manchester United at Emirates Stadium on Sunday, powered by goals from Christos Tzolis, Piero Hincapie, and Kai Havertz. The result pushed Arsenal six points clear at the top of the table while sending 13-time champions Manchester United to the bottom of the league standings.",
-      "question": "Why do you think a historic club like Manchester United is struggling so much this season?",
-      "coachLeads": {
-        "friendly": "Hey, have you caught the latest Premier League results yet? Arsenal just pulled off a huge win over Manchester United, and there is a lot to break down!",
-        "energetic": "What a dramatic match at the Emirates Stadium! Arsenal won 3-2 against Manchester United, sending shockwaves through the Premier League table!",
-        "calm": "Arsenal took a 3-2 win over Manchester United on Sunday. It is a significant result that changes the standings at both ends of the table.",
-        "direct": "Arsenal beat Manchester United 3-2 on Sunday. This win puts Arsenal six points clear at the top while United drops to last place."
-      },
-      "sources": [
-        {
-          "title": "nbcsports.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEecGI4TL6cxoTePUzoojBpHK8_4e8_mN6Dl6ivUitxzdjy3RoKlCLDNA4U68QvQkwZuzB2cnNE1WwVrxmE9J96iyHQQ-RTVqtRPgTM2AHRL5oc0zCg9uiS7tlDJqo7ANtCv2KNH73BbjDwzwxvELIcRojd_gVBgmH5wVC18VjamKZoobRrOvimRRywK8we2Tz6XbL1dKhPR39y94TiwrYyr2MU8WWLKVm9zWbiXsXtKMLT"
+          "title": "fidelity.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZyMm2hkZJqflhf6cP0rIhftBizAGCriIzPTIhSRuSxMDj2R3Lz_klltDolig6HetHLjrVVmBHpstRjUQt7dq6ea2wVG19sTljOenqHABW9BRBt2JOHFQu75G4BC5l0fZy1DzLugB0Ockl8cMoy1MSiHCqDDR-f57L9ZvDt6gPe-r-7y2Rtoq3NlSiF8VNHGGX"
         },
         {
           "title": "aljazeera.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFS8fMNwiXExw4DSyHFUuXWIcu1enHhDZz1Tw4ws0GsUK0ItEFOEhETyqDMyhDKuWpfL-pCjXKRHUMg_yv1gfE81xCsm0ylg4XaC5CGGpsGFzPt1BDDzOr1NLazPbDPwKfOj1SB1A28IxOZmpH_wrNR2pRkqxQFuysmYE3wb4fD3WZmZUQR8UpZHJ31Qehl5CVTWzM7vq-L-6oI02ICNnhs7R4AAG7lvCy4EFHt"
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUHBYVmQ5IWRPLzgEjWbTRawuUSXyq5PCaWXtjxqmAcdYTQjySXTmwP8R_kzebmkO4TWz-9hyDD-YqgV5CT8_DNka1x-VrIkIRLqs4JVEwYeejHX-nEVBCsiFYLSNS9tieo-JG6awhnaNi0lat--EkGoobu-smWPxmYy2Bb780gicRXoFF_eqPFExpO0FwpmEhXUW1J0LCa8-Kf5tSi7wfxweGIs4="
+        },
+        {
+          "title": "youtube.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6BNDCQkvI44fgAO5yFNFXIY07iLpqCU5cZYMJOOQEvgWZxMaEWaG4JKwEbE5iCkukjhO__ALse_RXttF0iYiQyCYxSWkoUdh8suQPsWekdUsA3tctaXUwropda0SMzpA="
         }
       ]
     },
     {
-      "id": "2026-12-21-entertainment",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "headline": "Avengers: Doomsday Sets All-Time Domestic Box Office Debut Record",
-      "summary": "Marvel Studios' \"Avengers: Doomsday\" earned an estimated $365 million domestically over its debut weekend, setting the record for the highest North American box office opening in history. Combined with the launch of \"Dune: Part Three,\" total ticket sales surpassed $460 million to mark the biggest overall box office weekend ever recorded.",
-      "question": "Do you prefer watching major blockbuster movies in a crowded theater, or do you enjoy waiting to stream them at home?",
+      "id": "2026-12-22-technology",
+      "category": "technology",
+      "categoryLabel": "Technology",
+      "headline": "U.S. Congress Passes Major Bill Restricting Global AI Chip Exports",
+      "summary": "The U.S. House of Representatives voted unanimously to pass a comprehensive legislative package that tightens export controls on advanced artificial intelligence chips and semiconductor equipment. The measure, which now heads to the president's desk, aims to prevent unauthorized technology transfers and requires international allies to enforce similar sales restrictions.",
+      "question": "How do you think strict government controls on advanced technology will affect global innovation and international relations?",
       "coachLeads": {
-        "friendly": "Hey there! If you enjoy keeping up with pop culture, you might be interested to know that moviegoers just broke an all-time box office record.",
-        "energetic": "Did you hear about the massive record set at movie theaters this weekend? 'Avengers: Doomsday' just scored the biggest domestic opening weekend in history!",
-        "calm": "The film industry reached a major landmark over the weekend. 'Avengers: Doomsday' led a historic surge in moviegoing with a record-breaking domestic debut.",
-        "direct": "'Avengers: Doomsday' just set the record for the biggest domestic box office debut of all time. Let's talk about what brought audiences back to theaters in such huge numbers."
+        "friendly": "Hey! Have you heard about the new laws being passed to regulate global AI chips?",
+        "energetic": "Check this out—Congress just passed a massive new law targeting AI technology exports!",
+        "calm": "Here is an important update on new international regulations governing advanced artificial intelligence hardware.",
+        "direct": "The U.S. Congress just passed major legislation restricting global AI chip exports."
       },
       "sources": [
         {
-          "title": "thewaltdisneycompany.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH8sDe5V5h3hvYtLWdaBKamtqz0PXQ81BgYLQfHrbxzp4_svGCDEDDF7soOiQQdQ5tR5qkHd43HwvUIOEapqouueY_P_QoZ10sfHHo1ZmEnVDlcGnAdwerVoRzRrd9YWriOjP5uTbT_dFxumF58dctDAJfI8EAz0SWf9OyvRMs77YHiI8WolAV"
+          "title": "theedgesingapore.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPhyqjqFVeG5R-mzPab9EpADmyvvX-fOXy87iEek44HQDuwkLaVoZhoVBVyNdXCiR7b_MWn3s0ues38qoOUa8FHdS6ft0lGGFLzjZRvmF91SaCBm-GFaEVtl-BEQsmQGPf1ORSonbJ677x98UFVhdplSSZMIPq6p5PG91ZsooAfrFUiII6_1AhcohfN63WiCZK1A=="
         },
         {
-          "title": "citynews.ca",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpbvVM7f7TnxbQ6hdN6slJe68qKrIW9vZGv8TgSsLht2lO-xC9l1pTZ_rbAx9zTfzTp1HJfvGFEOMGUX7hKIRe31RWZPjzXMBXph9xYY64Wqf_ilBGwELSDHAcNtcagpmIaw9vcKR-YC7AeHF58M4jZIuIe2leXjdpEGvHVPb-CEU67ZAtMsGUdRQFZFkmI7xRTdraUDiFB83sq77uEwW_8J_vEt6-WE_kVYh_8TkNrfi9aCE="
+          "title": "fidelity.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGC0ghW5l9eLtQUqFWbohlrucdmeWXBMbRo7R4cQrL71lSaUCEO-7E2MtmSleJkQOYZk70ZzWSGyh0Pt9lShkoyjmsMdJvVwGHMHZoMAMIESWCiybVHPqPcaXrl8XX8pBEU1a78CqBxR9N3NzuIkDKbM_YSVhCMxLo5IqwzpxPlcs1vVRWY98gnelLllVBxILPS"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-sports",
+      "category": "sports",
+      "categoryLabel": "Sports",
+      "headline": "FIBA Announces Carmelo Anthony, Manu Ginóbili, and Tony Parker for 2027 Hall of Fame Class",
+      "summary": "On December 21, 2026, the International Basketball Federation officially revealed its 2027 Hall of Fame class, headlined by global icons Carmelo Anthony, Manu Ginóbili, and Tony Parker. The inductees, selected for their major impact on international basketball, will be formally enshrined during the 2027 Basketball World Cup in Doha, Qatar.",
+      "question": "Which of these basketball legends do you think left the biggest mark on the international stage?",
+      "coachLeads": {
+        "friendly": "Hey, have you heard about the big basketball news that broke today?",
+        "energetic": "Check out this huge news—FIBA just announced a legendary Hall of Fame class!",
+        "calm": "FIBA has announced its 2027 Hall of Fame class, honoring several true icons of international basketball.",
+        "direct": "FIBA officially unveiled its 2027 Hall of Fame inductees today."
+      },
+      "sources": [
+        {
+          "title": "newsbreak.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQqoUoFHe0a5Vcgyuoak3X4PcTFnqgGfJVEzYigIGQhzfI_SA7414FwwQk9-tlM5DI_TZb-gQ5RbbnQ3uhSf9ZzYpxfMK89mq8mALOjRRkoh69cNqDUJg4nauAwL3w22j74ZFQT1tf1850Qa0iXBgWA_2rEBfDtlTNydK7LJrDez6Z5flBOq20uw3fjttlYSzeKdbQw7osq71h5V4UNY--dlqJhgmA5omLYrkBDmY6w1JRheKawV-fEQ=="
         },
         {
-          "title": "mlq.ai",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpSumknnVk8jAp42_nr1MifSK70mlmQopEsAnCu9aoJqja__n_Q4ibeWh2VH_zP9z1DA0-5PF_iSW3uXFYIYXh7PRTUq2NAnnxwlNaGHTB0Klgeg4aOGdTJjV8nXIaQS0SPJDA_uSKq7JXRmWPXRO1iLzUGIPxTzrBGDtPrCjElArctL7-h8oz12P9rVLCdg=="
+          "title": "fiba.basketball",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWctyxVZAtBoGcDUyyRIUn0tUB4dnt-IuPzO8XalWliwM9rsTv16IotmVPK7npLS6hLDUYHMw3n2nR2XKHX6PiBs8k76Kgpzotyp4o5nEWVByYRaAQ4VASLihScBqV8ADp2gmXM0o_4Tu1lT8G5baIgAr1AY8p85kPYptCVJXSUtvwivgAPIXeUGH87JeiqLXxESKozjujkXLzUPEZrBouIPcB7T7NEW2QBSH2a5f6-Z5qhY3Rjmvnb8A="
+        },
+        {
+          "title": "piratasdelbasket.net",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNt62GhVpk60qmPxsT53QgwO6ZlyQpqlh0iFxO8naCSKgeHD7lR_YwxRKNWTxlFBxPHz_Dy2LmQsdrBZHctTPZuhszslClxHpu5JaBYl7gYKMi4sPp-rOlaFmeBnEgrpGpF6u1CgZIORioZ-UoW4yAClyMH-YbIUI46LuRUOw0idhbfS8Ycy_CthnCiRJYXvNa2A=="
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-entertainment",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "headline": "Music Legend Frankie Valli Dies at Age 92",
+      "summary": "Frankie Valli, the legendary frontman of The Four Seasons whose soaring falsetto powered hits like \"Sherry\" and inspired the musical Jersey Boys, has died at the age of 92. Tributes poured in from across the global music industry following the announcement of his passing on December 21.",
+      "question": "Which classic song or musical artist from the past has had the biggest influence on your own music taste?",
+      "coachLeads": {
+        "friendly": "Hey, did you hear the sad news about music legend Frankie Valli? It is a great time to talk about the classic songs that mean the most to us.",
+        "energetic": "A true icon of music history has passed away at 92! Frankie Valli's timeless songs are everywhere today, so let's chat about your favorite classic tracks!",
+        "calm": "Music legend Frankie Valli has passed away at the age of 92. It is a reflective moment to think about the classic artists who shaped modern pop.",
+        "direct": "Four Seasons frontman Frankie Valli died at age 92. Let's discuss his musical legacy and how older classics shape modern music."
+      },
+      "sources": [
+        {
+          "title": "theguardian.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNn6Q_iLs3UrrLKw9Wa5VRP2i8bnHx5n0oQ-mDPVu_vplTg20RJADdSabboRFKLFOhWzyemTb7MUlZ6j90J1voVTnjmS7AmaBF4EbmYCN_T9Hy_5_pYTNEdWnav8RgXz811GNJLe4zorEKcErPMu0VQbXMJKAGFErVxA=="
+        },
+        {
+          "title": "cnn.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKyc3NnWBGNtWkpjfwjD_rI63xw_ti9ghOiP82jt7DDNf6E2rqkO3hv0ZTHgZu8zg1_lu5-b-nsDIIGVFzzW4AQtDxnQJlnGgh3MLO93nr2QSWnXZ3pGTtgb_WZdjnaCBfHuGAgDCG10ydJ9uaVNgLtxHgboee7WUzCAfx80EJmZ5of3cLrIo="
+        },
+        {
+          "title": "wmg.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwNvQ4wYeBbsWtPTwSlFWKArRWCAZENPi5ACXJ0F7HRylGoYNRsH3QoTqUZEngViDVFMZFuYamPG_ByrMK7zgxfy6X5EF4LW4TymtVaxmNP_3odx2AmTQgaCqKQV4pFW7VhmfBWkZ813xyOIJdfgPg8yrVrsYrPfI="
         }
       ]
     }
