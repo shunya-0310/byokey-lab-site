@@ -1,116 +1,112 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T02:40:28.500Z",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T01:24:18.129Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-22-politics_economy",
+      "id": "2026-12-23-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "U.S. House Unanimously Passes Sweeping AI Chip Export Restrictions",
-      "summary": "On December 21, 2026, the U.S. House of Representatives voted 331-0 to pass the Export Controls Modernization Act, sending a bipartisan package of strict AI chip export restrictions to President Donald Trump. The legislation mandates location-verification tracking for exported processors and restricts sales of advanced semiconductor technology to foreign adversaries such as China following congressional scrutiny over Nvidia.",
-      "question": "How do you think stricter international trade controls on artificial intelligence technology might affect global innovation and diplomacy?",
+      "headline": "U.S. Congress Unanimously Passes Sweeping Legislation Restricting AI Chip Exports",
+      "summary": "The U.S. Congress has passed the Export Controls Modernization Act of 2026, enshrining strict bans on exporting advanced artificial intelligence hardware and chipmaking machinery to foreign adversaries into federal law. The bipartisan bill cleared the House 331–0 after passing the Senate unanimously, placing pressure on global allies to align their technology export controls within 150 days.",
+      "question": "How do you think stricter international controls on artificial intelligence hardware will impact global tech innovation?",
       "coachLeads": {
-        "friendly": "Hey, have you caught the latest news about the new U.S. tech policy? It's a great topic to practice discussing international trade and technology!",
-        "energetic": "Congress just made a huge bipartisan move on AI technology trade! Let's jump in and talk about what this means for the global tech market.",
-        "calm": "There is a major new policy update today regarding international AI chip trade. Take a moment to read over it, and we can chat about it together.",
-        "direct": "The U.S. House unanimously voted to tighten export controls on advanced AI hardware. Let's break down this story and share your thoughts."
+        "friendly": "Hey, have you heard about this new tech policy move? It's a major development in global technology and trade that's worth chatting about!",
+        "energetic": "Congress just made a huge bipartisan move on global AI hardware exports! Let's dive right into what this means for international relations and markets!",
+        "calm": "There is a significant update today regarding international trade policy and semiconductor technology. Take a look at the details whenever you're ready.",
+        "direct": "Congress unanimously passed a major export control package targeting advanced AI technology. Tell me your thoughts on how this might play out."
       },
       "sources": [
         {
-          "title": "fidelity.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZyMm2hkZJqflhf6cP0rIhftBizAGCriIzPTIhSRuSxMDj2R3Lz_klltDolig6HetHLjrVVmBHpstRjUQt7dq6ea2wVG19sTljOenqHABW9BRBt2JOHFQu75G4BC5l0fZy1DzLugB0Ockl8cMoy1MSiHCqDDR-f57L9ZvDt6gPe-r-7y2Rtoq3NlSiF8VNHGGX"
+          "title": "corp-intl.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWt_SJVPmi5Wos3rrjCWEW8owA_wCF8by6FgWg9k5WkvvuTqG9Jkyy5BDeNOrW3xx3w71Fm_FVnNajpHMo7gC72nBicF4TiAGRwn-YhhEpkZLTgnPUzpLuReRyK1PTSUuyHsHvWHV_W79s4jnYdZuRPe_YVDc3b4aY"
         },
         {
-          "title": "aljazeera.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUHBYVmQ5IWRPLzgEjWbTRawuUSXyq5PCaWXtjxqmAcdYTQjySXTmwP8R_kzebmkO4TWz-9hyDD-YqgV5CT8_DNka1x-VrIkIRLqs4JVEwYeejHX-nEVBCsiFYLSNS9tieo-JG6awhnaNi0lat--EkGoobu-smWPxmYy2Bb780gicRXoFF_eqPFExpO0FwpmEhXUW1J0LCa8-Kf5tSi7wfxweGIs4="
+          "title": "cdomagazine.tech",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwFp5Xw_LLlshZ5oiM_5BZUCIGjSZe4O2RXUVOTFNZTZT_9bSWTxTJgc7AsSmbCJcboL7yfSvR5uiRC_VoP9XDmw1HC-nb9MfzyG4QGHVZa7oIQDUhTs36lbjehUf7EnkU_3Ojn4nnu_4iScObJVIsfwW4YRvUwNnF01rOl2DEqbUvqW2Jpcg2Z7NjDKKmviVNnpmJJ1z49SlrTIC-krKakVDhxnVnEwyt7nyDqugUd42GpfJa8BChOw4-ZXMGzqHIFPkIrLt4EjVzCQ_bHHEDooTCGe5D"
+        },
+        {
+          "title": "newswire.ca",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERxadsRXkqDwViIZkM33aNPLDMKbzO7LwAqX_565MVoPOGHjOk0kbpqk3URvNkUNcfcizx4-BbeUMSwEXLRttw_EAHK9IVTVzSfANH1nuA7pTPz8vJHwSTTkBSRaP1IVpFaqg3lf0HlTpGpyaCCyUbLorQN7RfUHOIaSeWTMHA7_lkmq7bs7NlOAttU7g6ED7WMr1WkIE7U2nA6rEp6nt4DDQuAaUXRaxd4jRtiSqbPag="
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-technology",
+      "category": "technology",
+      "categoryLabel": "Technology",
+      "headline": "SpaceX Achieves First Dual Catch of Starship Rocket System",
+      "summary": "SpaceX successfully used launch tower mechanical arms to capture both its Super Heavy booster and upper-stage Starship spacecraft during its latest test flight. This achievement marks the first time an entire orbital rocket system has been fully recovered, bringing spaceflight closer to complete reusability.",
+      "question": "What do you think full rocket reusability could mean for the future of space travel?",
+      "coachLeads": {
+        "friendly": "Hey, have you heard about the big news from SpaceX today?",
+        "energetic": "SpaceX just pulled off an amazing milestone in space flight!",
+        "calm": "There is some impressive news today about the future of space exploration.",
+        "direct": "SpaceX successfully caught both parts of its Starship rocket for the first time."
+      },
+      "sources": [
+        {
+          "title": "pbs.org",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHeKprjAxV9IxShIK6JJ7ezBYtMLNl8QaksmnQS_NxhOT_U25WZaiRGxgpbwEosBtBE5R0kvGfxhLwKlU6FdhYmkO6mxRk31OAjqvdCdYpKvwHfrQgtxvw8edC3MVGIuToGK-0DO3AiYwHm_a9yN0pHh1iBfPfY-KmOoGAZIJhXla85_CC2SS8mzu9Pjm4e6FMSZolAhTjMGmTwtSTrMVcvsQcXgVMPugfOa5HsAabeUw="
+        },
+        {
+          "title": "cbc.ca",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZEHl8oDoeUwIJLrnC1VAtRMk3lDORpjduit5e77c43ULkLoEqN3JKVmmSJGUC6qKlSN5bTyvSVVVz2RRO1DyeY3KBszC3lC5OQsbSsuKWlsmwdz7JWR3meI4uy5tMWLql_dEf0G8TAY6pQ97y_T4oZ0oi89ZnD0s_hbgJsImoG3PocPE="
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-sports",
+      "category": "sports",
+      "categoryLabel": "Sports",
+      "headline": "Lazio Defeats Inter Milan to Win Italian Super Cup",
+      "summary": "Danish winger Gustav Isaksen scored twice as Lazio defeated Inter Milan 2-1 to win the Supercoppa Italiana at the San Siro on Tuesday. Managed by Gennaro Gattuso, the victory gave Lazio their sixth Italian Super Cup title and their first trophy since 2019.",
+      "question": "How do you think winning a major trophy mid-season can affect a team's momentum for the rest of the year?",
+      "coachLeads": {
+        "friendly": "Hey, have you heard about the big match in Italy yesterday? Lazio took home the Super Cup trophy after a great performance!",
+        "energetic": "Lazio just beat Inter Milan in a thrilling cup final! This is definitely worth talking about today!",
+        "calm": "Lazio's Super Cup victory over Inter Milan is worth taking a moment to discuss. It marks a significant achievement for manager Gennaro Gattuso and his squad.",
+        "direct": "Lazio defeated Inter Milan 2-1 on Tuesday to claim the Italian Super Cup. Let's break down what this result means for both teams."
+      },
+      "sources": [
+        {
+          "title": "chosun.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEItK1a0KiRLJwZYF46XlV9pC7njqAtzpkJh1e6Y-Xem-LchAUH9hT-GVAF6UxZ0ZAN9DrO1zlSQwUADyvlzA0ZcwlvXZa_gE1AB1XxB4yOODRFrKFXjWheqQhRN01KfGDKv9cQHomDKXB6S7aCt5rdvXf2nsoAYBEzU29oirkjfwN2ZgE="
         },
         {
           "title": "youtube.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6BNDCQkvI44fgAO5yFNFXIY07iLpqCU5cZYMJOOQEvgWZxMaEWaG4JKwEbE5iCkukjhO__ALse_RXttF0iYiQyCYxSWkoUdh8suQPsWekdUsA3tctaXUwropda0SMzpA="
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFulfhICNTXqVUWUgrfnjruwHQIZXd_5D2TMOdTFfJdhs3b4o-nIag71T4bONy4x3uFU4PhSofT9_pjOqKMIQjtHbKTmCG78OEM2D0Z_74cKux5YET9HU9FqGmoDgTmSA=="
+        },
+        {
+          "title": "sbs.co.kr",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHE2E9qnzzhiyHL97OQemyJoHZaEn0EdwZEbsiPEGkKh4Jg-kQQDccloaUivqEPZyZUSx6GdW8efzb-nQS9U5gLNCmQkX-ZAu_dIdtaWxl5v9dc3v3oo4_UtUX3041B-RScgFc6UjORGrGZE70="
         }
       ]
     },
     {
-      "id": "2026-12-22-technology",
-      "category": "technology",
-      "categoryLabel": "Technology",
-      "headline": "U.S. Congress Passes Major Bill Restricting Global AI Chip Exports",
-      "summary": "The U.S. House of Representatives voted unanimously to pass a comprehensive legislative package that tightens export controls on advanced artificial intelligence chips and semiconductor equipment. The measure, which now heads to the president's desk, aims to prevent unauthorized technology transfers and requires international allies to enforce similar sales restrictions.",
-      "question": "How do you think strict government controls on advanced technology will affect global innovation and international relations?",
-      "coachLeads": {
-        "friendly": "Hey! Have you heard about the new laws being passed to regulate global AI chips?",
-        "energetic": "Check this out—Congress just passed a massive new law targeting AI technology exports!",
-        "calm": "Here is an important update on new international regulations governing advanced artificial intelligence hardware.",
-        "direct": "The U.S. Congress just passed major legislation restricting global AI chip exports."
-      },
-      "sources": [
-        {
-          "title": "theedgesingapore.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPhyqjqFVeG5R-mzPab9EpADmyvvX-fOXy87iEek44HQDuwkLaVoZhoVBVyNdXCiR7b_MWn3s0ues38qoOUa8FHdS6ft0lGGFLzjZRvmF91SaCBm-GFaEVtl-BEQsmQGPf1ORSonbJ677x98UFVhdplSSZMIPq6p5PG91ZsooAfrFUiII6_1AhcohfN63WiCZK1A=="
-        },
-        {
-          "title": "fidelity.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGC0ghW5l9eLtQUqFWbohlrucdmeWXBMbRo7R4cQrL71lSaUCEO-7E2MtmSleJkQOYZk70ZzWSGyh0Pt9lShkoyjmsMdJvVwGHMHZoMAMIESWCiybVHPqPcaXrl8XX8pBEU1a78CqBxR9N3NzuIkDKbM_YSVhCMxLo5IqwzpxPlcs1vVRWY98gnelLllVBxILPS"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-sports",
-      "category": "sports",
-      "categoryLabel": "Sports",
-      "headline": "FIBA Announces Carmelo Anthony, Manu Ginóbili, and Tony Parker for 2027 Hall of Fame Class",
-      "summary": "On December 21, 2026, the International Basketball Federation officially revealed its 2027 Hall of Fame class, headlined by global icons Carmelo Anthony, Manu Ginóbili, and Tony Parker. The inductees, selected for their major impact on international basketball, will be formally enshrined during the 2027 Basketball World Cup in Doha, Qatar.",
-      "question": "Which of these basketball legends do you think left the biggest mark on the international stage?",
-      "coachLeads": {
-        "friendly": "Hey, have you heard about the big basketball news that broke today?",
-        "energetic": "Check out this huge news—FIBA just announced a legendary Hall of Fame class!",
-        "calm": "FIBA has announced its 2027 Hall of Fame class, honoring several true icons of international basketball.",
-        "direct": "FIBA officially unveiled its 2027 Hall of Fame inductees today."
-      },
-      "sources": [
-        {
-          "title": "newsbreak.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQqoUoFHe0a5Vcgyuoak3X4PcTFnqgGfJVEzYigIGQhzfI_SA7414FwwQk9-tlM5DI_TZb-gQ5RbbnQ3uhSf9ZzYpxfMK89mq8mALOjRRkoh69cNqDUJg4nauAwL3w22j74ZFQT1tf1850Qa0iXBgWA_2rEBfDtlTNydK7LJrDez6Z5flBOq20uw3fjttlYSzeKdbQw7osq71h5V4UNY--dlqJhgmA5omLYrkBDmY6w1JRheKawV-fEQ=="
-        },
-        {
-          "title": "fiba.basketball",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWctyxVZAtBoGcDUyyRIUn0tUB4dnt-IuPzO8XalWliwM9rsTv16IotmVPK7npLS6hLDUYHMw3n2nR2XKHX6PiBs8k76Kgpzotyp4o5nEWVByYRaAQ4VASLihScBqV8ADp2gmXM0o_4Tu1lT8G5baIgAr1AY8p85kPYptCVJXSUtvwivgAPIXeUGH87JeiqLXxESKozjujkXLzUPEZrBouIPcB7T7NEW2QBSH2a5f6-Z5qhY3Rjmvnb8A="
-        },
-        {
-          "title": "piratasdelbasket.net",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNt62GhVpk60qmPxsT53QgwO6ZlyQpqlh0iFxO8naCSKgeHD7lR_YwxRKNWTxlFBxPHz_Dy2LmQsdrBZHctTPZuhszslClxHpu5JaBYl7gYKMi4sPp-rOlaFmeBnEgrpGpF6u1CgZIORioZ-UoW4yAClyMH-YbIUI46LuRUOw0idhbfS8Ycy_CthnCiRJYXvNa2A=="
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-entertainment",
+      "id": "2026-12-23-entertainment",
       "category": "entertainment",
       "categoryLabel": "Entertainment",
-      "headline": "Music Legend Frankie Valli Dies at Age 92",
-      "summary": "Frankie Valli, the legendary frontman of The Four Seasons whose soaring falsetto powered hits like \"Sherry\" and inspired the musical Jersey Boys, has died at the age of 92. Tributes poured in from across the global music industry following the announcement of his passing on December 21.",
-      "question": "Which classic song or musical artist from the past has had the biggest influence on your own music taste?",
+      "headline": "New York Governor Pardons 50 Cent for Decades-Old Drug Convictions",
+      "summary": "New York Governor Kathy Hochul granted an official pardon to rapper and actor Curtis \"50 Cent\" Jackson for drug convictions dating back to 1994 when he was nineteen years old. Jackson stated that wiping the thirty-two-year-old offenses from his record removes persistent obstacles to his international travel, business projects, and charitable work.",
+      "question": "Do you believe public figures should be granted official pardons for crimes committed during their youth?",
       "coachLeads": {
-        "friendly": "Hey, did you hear the sad news about music legend Frankie Valli? It is a great time to talk about the classic songs that mean the most to us.",
-        "energetic": "A true icon of music history has passed away at 92! Frankie Valli's timeless songs are everywhere today, so let's chat about your favorite classic tracks!",
-        "calm": "Music legend Frankie Valli has passed away at the age of 92. It is a reflective moment to think about the classic artists who shaped modern pop.",
-        "direct": "Four Seasons frontman Frankie Valli died at age 92. Let's discuss his musical legacy and how older classics shape modern music."
+        "friendly": "Hey, did you catch this story about 50 Cent getting pardoned? It's a really interesting topic about second chances and moving past early mistakes.",
+        "energetic": "This is a big headline in the entertainment world today! Rapper 50 Cent just received an official governor's pardon for convictions from thirty-two years ago.",
+        "calm": "This story offers a quiet opportunity to reflect on redemption and the law. It is worth taking a moment to look at how past actions shape a person's future.",
+        "direct": "New York's governor just pardoned 50 Cent for drug convictions from his teenage years. Let's talk about what you think of this decision."
       },
       "sources": [
         {
           "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNn6Q_iLs3UrrLKw9Wa5VRP2i8bnHx5n0oQ-mDPVu_vplTg20RJADdSabboRFKLFOhWzyemTb7MUlZ6j90J1voVTnjmS7AmaBF4EbmYCN_T9Hy_5_pYTNEdWnav8RgXz811GNJLe4zorEKcErPMu0VQbXMJKAGFErVxA=="
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjdi5_1ZicxvjLao6xGVRzR7Es_m5RrzHIcJfpJF5Y2NXOnvfTRgIdPuq61u8JvCsk5uQfhSPVvSo_3D6LQbQudr3B91yQgzl-ys0xn2x-Gg0iA9-Q3_-119ju0nHS14GnKmsU52AO_tis0pIdhRzWyn_XkxSu1xWJ2-SehibK"
         },
         {
-          "title": "cnn.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKyc3NnWBGNtWkpjfwjD_rI63xw_ti9ghOiP82jt7DDNf6E2rqkO3hv0ZTHgZu8zg1_lu5-b-nsDIIGVFzzW4AQtDxnQJlnGgh3MLO93nr2QSWnXZ3pGTtgb_WZdjnaCBfHuGAgDCG10ydJ9uaVNgLtxHgboee7WUzCAfx80EJmZ5of3cLrIo="
-        },
-        {
-          "title": "wmg.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwNvQ4wYeBbsWtPTwSlFWKArRWCAZENPi5ACXJ0F7HRylGoYNRsH3QoTqUZEngViDVFMZFuYamPG_ByrMK7zgxfy6X5EF4LW4TymtVaxmNP_3odx2AmTQgaCqKQV4pFW7VhmfBWkZ813xyOIJdfgPg8yrVrsYrPfI="
+          "title": "cbsnews.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH96gpsEg38iAYW2yo_VLUnQpJceEHM4y3HPF26TlpFb-78FnSjebcEqwV3hCqZCj-aw1mycmyDGSj2WBzxxIjce9Qb4wbsbUZZePEzLWi8Z6qHKydilU6h5eBmYi-ytLyj8tL64E9af9wMN_qeyudoVYR5HUEFd2scaA=="
         }
       ]
     }
