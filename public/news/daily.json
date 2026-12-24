@@ -1,112 +1,104 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T01:24:18.129Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T01:28:52.139Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-23-politics_economy",
+      "id": "2026-12-24-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "U.S. Congress Unanimously Passes Sweeping Legislation Restricting AI Chip Exports",
-      "summary": "The U.S. Congress has passed the Export Controls Modernization Act of 2026, enshrining strict bans on exporting advanced artificial intelligence hardware and chipmaking machinery to foreign adversaries into federal law. The bipartisan bill cleared the House 331–0 after passing the Senate unanimously, placing pressure on global allies to align their technology export controls within 150 days.",
-      "question": "How do you think stricter international controls on artificial intelligence hardware will impact global tech innovation?",
+      "headline": "Trump Signals No Immediate Action Against Iran After Meeting New Israeli Prime Minister",
+      "summary": "U.S. President Donald Trump announced there is no immediate plan for new military strikes against Iran following a high-level meeting with newly installed Israeli Prime Minister Gadi Eisenkot. The sit-down marked Eisenkot's first face-to-face meeting with Trump since taking office, signaling a focus on economic and diplomatic pressure over immediate military escalation.",
+      "question": "How do you think diplomatic meetings between top world leaders influence stability in volatile regions?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about this new tech policy move? It's a major development in global technology and trade that's worth chatting about!",
-        "energetic": "Congress just made a huge bipartisan move on global AI hardware exports! Let's dive right into what this means for international relations and markets!",
-        "calm": "There is a significant update today regarding international trade policy and semiconductor technology. Take a look at the details whenever you're ready.",
-        "direct": "Congress unanimously passed a major export control package targeting advanced AI technology. Tell me your thoughts on how this might play out."
+        "friendly": "Hey! Have you heard about the latest diplomatic meeting between the U.S. and Israel? This is definitely worth talking about today.",
+        "energetic": "Big breaking news in world politics! Let's dive right into how this major leader-to-leader meeting is shaping global diplomacy today.",
+        "calm": "Here is a key development in international relations to consider today. Take a moment to look at how these talks could affect global stability.",
+        "direct": "Trump and Israel's new prime minister just met to align their strategy regarding Iran. Let's discuss what this means for international policy moving forward."
       },
       "sources": [
         {
-          "title": "corp-intl.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWt_SJVPmi5Wos3rrjCWEW8owA_wCF8by6FgWg9k5WkvvuTqG9Jkyy5BDeNOrW3xx3w71Fm_FVnNajpHMo7gC72nBicF4TiAGRwn-YhhEpkZLTgnPUzpLuReRyK1PTSUuyHsHvWHV_W79s4jnYdZuRPe_YVDc3b4aY"
+          "title": "khou.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSiezIAsH4TQAXiDY_S1A51QRBdzNez4662F9ttIcxSc1Y9SBQ2D9ryYtoHhtBRI55SoPfW_mixFUreEDv752KI3S4Lovq-tFneMi5b4F3I7hHpPYKJEtc2KYbCPLR65hsdQ2OHCGzIgcN7wuaFW308oJSLOlyeZqzSiE874tmuBwzpEsvAvhWnkyBKSyY0yuueRU-Fy8N-wTzie7l5Nsva271fNJQuQp8fQkNnAoe4Bc2dNGqv5JJc5n1QcIW_xfNrcQQ6AY="
         },
         {
-          "title": "cdomagazine.tech",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwFp5Xw_LLlshZ5oiM_5BZUCIGjSZe4O2RXUVOTFNZTZT_9bSWTxTJgc7AsSmbCJcboL7yfSvR5uiRC_VoP9XDmw1HC-nb9MfzyG4QGHVZa7oIQDUhTs36lbjehUf7EnkU_3Ojn4nnu_4iScObJVIsfwW4YRvUwNnF01rOl2DEqbUvqW2Jpcg2Z7NjDKKmviVNnpmJJ1z49SlrTIC-krKakVDhxnVnEwyt7nyDqugUd42GpfJa8BChOw4-ZXMGzqHIFPkIrLt4EjVzCQ_bHHEDooTCGe5D"
+          "title": "apnews.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSCFUtcEOm758GjLxJl3hJiL7BzUNAOo0W1bzOkWdktwovx31KmW3sH4_SsUdpoDuMQsYKJkRtYZyof0RrcZMqlkzjP0883sCBi0OJSiVygGn-l-BzztwX245So--_VxEaQ-2gq6Xadt2lJ806U4g7D4Dqjv4htMiiLNl11ZpzJ43Xv-6gPi3rZclG5Xc0EC-aW3zdUtvCdi5-Bw4s"
         },
         {
-          "title": "newswire.ca",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERxadsRXkqDwViIZkM33aNPLDMKbzO7LwAqX_565MVoPOGHjOk0kbpqk3URvNkUNcfcizx4-BbeUMSwEXLRttw_EAHK9IVTVzSfANH1nuA7pTPz8vJHwSTTkBSRaP1IVpFaqg3lf0HlTpGpyaCCyUbLorQN7RfUHOIaSeWTMHA7_lkmq7bs7NlOAttU7g6ED7WMr1WkIE7U2nA6rEp6nt4DDQuAaUXRaxd4jRtiSqbPag="
+          "title": "i24news.tv",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9ykhTc4NGLQEeYVt5GZONILhdv1irgrK2-envSMDmtyRj4Mz0PffyrAsP3A74ziX8Hy0F5Qu8F2WDBQBIs04vhF7i1bHMFiPFVOr0pWvOdfGIQ_x3PSryBqD5k_S20P8OdpVbzy4fqaNeq8V7FgnLFxvFt_a9hBK7QkeT-Shmcq_DQEHo9vrVIidp3Nlg9hGdZV85zW60h32G5B80L_Hby4Rq6CIQSvMDwnuGbhV6RROStL6gtZt8F_IpKIr-v7PBXmdFJOAX6Vg74kAwEgOykNdqQfw="
         }
       ]
     },
     {
-      "id": "2026-12-23-technology",
+      "id": "2026-12-24-technology",
       "category": "technology",
       "categoryLabel": "Technology",
-      "headline": "SpaceX Achieves First Dual Catch of Starship Rocket System",
-      "summary": "SpaceX successfully used launch tower mechanical arms to capture both its Super Heavy booster and upper-stage Starship spacecraft during its latest test flight. This achievement marks the first time an entire orbital rocket system has been fully recovered, bringing spaceflight closer to complete reusability.",
-      "question": "What do you think full rocket reusability could mean for the future of space travel?",
+      "headline": "OpenAI CEO Proposes U.S. Federal Agency to Regulate and Limit Advanced AI",
+      "summary": "OpenAI Chief Executive Officer Sam Altman has proposed creating a new U.S. federal agency to oversee the development of the most advanced artificial intelligence systems. He argued that AI models are rapidly approaching human-level capabilities in key areas, making government safety inspections and capability caps necessary to maintain human control.",
+      "question": "Do you think governments should set strict limits on how intelligent artificial intelligence is allowed to become?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about the big news from SpaceX today?",
-        "energetic": "SpaceX just pulled off an amazing milestone in space flight!",
-        "calm": "There is some impressive news today about the future of space exploration.",
-        "direct": "SpaceX successfully caught both parts of its Starship rocket for the first time."
+        "friendly": "Hey! Have you heard that OpenAI's CEO is calling for a new government agency to regulate AI? It is such a fascinating topic for us to chat about today!",
+        "energetic": "Check this out—Sam Altman just proposed creating a federal agency to put caps on AI intelligence! Let's dive into what this could mean for the future of tech!",
+        "calm": "There is a notable development in tech policy today as OpenAI's CEO suggested establishing a federal agency to monitor advanced AI systems. It raises some important questions about how we manage new technology.",
+        "direct": "OpenAI's CEO has proposed a new U.S. agency to inspect high-level AI models and limit their capabilities relative to humans. Here is why this proposal is making major headlines right now."
       },
       "sources": [
         {
-          "title": "pbs.org",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHeKprjAxV9IxShIK6JJ7ezBYtMLNl8QaksmnQS_NxhOT_U25WZaiRGxgpbwEosBtBE5R0kvGfxhLwKlU6FdhYmkO6mxRk31OAjqvdCdYpKvwHfrQgtxvw8edC3MVGIuToGK-0DO3AiYwHm_a9yN0pHh1iBfPfY-KmOoGAZIJhXla85_CC2SS8mzu9Pjm4e6FMSZolAhTjMGmTwtSTrMVcvsQcXgVMPugfOa5HsAabeUw="
-        },
-        {
-          "title": "cbc.ca",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZEHl8oDoeUwIJLrnC1VAtRMk3lDORpjduit5e77c43ULkLoEqN3JKVmmSJGUC6qKlSN5bTyvSVVVz2RRO1DyeY3KBszC3lC5OQsbSsuKWlsmwdz7JWR3meI4uy5tMWLql_dEf0G8TAY6pQ97y_T4oZ0oi89ZnD0s_hbgJsImoG3PocPE="
+          "title": "aninews.in",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1ALrY8SvXCW6I6qFaRhL6RBkWr1mU1a9eM2PJudaBs3Eq-Z6vUpCxPZmEt6JLOrDxW77yXm557MVbTHRu_J7RUriKho-pCZOlUuu12FRiXS5bbY05SkdJrsAmKqar2Ixl9iuAkpZKa2WywtrH5gXmOmGFe9Q2oH9zdTE7DBBkA1mJdabeRGDqgzCWP__5EOkKaWojTxV8xSembK60izeOwzIZ5DwlyGcwuA_8g2qUeCIYHxtv4dQP_Fvmf8D_KUPrxeD4VBsRUNc7dxIHd_f-B57VhiY2tUNIjmQdEG4jraW3DAeSkfu8"
         }
       ]
     },
     {
-      "id": "2026-12-23-sports",
+      "id": "2026-12-24-sports",
       "category": "sports",
       "categoryLabel": "Sports",
-      "headline": "Lazio Defeats Inter Milan to Win Italian Super Cup",
-      "summary": "Danish winger Gustav Isaksen scored twice as Lazio defeated Inter Milan 2-1 to win the Supercoppa Italiana at the San Siro on Tuesday. Managed by Gennaro Gattuso, the victory gave Lazio their sixth Italian Super Cup title and their first trophy since 2019.",
-      "question": "How do you think winning a major trophy mid-season can affect a team's momentum for the rest of the year?",
+      "headline": "Cristiano Ronaldo Scores 992nd Career Goal as Al-Nassr Wins Saudi Super Cup",
+      "summary": "Cristiano Ronaldo scored a penalty for his 992nd career goal to help Al-Nassr defeat Al-Ahli 3-1 in the Saudi Super Cup final in Kuwait City. The victory secured Ronaldo his first Saudi Super Cup title and brought him within eight goals of the historic 1,000-goal landmark.",
+      "question": "Do you think Cristiano Ronaldo will be able to reach the 1,000-goal milestone before he retires?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about the big match in Italy yesterday? Lazio took home the Super Cup trophy after a great performance!",
-        "energetic": "Lazio just beat Inter Milan in a thrilling cup final! This is definitely worth talking about today!",
-        "calm": "Lazio's Super Cup victory over Inter Milan is worth taking a moment to discuss. It marks a significant achievement for manager Gennaro Gattuso and his squad.",
-        "direct": "Lazio defeated Inter Milan 2-1 on Tuesday to claim the Italian Super Cup. Let's break down what this result means for both teams."
+        "friendly": "Hey there! Have you seen the latest news about Cristiano Ronaldo adding another trophy to his cabinet?",
+        "energetic": "Check this out! Cristiano Ronaldo just scored his 992nd goal and led Al-Nassr to a big cup final victory!",
+        "calm": "Whenever you're ready, let's take a look at Cristiano Ronaldo's latest achievement on the football pitch.",
+        "direct": "Cristiano Ronaldo just won the Saudi Super Cup with Al-Nassr—let's discuss what this means for his legendary career."
       },
       "sources": [
         {
-          "title": "chosun.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEItK1a0KiRLJwZYF46XlV9pC7njqAtzpkJh1e6Y-Xem-LchAUH9hT-GVAF6UxZ0ZAN9DrO1zlSQwUADyvlzA0ZcwlvXZa_gE1AB1XxB4yOODRFrKFXjWheqQhRN01KfGDKv9cQHomDKXB6S7aCt5rdvXf2nsoAYBEzU29oirkjfwN2ZgE="
-        },
-        {
-          "title": "youtube.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFulfhICNTXqVUWUgrfnjruwHQIZXd_5D2TMOdTFfJdhs3b4o-nIag71T4bONy4x3uFU4PhSofT9_pjOqKMIQjtHbKTmCG78OEM2D0Z_74cKux5YET9HU9FqGmoDgTmSA=="
-        },
-        {
-          "title": "sbs.co.kr",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHE2E9qnzzhiyHL97OQemyJoHZaEn0EdwZEbsiPEGkKh4Jg-kQQDccloaUivqEPZyZUSx6GdW8efzb-nQS9U5gLNCmQkX-ZAu_dIdtaWxl5v9dc3v3oo4_UtUX3041B-RScgFc6UjORGrGZE70="
+          "title": "aninews.in",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJJxG8wEuHyJJeTIn8LV2QIeuRT6W8ej8qI7EMlE6b6rfdDBhESdZ9kstwikE9-5KsrspbDC2CVbZKwjNurlSxQahvUvKdSngKMKHW3zlz_DplDHZiY_lspmyGVtLLKAk1cOKrN_hT2BqfJP35M65LW6xIAwcfU9t8AQUwZ2J68OBcceN8UZaesyfA8k6ox4d8oy9j9C8Yadaf10hbo2m-G-5p-KdjJuUsvAW6KfRsEWL7RgUee0eO4-SHQuNNXbNi2rE-84vyuMuYtBIMn9k="
         }
       ]
     },
     {
-      "id": "2026-12-23-entertainment",
+      "id": "2026-12-24-entertainment",
       "category": "entertainment",
       "categoryLabel": "Entertainment",
-      "headline": "New York Governor Pardons 50 Cent for Decades-Old Drug Convictions",
-      "summary": "New York Governor Kathy Hochul granted an official pardon to rapper and actor Curtis \"50 Cent\" Jackson for drug convictions dating back to 1994 when he was nineteen years old. Jackson stated that wiping the thirty-two-year-old offenses from his record removes persistent obstacles to his international travel, business projects, and charitable work.",
-      "question": "Do you believe public figures should be granted official pardons for crimes committed during their youth?",
+      "headline": "Hollywood Legend Clint Eastwood Dies at 96",
+      "summary": "Oscar-winning actor and director Clint Eastwood passed away at his home in California at the age of 96. Tributes from across the global film industry have poured in to honor his multi-decade career as a cinematic icon.",
+      "question": "Which of Clint Eastwood's iconic roles or directed films do you think had the greatest impact on cinema?",
       "coachLeads": {
-        "friendly": "Hey, did you catch this story about 50 Cent getting pardoned? It's a really interesting topic about second chances and moving past early mistakes.",
-        "energetic": "This is a big headline in the entertainment world today! Rapper 50 Cent just received an official governor's pardon for convictions from thirty-two years ago.",
-        "calm": "This story offers a quiet opportunity to reflect on redemption and the law. It is worth taking a moment to look at how past actions shape a person's future.",
-        "direct": "New York's governor just pardoned 50 Cent for drug convictions from his teenage years. Let's talk about what you think of this decision."
+        "friendly": "Hey there! Have you heard the news today about Hollywood legend Clint Eastwood?",
+        "energetic": "There's major entertainment news breaking today! Filmmaking icon Clint Eastwood has passed away at age 96.",
+        "calm": "We have some notable film news today as Hollywood bids farewell to legendary director Clint Eastwood.",
+        "direct": "Oscar-winning actor and director Clint Eastwood has died at 96. Let's discuss his legacy."
       },
       "sources": [
         {
-          "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjdi5_1ZicxvjLao6xGVRzR7Es_m5RrzHIcJfpJF5Y2NXOnvfTRgIdPuq61u8JvCsk5uQfhSPVvSo_3D6LQbQudr3B91yQgzl-ys0xn2x-Gg0iA9-Q3_-119ju0nHS14GnKmsU52AO_tis0pIdhRzWyn_XkxSu1xWJ2-SehibK"
+          "title": "justjared.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtznSHt31ea7Vb4Ikndf0Ml8KE1H9Tgk24PBi5ixcsvEv05C69WSpaukJNj9h_R1CFtbz5KFYkdawZDIA33KlYeEbwZx-2VDNsjyBlz5l9QUkHlEouzezj367GzirCXfnj_JeXa9PdSfCu4cZWZopwO3QmedyCmUia4OOgcndXHdXndA=="
         },
         {
-          "title": "cbsnews.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH96gpsEg38iAYW2yo_VLUnQpJceEHM4y3HPF26TlpFb-78FnSjebcEqwV3hCqZCj-aw1mycmyDGSj2WBzxxIjce9Qb4wbsbUZZePEzLWi8Z6qHKydilU6h5eBmYi-ytLyj8tL64E9af9wMN_qeyudoVYR5HUEFd2scaA=="
+          "title": "cnn.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGd32k9xFfOAyFsz_1Q0em1zxTo9OLIMGmpcoj3eUZY5ziZulGXXvrXgpXVO3lm9YwMnzzfq-Bzgn2XtMrmhSO2ckkYsx_z50yWBe5Y2Z-pqlDSagmzeayB6_Fz5N42m34NnjFD05uHb2kWcpDjflns44amqmMFQRqPqReuGb7uWsMnSeyLVkvvJ8wUe8S5XDd830JaysmWK9aauHuO50NXtUQ="
+        },
+        {
+          "title": "arcamax.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZnB2fQc2OuJVgLqOTFbCH71M9C-EneusE8qoLZ1Aofm4oyrYW-YqPLWJc6CEnHU0bOPTQRayzrTYsqxNwLRBDJt4OR5QEhPZJIxUbkBUZ50BKh7ZzhRIPOsxyGVbkuLirfC8709ABawLmHef7hAvldrgbDzoPhg=="
         }
       ]
     }
