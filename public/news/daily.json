@@ -1,104 +1,112 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T01:28:52.139Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T01:20:08.985Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-24-politics_economy",
+      "id": "2026-12-25-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "Trump Signals No Immediate Action Against Iran After Meeting New Israeli Prime Minister",
-      "summary": "U.S. President Donald Trump announced there is no immediate plan for new military strikes against Iran following a high-level meeting with newly installed Israeli Prime Minister Gadi Eisenkot. The sit-down marked Eisenkot's first face-to-face meeting with Trump since taking office, signaling a focus on economic and diplomatic pressure over immediate military escalation.",
-      "question": "How do you think diplomatic meetings between top world leaders influence stability in volatile regions?",
+      "headline": "United States and China Extend Trade Truce by Six Months",
+      "summary": "The United States and China have agreed to extend their bilateral trade truce by six months through July 2027, preventing an immediate escalation of tariffs. The extension provides temporary stability for global markets while both nations navigate ongoing disputes over advanced technology exports.",
+      "question": "How do you think trade agreements between major world powers affect everyday consumers and global businesses?",
       "coachLeads": {
-        "friendly": "Hey! Have you heard about the latest diplomatic meeting between the U.S. and Israel? This is definitely worth talking about today.",
-        "energetic": "Big breaking news in world politics! Let's dive right into how this major leader-to-leader meeting is shaping global diplomacy today.",
-        "calm": "Here is a key development in international relations to consider today. Take a moment to look at how these talks could affect global stability.",
-        "direct": "Trump and Israel's new prime minister just met to align their strategy regarding Iran. Let's discuss what this means for international policy moving forward."
+        "friendly": "Hey! Have you heard the latest update on trade relations between the US and China?",
+        "energetic": "Here's some big news in global business! The US and China just agreed to pause new tariffs for another six months!",
+        "calm": "There is a major update on international trade today as the US and China extended their economic truce. Let me know when you'd like to talk about it.",
+        "direct": "The US and China just extended their trade truce by six months. This is a key move for international markets that's worth discussing."
       },
       "sources": [
         {
-          "title": "khou.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSiezIAsH4TQAXiDY_S1A51QRBdzNez4662F9ttIcxSc1Y9SBQ2D9ryYtoHhtBRI55SoPfW_mixFUreEDv752KI3S4Lovq-tFneMi5b4F3I7hHpPYKJEtc2KYbCPLR65hsdQ2OHCGzIgcN7wuaFW308oJSLOlyeZqzSiE874tmuBwzpEsvAvhWnkyBKSyY0yuueRU-Fy8N-wTzie7l5Nsva271fNJQuQp8fQkNnAoe4Bc2dNGqv5JJc5n1QcIW_xfNrcQQ6AY="
+          "title": "theguardian.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeL2qvAVrpf58EZdWTThKR6Brh341dlSm_S5_x5-KZKDO3Aeu1ZRYfbzKU1CGQu_92rMEGAS0ZfGAyDtw0iMTaupbce_PJ-CYzlwLViI5Gdq-a63lrKOxaK33Y9R09lQpjgj2B0BssTAds7OOihvyB5sRyd8qaaBSuNYKYLaxxPw=="
         },
         {
-          "title": "apnews.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSCFUtcEOm758GjLxJl3hJiL7BzUNAOo0W1bzOkWdktwovx31KmW3sH4_SsUdpoDuMQsYKJkRtYZyof0RrcZMqlkzjP0883sCBi0OJSiVygGn-l-BzztwX245So--_VxEaQ-2gq6Xadt2lJ806U4g7D4Dqjv4htMiiLNl11ZpzJ43Xv-6gPi3rZclG5Xc0EC-aW3zdUtvCdi5-Bw4s"
-        },
-        {
-          "title": "i24news.tv",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9ykhTc4NGLQEeYVt5GZONILhdv1irgrK2-envSMDmtyRj4Mz0PffyrAsP3A74ziX8Hy0F5Qu8F2WDBQBIs04vhF7i1bHMFiPFVOr0pWvOdfGIQ_x3PSryBqD5k_S20P8OdpVbzy4fqaNeq8V7FgnLFxvFt_a9hBK7QkeT-Shmcq_DQEHo9vrVIidp3Nlg9hGdZV85zW60h32G5B80L_Hby4Rq6CIQSvMDwnuGbhV6RROStL6gtZt8F_IpKIr-v7PBXmdFJOAX6Vg74kAwEgOykNdqQfw="
-        }
-      ]
-    },
-    {
-      "id": "2026-12-24-technology",
-      "category": "technology",
-      "categoryLabel": "Technology",
-      "headline": "OpenAI CEO Proposes U.S. Federal Agency to Regulate and Limit Advanced AI",
-      "summary": "OpenAI Chief Executive Officer Sam Altman has proposed creating a new U.S. federal agency to oversee the development of the most advanced artificial intelligence systems. He argued that AI models are rapidly approaching human-level capabilities in key areas, making government safety inspections and capability caps necessary to maintain human control.",
-      "question": "Do you think governments should set strict limits on how intelligent artificial intelligence is allowed to become?",
-      "coachLeads": {
-        "friendly": "Hey! Have you heard that OpenAI's CEO is calling for a new government agency to regulate AI? It is such a fascinating topic for us to chat about today!",
-        "energetic": "Check this out—Sam Altman just proposed creating a federal agency to put caps on AI intelligence! Let's dive into what this could mean for the future of tech!",
-        "calm": "There is a notable development in tech policy today as OpenAI's CEO suggested establishing a federal agency to monitor advanced AI systems. It raises some important questions about how we manage new technology.",
-        "direct": "OpenAI's CEO has proposed a new U.S. agency to inspect high-level AI models and limit their capabilities relative to humans. Here is why this proposal is making major headlines right now."
-      },
-      "sources": [
-        {
-          "title": "aninews.in",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1ALrY8SvXCW6I6qFaRhL6RBkWr1mU1a9eM2PJudaBs3Eq-Z6vUpCxPZmEt6JLOrDxW77yXm557MVbTHRu_J7RUriKho-pCZOlUuu12FRiXS5bbY05SkdJrsAmKqar2Ixl9iuAkpZKa2WywtrH5gXmOmGFe9Q2oH9zdTE7DBBkA1mJdabeRGDqgzCWP__5EOkKaWojTxV8xSembK60izeOwzIZ5DwlyGcwuA_8g2qUeCIYHxtv4dQP_Fvmf8D_KUPrxeD4VBsRUNc7dxIHd_f-B57VhiY2tUNIjmQdEG4jraW3DAeSkfu8"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-24-sports",
-      "category": "sports",
-      "categoryLabel": "Sports",
-      "headline": "Cristiano Ronaldo Scores 992nd Career Goal as Al-Nassr Wins Saudi Super Cup",
-      "summary": "Cristiano Ronaldo scored a penalty for his 992nd career goal to help Al-Nassr defeat Al-Ahli 3-1 in the Saudi Super Cup final in Kuwait City. The victory secured Ronaldo his first Saudi Super Cup title and brought him within eight goals of the historic 1,000-goal landmark.",
-      "question": "Do you think Cristiano Ronaldo will be able to reach the 1,000-goal milestone before he retires?",
-      "coachLeads": {
-        "friendly": "Hey there! Have you seen the latest news about Cristiano Ronaldo adding another trophy to his cabinet?",
-        "energetic": "Check this out! Cristiano Ronaldo just scored his 992nd goal and led Al-Nassr to a big cup final victory!",
-        "calm": "Whenever you're ready, let's take a look at Cristiano Ronaldo's latest achievement on the football pitch.",
-        "direct": "Cristiano Ronaldo just won the Saudi Super Cup with Al-Nassr—let's discuss what this means for his legendary career."
-      },
-      "sources": [
-        {
-          "title": "aninews.in",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJJxG8wEuHyJJeTIn8LV2QIeuRT6W8ej8qI7EMlE6b6rfdDBhESdZ9kstwikE9-5KsrspbDC2CVbZKwjNurlSxQahvUvKdSngKMKHW3zlz_DplDHZiY_lspmyGVtLLKAk1cOKrN_hT2BqfJP35M65LW6xIAwcfU9t8AQUwZ2J68OBcceN8UZaesyfA8k6ox4d8oy9j9C8Yadaf10hbo2m-G-5p-KdjJuUsvAW6KfRsEWL7RgUee0eO4-SHQuNNXbNi2rE-84vyuMuYtBIMn9k="
-        }
-      ]
-    },
-    {
-      "id": "2026-12-24-entertainment",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "headline": "Hollywood Legend Clint Eastwood Dies at 96",
-      "summary": "Oscar-winning actor and director Clint Eastwood passed away at his home in California at the age of 96. Tributes from across the global film industry have poured in to honor his multi-decade career as a cinematic icon.",
-      "question": "Which of Clint Eastwood's iconic roles or directed films do you think had the greatest impact on cinema?",
-      "coachLeads": {
-        "friendly": "Hey there! Have you heard the news today about Hollywood legend Clint Eastwood?",
-        "energetic": "There's major entertainment news breaking today! Filmmaking icon Clint Eastwood has passed away at age 96.",
-        "calm": "We have some notable film news today as Hollywood bids farewell to legendary director Clint Eastwood.",
-        "direct": "Oscar-winning actor and director Clint Eastwood has died at 96. Let's discuss his legacy."
-      },
-      "sources": [
-        {
-          "title": "justjared.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtznSHt31ea7Vb4Ikndf0Ml8KE1H9Tgk24PBi5ixcsvEv05C69WSpaukJNj9h_R1CFtbz5KFYkdawZDIA33KlYeEbwZx-2VDNsjyBlz5l9QUkHlEouzezj367GzirCXfnj_JeXa9PdSfCu4cZWZopwO3QmedyCmUia4OOgcndXHdXndA=="
+          "title": "pbs.org",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGubWvqpiohwoGVkLVM71IiAqzrtC93Yt_RQ82W1axJBNVFII-4MTIUgcBDQrHGrAyDgbzFu-iD1H9USFXx_HN0iCXW5rwGM1tQTTaMuuhoOW8BrcpsEBS4_0YVczTJUak1cuz6SnKOfOjn92eonly6Pr4sIrJyvkU05TxZAIEzSb3vcdKkDroUbUXaX8bYf_oVXGnmh3bI3a6dCDKX4Y6cVz3B3SBlX7RJbRUAdHetpfo0Oxwnif7AK01XtQ=="
         },
         {
           "title": "cnn.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGd32k9xFfOAyFsz_1Q0em1zxTo9OLIMGmpcoj3eUZY5ziZulGXXvrXgpXVO3lm9YwMnzzfq-Bzgn2XtMrmhSO2ckkYsx_z50yWBe5Y2Z-pqlDSagmzeayB6_Fz5N42m34NnjFD05uHb2kWcpDjflns44amqmMFQRqPqReuGb7uWsMnSeyLVkvvJ8wUe8S5XDd830JaysmWK9aauHuO50NXtUQ="
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHEjWa6yiLf2g7ZAs48cys7SsFgPq6Xq24M1ag1VrscSKu0mFQZn78WZkYzNxtevAhZ-7Gci3pDxS7O1Ub4NxSYUFffIW_Immd05gS85Xv1XpQjLfnK4nK-IiaU5yNUb32suSrmYPCQExvRnJ6U-RD4-UMLj_lVZA="
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-technology",
+      "category": "technology",
+      "categoryLabel": "Technology",
+      "headline": "Astronauts Perform Emergency Christmas Eve Spacewalk to Repair ISS Cooling System",
+      "summary": "On December 24, 2026, NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk stepped outside the International Space Station for an emergency Christmas Eve spacewalk. The duo worked to prepare a failed external ammonia pump module for replacement after one of the station's primary thermal control loops unexpectedly shut down.",
+      "question": "How would you feel about having to perform high-stakes emergency work in space during the holiday season?",
+      "coachLeads": {
+        "friendly": "Hey, have you heard about the incredible news from space today? Astronauts just completed an emergency Christmas Eve spacewalk to keep the space station cool and safe.",
+        "energetic": "Check out this breaking story from orbit! Astronauts stepped outside the space station on Christmas Eve to carry out urgent repairs on a failing cooling pump!",
+        "calm": "While many people are taking time off for the holidays, astronauts in orbit had to carry out an emergency spacewalk today. It is a striking reminder of how demanding space exploration can be.",
+        "direct": "Astronauts completed an emergency Christmas Eve spacewalk to fix a failed cooling system on the International Space Station. Let's talk about this major development."
+      },
+      "sources": [
+        {
+          "title": "nasa.gov",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjg_r5Z6OJgSubgovVMpKfhb8KtoGYGO7d4SMM_kX_FuM1vva5J7cp5lnFxG3DwlGe6SUk-UB0WbFisznOIcOVX7etEf34qfE9Vy7K0ZaoSSOtdJObofN1SAn9c3OYWEds05hNTN4Q_BBA5w3MVclSH2TclGEdwfCz9mWGUyCMmw6JcY4IR93BZwXoJxu0BhvdwOfvN3URtdcWFan_RNeMW6BZSVedzw=="
         },
         {
-          "title": "arcamax.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZnB2fQc2OuJVgLqOTFbCH71M9C-EneusE8qoLZ1Aofm4oyrYW-YqPLWJc6CEnHU0bOPTQRayzrTYsqxNwLRBDJt4OR5QEhPZJIxUbkBUZ50BKh7ZzhRIPOsxyGVbkuLirfC8709ABawLmHef7hAvldrgbDzoPhg=="
+          "title": "theweathernetwork.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxOuGeDVbhnH5TZKSfGwOEgv8n_bb9RDWNV7ue1V7HW9BEygwyk_0RiAfQIVbUeN0QqiNqjKapCT3-eAzw36GIH__9zZwjXWVuFT1-Tp9ZcbzkU8dJ8h1p36uIXFB1niT2POtztPu-e9BtVo8h1uzk_k8YDWmjUHTwNVVbhi1AD28PmnRdjz2_YVSDP74WwyCIw6_S4h9yx8Ppw-zuVyPjpA3P3dLZnWciH4xPu937EakDh4sFrk8HTWk="
+        },
+        {
+          "title": "spaceflightnow.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH25y3OvMSfIJyve0HWTAVhoBFJIFqvSTXdakocchXATTdfNnPZnoNBWgD-5sOXOLlItp7klQ4q9nQSAu_nyj6VFVUWXmbABaH63eNARaxY2bd_EFozu9IG7qlnFVSJ4q4TxodMemluHfZ7zB0EbcQTlR3ZX6aum2nE7ov8VI8oxx16Nt6Ao47cSxLzGxWN5Jn1frHdsH5_Yk8Tt4GX2jt-MFn7_ixuX4VYjQ=="
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-sports",
+      "category": "sports",
+      "categoryLabel": "Sports",
+      "headline": "Cédric Doumbé Knocks Out Jake Paul in Dubai Cruiserweight Match",
+      "summary": "Former kickboxing world champion Cédric Doumbé knocked out Jake Paul in the sixth round of their cruiserweight boxing match in Dubai. The result is making headlines as a major setback for the YouTuber-turned-boxer, who had previously promised to retire from boxing if he lost the fight.",
+      "question": "Do you think high-profile crossover fights between influencers and professional martial artists are good for the sport of boxing?",
+      "coachLeads": {
+        "friendly": "Hey, did you hear about the big fight in Dubai? It ended with a dramatic knockout that has everyone talking today.",
+        "energetic": "What a wild finish in the boxing world! Cédric Doumbé just delivered a huge knockout against Jake Paul, and sports fans are buzzing!",
+        "calm": "There is a significant result in combat sports today. Cédric Doumbé defeated Jake Paul by knockout in Dubai, raising big questions about Paul's future in the ring.",
+        "direct": "Cédric Doumbé knocked out Jake Paul in Dubai after a six-round bout. This is a major front-page story in international sports today."
+      },
+      "sources": [
+        {
+          "title": "theguardian.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGL70Izsi0SjJjoarJpv1Ca3Js6ynHHivJ0gtQlvsNDZyOJXgWzJ-_29h5ePM_pKPKHCQJrKi7oaOvCkNZ8AC3SLEIZRVRyB1w2gg7isKBnAvoqqryJPn_cBPowJ2s_LK4NYVsJYGTE0VqdkTb3LjFh07SHTY3WJnfUskPAfP8hJZzwyB6k0XRLfjnm23ix_MkZCU8jZ9NzBjpOuoU="
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-entertainment",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "headline": "Hollywood Legend Clint Eastwood Passes Away at Age 96",
+      "summary": "Oscar-winning actor and director Clint Eastwood passed away at age 96 at his home in Carmel, California. The news has prompted a global outpouring of tributes from filmmakers, actors, and fans celebrating his iconic seven-decade career in cinema.",
+      "question": "Which of Clint Eastwood's classic films or movie roles do you think left the biggest mark on cinema history?",
+      "coachLeads": {
+        "friendly": "Hey, have you seen the big news making headlines in the movie world today? Hollywood is honoring the life and legacy of Clint Eastwood, and it's a great topic to discuss.",
+        "energetic": "Check this out! The film community is coming together to celebrate the incredible seven-decade career of Clint Eastwood. This is definitely worth talking about today!",
+        "calm": "A major chapter in cinema history came to an end with the passing of Clint Eastwood at age 96. It's a thoughtful moment to reflect on how his movies shaped modern filmmaking.",
+        "direct": "Iconic actor and director Clint Eastwood has died at age 96. Let's discuss his lasting impact on global film culture."
+      },
+      "sources": [
+        {
+          "title": "youtube.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVuRAYt4AwAuLUtc6vxwfiRqF1uZon-UIIrNcVarZL9iKAs49x23gkAL6WNrBGhWA64CCdWrPzBotMo72dCO-RGJoPishFp9Lz_Uqs4QrVVwx3p52eBJuqy86QR5kQNqQS"
+        },
+        {
+          "title": "cbsnews.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV2nDJJFbpvuDuuIQFcxEkQ11MWbSBAqVIXeKito4metGfftUKtSjlkvscvPKaC1_1hPrQatM38tGira9sfjBtoMxrr3GHIt4Biuj1bbTRCKtPZK41kv9bTBTJpmyz01AaEPo2EHF5gYjsa9CHcq0enVhqfCtTU6TCbNkcmvavVVTqsmZ9xoK6"
+        },
+        {
+          "title": "tvinsider.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaZrLmsnaefBwGMH7VT1k3SVxTFDkmVVqgp3o5I5u_Y2u1w2Xt4LPkj_NRAHsM8zkZvdGsMavBsJqs4UGlM9G6lCA0HKGf_3ez0fvWz2dP8M_lEKVEgzdmfF-ycXh5lfNGCNxIFIdEPjv7_arc3Q35g3cUc8yQln-x4ttvKnE="
         }
       ]
     }
