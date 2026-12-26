@@ -1,112 +1,104 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T01:20:08.985Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T01:11:37.634Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-25-politics_economy",
+      "id": "2026-12-26-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "United States and China Extend Trade Truce by Six Months",
-      "summary": "The United States and China have agreed to extend their bilateral trade truce by six months through July 2027, preventing an immediate escalation of tariffs. The extension provides temporary stability for global markets while both nations navigate ongoing disputes over advanced technology exports.",
-      "question": "How do you think trade agreements between major world powers affect everyday consumers and global businesses?",
+      "headline": "Russia Resumes Missile Attacks on Kyiv as 48-Hour Christmas Ceasefire Expires",
+      "summary": "Russian forces launched ballistic missiles at Kyiv shortly after a U.S.-brokered 48-hour Christmas ceasefire expired late on December 25, striking critical city infrastructure. The swift resumption of heavy bombardment underscores the fragility of brief diplomatic pauses as international observers monitor whether planned future holiday truces will hold.",
+      "question": "What role do you think temporary ceasefires play in resolving long-standing international conflicts?",
       "coachLeads": {
-        "friendly": "Hey! Have you heard the latest update on trade relations between the US and China?",
-        "energetic": "Here's some big news in global business! The US and China just agreed to pause new tariffs for another six months!",
-        "calm": "There is a major update on international trade today as the US and China extended their economic truce. Let me know when you'd like to talk about it.",
-        "direct": "The US and China just extended their trade truce by six months. This is a key move for international markets that's worth discussing."
+        "friendly": "Hey, did you catch the latest updates on the holiday ceasefire in Ukraine? This is definitely worth talking about today.",
+        "energetic": "There's a major breaking news story today on global diplomacy that we should dive right into!",
+        "calm": "Let's take a moment to review the recent developments following the end of the 48-hour Christmas truce.",
+        "direct": "Russia resumed missile strikes on Kyiv immediately after the ceasefire ended, making this one of today's most critical stories."
       },
       "sources": [
         {
-          "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeL2qvAVrpf58EZdWTThKR6Brh341dlSm_S5_x5-KZKDO3Aeu1ZRYfbzKU1CGQu_92rMEGAS0ZfGAyDtw0iMTaupbce_PJ-CYzlwLViI5Gdq-a63lrKOxaK33Y9R09lQpjgj2B0BssTAds7OOihvyB5sRyd8qaaBSuNYKYLaxxPw=="
+          "title": "kyivindependent.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEerhRrsJYHxm6FJSJzwXfomYc-dDs0vIJc1iE_50FVxRxTFQs7sHh1jdnZGVl2IHrpsnSCw26U4-PySLbg53auKVswW_ZIdSu2dz2mWnQyTOBjA1UjRY4qMWTmEj-x0866CV7YPIjBkSaCinYYUQDAtvQVMVW8PikAYK67-MrbW9vXUGrVlBxFfYQ32PZ7jaXvXmAm3zIg7H4b-toJQuYlRuDH"
         },
         {
-          "title": "pbs.org",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGubWvqpiohwoGVkLVM71IiAqzrtC93Yt_RQ82W1axJBNVFII-4MTIUgcBDQrHGrAyDgbzFu-iD1H9USFXx_HN0iCXW5rwGM1tQTTaMuuhoOW8BrcpsEBS4_0YVczTJUak1cuz6SnKOfOjn92eonly6Pr4sIrJyvkU05TxZAIEzSb3vcdKkDroUbUXaX8bYf_oVXGnmh3bI3a6dCDKX4Y6cVz3B3SBlX7RJbRUAdHetpfo0Oxwnif7AK01XtQ=="
+          "title": "clashreport.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2PQVVwfLqQ4ygs8ZZo9zPLbN537NgCLhXk_XzeGY8tjnpaUVRsYqBAugLuA3H7XIajPSxOP9DtfQiEkXQ2ZwM7s4gbkB-Qwfu_F-kHPiLEx7oUIwmjxQdsMPlJkjTgOYJB1-4Ne48ta6w6pgnWRMeb1xaVcQoQF9t7TphRdP8d_O_hg1uiZRpUOPkRGTX0vSTipZuxM2E0rmSJZTL4wWOvC1h"
         },
         {
-          "title": "cnn.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHEjWa6yiLf2g7ZAs48cys7SsFgPq6Xq24M1ag1VrscSKu0mFQZn78WZkYzNxtevAhZ-7Gci3pDxS7O1Ub4NxSYUFffIW_Immd05gS85Xv1XpQjLfnK4nK-IiaU5yNUb32suSrmYPCQExvRnJ6U-RD4-UMLj_lVZA="
+          "title": "rferl.org",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ8rp_HgNHauS0y3SoYPzj296hNJ9HGbCddHJnVNKwj_iFqrX9OF9DFOiiMwzwUYqBHtUz-WSV4kVkyUQlbpSWnn2EW_dPj5n7GeVrqAqejZ9KIxgc-rXN8I9acgMz_etL-nvLsZmQ8qBbLW9hhLLZhcyWwXVaWMVNlDNSuS0r92T50W7OS63K_57fIoEnTSveDwf-"
         }
       ]
     },
     {
-      "id": "2026-12-25-technology",
+      "id": "2026-12-26-technology",
       "category": "technology",
       "categoryLabel": "Technology",
-      "headline": "Astronauts Perform Emergency Christmas Eve Spacewalk to Repair ISS Cooling System",
-      "summary": "On December 24, 2026, NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk stepped outside the International Space Station for an emergency Christmas Eve spacewalk. The duo worked to prepare a failed external ammonia pump module for replacement after one of the station's primary thermal control loops unexpectedly shut down.",
-      "question": "How would you feel about having to perform high-stakes emergency work in space during the holiday season?",
+      "headline": "Suspected AI-Assisted Cyberattack Breaches South Korea Customs System",
+      "summary": "South Korea's customs agency announced that a suspected AI-assisted cyberattack compromised the personal data of approximately 860,000 travelers through its online declaration portal. Government security agencies launched a joint investigation and raised cyber readiness nationwide following the detection of unauthorized system access.",
+      "question": "How do you think governments and organizations should prepare as cyberattacks become increasingly powered by artificial intelligence?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about the incredible news from space today? Astronauts just completed an emergency Christmas Eve spacewalk to keep the space station cool and safe.",
-        "energetic": "Check out this breaking story from orbit! Astronauts stepped outside the space station on Christmas Eve to carry out urgent repairs on a failing cooling pump!",
-        "calm": "While many people are taking time off for the holidays, astronauts in orbit had to carry out an emergency spacewalk today. It is a striking reminder of how demanding space exploration can be.",
-        "direct": "Astronauts completed an emergency Christmas Eve spacewalk to fix a failed cooling system on the International Space Station. Let's talk about this major development."
+        "friendly": "Hey, did you see the latest news about that major cyber incident in South Korea? It is really striking how AI might have played a part in it.",
+        "energetic": "Check this out—a massive data breach just hit South Korea's customs system, and investigators suspect AI was used to pull it off!",
+        "calm": "Take a look at this recent cybersecurity incident in South Korea. It brings up some crucial questions about the changing nature of digital security.",
+        "direct": "South Korea just reported a data breach affecting 860,000 travelers, with AI suspected in the attack. Let's dive into what happened and why it matters."
       },
       "sources": [
         {
-          "title": "nasa.gov",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjg_r5Z6OJgSubgovVMpKfhb8KtoGYGO7d4SMM_kX_FuM1vva5J7cp5lnFxG3DwlGe6SUk-UB0WbFisznOIcOVX7etEf34qfE9Vy7K0ZaoSSOtdJObofN1SAn9c3OYWEds05hNTN4Q_BBA5w3MVclSH2TclGEdwfCz9mWGUyCMmw6JcY4IR93BZwXoJxu0BhvdwOfvN3URtdcWFan_RNeMW6BZSVedzw=="
-        },
-        {
-          "title": "theweathernetwork.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxOuGeDVbhnH5TZKSfGwOEgv8n_bb9RDWNV7ue1V7HW9BEygwyk_0RiAfQIVbUeN0QqiNqjKapCT3-eAzw36GIH__9zZwjXWVuFT1-Tp9ZcbzkU8dJ8h1p36uIXFB1niT2POtztPu-e9BtVo8h1uzk_k8YDWmjUHTwNVVbhi1AD28PmnRdjz2_YVSDP74WwyCIw6_S4h9yx8Ppw-zuVyPjpA3P3dLZnWciH4xPu937EakDh4sFrk8HTWk="
-        },
-        {
-          "title": "spaceflightnow.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH25y3OvMSfIJyve0HWTAVhoBFJIFqvSTXdakocchXATTdfNnPZnoNBWgD-5sOXOLlItp7klQ4q9nQSAu_nyj6VFVUWXmbABaH63eNARaxY2bd_EFozu9IG7qlnFVSJ4q4TxodMemluHfZ7zB0EbcQTlR3ZX6aum2nE7ov8VI8oxx16Nt6Ao47cSxLzGxWN5Jn1frHdsH5_Yk8Tt4GX2jt-MFn7_ixuX4VYjQ=="
+          "title": "aljazeera.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuLIw3T4ztiSXb_bJoT3UoVirwjftHp43zmXKjXx7WtAUsp3p28itFOvstk7PAhzR5pqs9FQZlEkJt-isxFPMiuw4sqwRpH2txdv2HAA2NxTQQfvLQRq_WD0JDdFl4LqAUwlfG2kjCPLMeFQfUuKOfl9aTCy9mDu4nnjuu0rQuYKKwwQhLIObgBwaGOwwOeDqDJ7K9qUxxZbkUabv-eJD-QlBlQUXH"
         }
       ]
     },
     {
-      "id": "2026-12-25-sports",
+      "id": "2026-12-26-sports",
       "category": "sports",
       "categoryLabel": "Sports",
-      "headline": "Cédric Doumbé Knocks Out Jake Paul in Dubai Cruiserweight Match",
-      "summary": "Former kickboxing world champion Cédric Doumbé knocked out Jake Paul in the sixth round of their cruiserweight boxing match in Dubai. The result is making headlines as a major setback for the YouTuber-turned-boxer, who had previously promised to retire from boxing if he lost the fight.",
-      "question": "Do you think high-profile crossover fights between influencers and professional martial artists are good for the sport of boxing?",
+      "headline": "Victor Wembanyama Scores 41 Points as Spurs Defeat Knicks on Christmas Day",
+      "summary": "French superstar Victor Wembanyama recorded 41 points and 13 rebounds to lead the San Antonio Spurs to a 93-91 victory over the New York Knicks on Christmas Day. The marquee contest served as a dramatic rematch of the recent NBA Finals, making headlines as a standout result of the holiday sports calendar.",
+      "question": "What is your favorite memorable performance or game you have ever watched in sports?",
       "coachLeads": {
-        "friendly": "Hey, did you hear about the big fight in Dubai? It ended with a dramatic knockout that has everyone talking today.",
-        "energetic": "What a wild finish in the boxing world! Cédric Doumbé just delivered a huge knockout against Jake Paul, and sports fans are buzzing!",
-        "calm": "There is a significant result in combat sports today. Cédric Doumbé defeated Jake Paul by knockout in Dubai, raising big questions about Paul's future in the ring.",
-        "direct": "Cédric Doumbé knocked out Jake Paul in Dubai after a six-round bout. This is a major front-page story in international sports today."
+        "friendly": "Hey, did you catch the big basketball news from Christmas Day? Victor Wembanyama put on an unbelievable performance in New York!",
+        "energetic": "What an incredible Christmas Day showdown! Wembanyama exploded for 41 points in a thriller at Madison Square Garden!",
+        "calm": "If you follow international sports, Wembanyama's Christmas Day performance is worth talking about. He led the Spurs past the Knicks in a tightly contested game.",
+        "direct": "Victor Wembanyama scored 41 points to defeat the Knicks on Christmas Day. Let's break down this major sports headline."
       },
       "sources": [
         {
           "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGL70Izsi0SjJjoarJpv1Ca3Js6ynHHivJ0gtQlvsNDZyOJXgWzJ-_29h5ePM_pKPKHCQJrKi7oaOvCkNZ8AC3SLEIZRVRyB1w2gg7isKBnAvoqqryJPn_cBPowJ2s_LK4NYVsJYGTE0VqdkTb3LjFh07SHTY3WJnfUskPAfP8hJZzwyB6k0XRLfjnm23ix_MkZCU8jZ9NzBjpOuoU="
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4DmXEnGj8lx8Ye7cUALGrWjRBQzquc_4KSh5VzpgwjcdR0n2gZdWanBOkcqlbF-J8gzpF9bKvsexArdCtoTdlrqkmp2CxugKMCkAS1V7OO4bAjvn43NjWalIX3wu4eN3RwFXGKV4gtL_9cSyHQDJOSYG1sPKeYCUItwZetrgeDbCzPZRXu3fMlKwzao0JP-kGjJZ6TOOF"
+        },
+        {
+          "title": "dazn.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7nva3qN713iJxVp9YjHkrs36b0Yu8zI2wFnjhRhbCRe4sXybl6P94YL8vxDBN5WhhvK6OSGqFHpksEJVwfKn_AbOmtyq8kyRwwYdZJP1-AtChRHHCOl5Ke_Yt2QMe7ozab6-wOJRDUuQCx6mrVtZwm3uJmXvPlnMET8PSYHWcLwEcetathYLfDbG6GM7JEX30X88s5TGxjygZtJ35TFzBy-KBIAC9W0iH8Jszhyx6YzqCV8UGu3Hyk5hRh1aDZqzVnjOfewG-AcnNJrH1Rb7vbIP9ttfQKIYkD9TQf1TtXyF9PpSRp0cte0lsgics95tyezk6d2Y="
         }
       ]
     },
     {
-      "id": "2026-12-25-entertainment",
+      "id": "2026-12-26-entertainment",
       "category": "entertainment",
       "categoryLabel": "Entertainment",
-      "headline": "Hollywood Legend Clint Eastwood Passes Away at Age 96",
-      "summary": "Oscar-winning actor and director Clint Eastwood passed away at age 96 at his home in Carmel, California. The news has prompted a global outpouring of tributes from filmmakers, actors, and fans celebrating his iconic seven-decade career in cinema.",
-      "question": "Which of Clint Eastwood's classic films or movie roles do you think left the biggest mark on cinema history?",
+      "headline": "\"Avengers: Doomsday\" Dominates Christmas Box Office to Cross $500 Million",
+      "summary": "Marvel's \"Avengers: Doomsday\" earned over $24 million on Christmas Eve, tying the record for the second-fastest film in history to cross $500 million at the domestic box office in just seven days. With global earnings surpassing $1.2 billion, its overwhelming holiday theatrical performance is currently dominating global entertainment headlines.",
+      "question": "What kind of movie do you usually enjoy watching during the holiday season?",
       "coachLeads": {
-        "friendly": "Hey, have you seen the big news making headlines in the movie world today? Hollywood is honoring the life and legacy of Clint Eastwood, and it's a great topic to discuss.",
-        "energetic": "Check this out! The film community is coming together to celebrate the incredible seven-decade career of Clint Eastwood. This is definitely worth talking about today!",
-        "calm": "A major chapter in cinema history came to an end with the passing of Clint Eastwood at age 96. It's a thoughtful moment to reflect on how his movies shaped modern filmmaking.",
-        "direct": "Iconic actor and director Clint Eastwood has died at age 96. Let's discuss his lasting impact on global film culture."
+        "friendly": "Hey, have you heard about the latest movie news? \"Avengers: Doomsday\" is breaking major box office records this holiday season!",
+        "energetic": "The holiday box office is exploding right now! \"Avengers: Doomsday\" just crossed $500 million domestically in only a single week!",
+        "calm": "If you're following entertainment news today, \"Avengers: Doomsday\" is leading the charts. It has already surpassed $1.2 billion worldwide.",
+        "direct": "\"Avengers: Doomsday\" dominated the Christmas box office. Let's talk about whether superhero movies still hold major global appeal."
       },
       "sources": [
         {
-          "title": "youtube.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVuRAYt4AwAuLUtc6vxwfiRqF1uZon-UIIrNcVarZL9iKAs49x23gkAL6WNrBGhWA64CCdWrPzBotMo72dCO-RGJoPishFp9Lz_Uqs4QrVVwx3p52eBJuqy86QR5kQNqQS"
+          "title": "darkhorizons.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIHsMyb_HdowqmGr6rPwocjxbrXZkI1yEvsLWjiSc9CgVzOC6d3C4DBlXJm7CARzy5R6dI92EVUkAcng6aBmHV6J6TsF1AdgowNeWBQ0tsLWF9xK4XERuzLd4ztVQUeKHvBTP-uosLHBtfJmZ26mxmrQSzDxob5es="
         },
         {
-          "title": "cbsnews.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV2nDJJFbpvuDuuIQFcxEkQ11MWbSBAqVIXeKito4metGfftUKtSjlkvscvPKaC1_1hPrQatM38tGira9sfjBtoMxrr3GHIt4Biuj1bbTRCKtPZK41kv9bTBTJpmyz01AaEPo2EHF5gYjsa9CHcq0enVhqfCtTU6TCbNkcmvavVVTqsmZ9xoK6"
-        },
-        {
-          "title": "tvinsider.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaZrLmsnaefBwGMH7VT1k3SVxTFDkmVVqgp3o5I5u_Y2u1w2Xt4LPkj_NRAHsM8zkZvdGsMavBsJqs4UGlM9G6lCA0HKGf_3ez0fvWz2dP8M_lEKVEgzdmfF-ycXh5lfNGCNxIFIdEPjv7_arc3Q35g3cUc8yQln-x4ttvKnE="
+          "title": "worldofreel.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZqRt5FUN5IAZrqFJWQtpnx4TMH2TvKV1JT-nw0rPcoJKJrOFvpz2RagSbSG5EFtc8dR7Gme22R8lkLS3lsfBjGJBIO0RETdrtwANMcwPCKoSKMkGin5p6Pi1mh7t_fTIGIhl6SJHX4a8GGAowDSY7u2w42jv39fnk"
         }
       ]
     }
