@@ -1,104 +1,96 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T01:11:37.634Z",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T00:49:15.488Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-26-politics_economy",
+      "id": "2026-12-27-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "Russia Resumes Missile Attacks on Kyiv as 48-Hour Christmas Ceasefire Expires",
-      "summary": "Russian forces launched ballistic missiles at Kyiv shortly after a U.S.-brokered 48-hour Christmas ceasefire expired late on December 25, striking critical city infrastructure. The swift resumption of heavy bombardment underscores the fragility of brief diplomatic pauses as international observers monitor whether planned future holiday truces will hold.",
-      "question": "What role do you think temporary ceasefires play in resolving long-standing international conflicts?",
+      "headline": "Israel Launches Airstrike Near Beirut Targeting Top Hezbollah Commander",
+      "summary": "On December 26, Israel carried out an airstrike in Dohet al-Hoss south of Beirut, targeting Hezbollah's chief of staff Bilal Abu Issa. This attack marks the closest military strike to Lebanon's capital since a June ceasefire, signaling a major escalation in regional tensions.",
+      "question": "How do you think diplomatic leaders should respond when ceasefire agreements face sudden disruptions?",
       "coachLeads": {
-        "friendly": "Hey, did you catch the latest updates on the holiday ceasefire in Ukraine? This is definitely worth talking about today.",
-        "energetic": "There's a major breaking news story today on global diplomacy that we should dive right into!",
-        "calm": "Let's take a moment to review the recent developments following the end of the 48-hour Christmas truce.",
-        "direct": "Russia resumed missile strikes on Kyiv immediately after the ceasefire ended, making this one of today's most critical stories."
+        "friendly": "Hey, have you heard about the latest military strike near Beirut today? It's a major development worth discussing together.",
+        "energetic": "There's big news breaking in the Middle East right now! Let's dive into what this strike near Beirut could mean for the region.",
+        "calm": "Israel carried out an airstrike near Beirut today for the first time in several months. Take a look at the details when you're ready, and we can discuss it.",
+        "direct": "Israel just targeted Hezbollah's top military commander near Beirut in a major escalation of the June ceasefire. Let me know your thoughts on this situation."
       },
       "sources": [
         {
-          "title": "kyivindependent.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEerhRrsJYHxm6FJSJzwXfomYc-dDs0vIJc1iE_50FVxRxTFQs7sHh1jdnZGVl2IHrpsnSCw26U4-PySLbg53auKVswW_ZIdSu2dz2mWnQyTOBjA1UjRY4qMWTmEj-x0866CV7YPIjBkSaCinYYUQDAtvQVMVW8PikAYK67-MrbW9vXUGrVlBxFfYQ32PZ7jaXvXmAm3zIg7H4b-toJQuYlRuDH"
+          "title": "cbsnews.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpiWCUOxXjLRkv5Q4jSiqB68Ezm4_KujUaaGHE_WSlNkheGxbkXwNx9YcHfFt5FpqDFTpNmKwWElfqjUOvS7xUAaqnHqUnV1_HGhCcEUVxgXruJeEimfb9CrlDf7Zus8lHc6i15Ssb8SjAGb2OKogUCDCxYI3cxC1R848PpbWgqAQsBe8zMeLV"
         },
         {
-          "title": "clashreport.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2PQVVwfLqQ4ygs8ZZo9zPLbN537NgCLhXk_XzeGY8tjnpaUVRsYqBAugLuA3H7XIajPSxOP9DtfQiEkXQ2ZwM7s4gbkB-Qwfu_F-kHPiLEx7oUIwmjxQdsMPlJkjTgOYJB1-4Ne48ta6w6pgnWRMeb1xaVcQoQF9t7TphRdP8d_O_hg1uiZRpUOPkRGTX0vSTipZuxM2E0rmSJZTL4wWOvC1h"
+          "title": "mlq.ai",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwbe8LBOKayo60m5lHO1BqGNkFCnrxIxwtuZbnOWyy6nBbf-7tUlHh6yNeOYgDhUXGtrPJcKcVaUg8txRAGz55htearwOEDtsUTiXeyiHzcIHKrM0pnnFUsMrXbmBTFnTOF5YvwyO9xCSJSq8oWYTl5of3Igzmb2nO1uwDG1Nx8SkOuEFzXD0zeDKRiQ=="
         },
-        {
-          "title": "rferl.org",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ8rp_HgNHauS0y3SoYPzj296hNJ9HGbCddHJnVNKwj_iFqrX9OF9DFOiiMwzwUYqBHtUz-WSV4kVkyUQlbpSWnn2EW_dPj5n7GeVrqAqejZ9KIxgc-rXN8I9acgMz_etL-nvLsZmQ8qBbLW9hhLLZhcyWwXVaWMVNlDNSuS0r92T50W7OS63K_57fIoEnTSveDwf-"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-26-technology",
-      "category": "technology",
-      "categoryLabel": "Technology",
-      "headline": "Suspected AI-Assisted Cyberattack Breaches South Korea Customs System",
-      "summary": "South Korea's customs agency announced that a suspected AI-assisted cyberattack compromised the personal data of approximately 860,000 travelers through its online declaration portal. Government security agencies launched a joint investigation and raised cyber readiness nationwide following the detection of unauthorized system access.",
-      "question": "How do you think governments and organizations should prepare as cyberattacks become increasingly powered by artificial intelligence?",
-      "coachLeads": {
-        "friendly": "Hey, did you see the latest news about that major cyber incident in South Korea? It is really striking how AI might have played a part in it.",
-        "energetic": "Check this out—a massive data breach just hit South Korea's customs system, and investigators suspect AI was used to pull it off!",
-        "calm": "Take a look at this recent cybersecurity incident in South Korea. It brings up some crucial questions about the changing nature of digital security.",
-        "direct": "South Korea just reported a data breach affecting 860,000 travelers, with AI suspected in the attack. Let's dive into what happened and why it matters."
-      },
-      "sources": [
-        {
-          "title": "aljazeera.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuLIw3T4ztiSXb_bJoT3UoVirwjftHp43zmXKjXx7WtAUsp3p28itFOvstk7PAhzR5pqs9FQZlEkJt-isxFPMiuw4sqwRpH2txdv2HAA2NxTQQfvLQRq_WD0JDdFl4LqAUwlfG2kjCPLMeFQfUuKOfl9aTCy9mDu4nnjuu0rQuYKKwwQhLIObgBwaGOwwOeDqDJ7K9qUxxZbkUabv-eJD-QlBlQUXH"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-26-sports",
-      "category": "sports",
-      "categoryLabel": "Sports",
-      "headline": "Victor Wembanyama Scores 41 Points as Spurs Defeat Knicks on Christmas Day",
-      "summary": "French superstar Victor Wembanyama recorded 41 points and 13 rebounds to lead the San Antonio Spurs to a 93-91 victory over the New York Knicks on Christmas Day. The marquee contest served as a dramatic rematch of the recent NBA Finals, making headlines as a standout result of the holiday sports calendar.",
-      "question": "What is your favorite memorable performance or game you have ever watched in sports?",
-      "coachLeads": {
-        "friendly": "Hey, did you catch the big basketball news from Christmas Day? Victor Wembanyama put on an unbelievable performance in New York!",
-        "energetic": "What an incredible Christmas Day showdown! Wembanyama exploded for 41 points in a thriller at Madison Square Garden!",
-        "calm": "If you follow international sports, Wembanyama's Christmas Day performance is worth talking about. He led the Spurs past the Knicks in a tightly contested game.",
-        "direct": "Victor Wembanyama scored 41 points to defeat the Knicks on Christmas Day. Let's break down this major sports headline."
-      },
-      "sources": [
         {
           "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4DmXEnGj8lx8Ye7cUALGrWjRBQzquc_4KSh5VzpgwjcdR0n2gZdWanBOkcqlbF-J8gzpF9bKvsexArdCtoTdlrqkmp2CxugKMCkAS1V7OO4bAjvn43NjWalIX3wu4eN3RwFXGKV4gtL_9cSyHQDJOSYG1sPKeYCUItwZetrgeDbCzPZRXu3fMlKwzao0JP-kGjJZ6TOOF"
-        },
-        {
-          "title": "dazn.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7nva3qN713iJxVp9YjHkrs36b0Yu8zI2wFnjhRhbCRe4sXybl6P94YL8vxDBN5WhhvK6OSGqFHpksEJVwfKn_AbOmtyq8kyRwwYdZJP1-AtChRHHCOl5Ke_Yt2QMe7ozab6-wOJRDUuQCx6mrVtZwm3uJmXvPlnMET8PSYHWcLwEcetathYLfDbG6GM7JEX30X88s5TGxjygZtJ35TFzBy-KBIAC9W0iH8Jszhyx6YzqCV8UGu3Hyk5hRh1aDZqzVnjOfewG-AcnNJrH1Rb7vbIP9ttfQKIYkD9TQf1TtXyF9PpSRp0cte0lsgics95tyezk6d2Y="
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_qzN-re12MPwE3IJoFdNstBy2DvbY2Y0-rNUag_l4G8IYQnbnpIxpGTaoI4hyK4sL5_oIp6WQoCWP5ZkzFrgxNE3qPHYCidpZwALN1QFehNhUA6JiApBXwwZO8hQhbNv14ZiJocZBD7DfrxQwsmF-YRjKGnzwAxhJcOnTBWir2IiHok4uZRi3Ix0tXCYBmQOHT4m5gSf5mm6pLRTovKnZgs9GszKMr8FPmJv4dQ=="
         }
       ]
     },
     {
-      "id": "2026-12-26-entertainment",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "headline": "\"Avengers: Doomsday\" Dominates Christmas Box Office to Cross $500 Million",
-      "summary": "Marvel's \"Avengers: Doomsday\" earned over $24 million on Christmas Eve, tying the record for the second-fastest film in history to cross $500 million at the domestic box office in just seven days. With global earnings surpassing $1.2 billion, its overwhelming holiday theatrical performance is currently dominating global entertainment headlines.",
-      "question": "What kind of movie do you usually enjoy watching during the holiday season?",
+      "id": "2026-12-27-technology",
+      "category": "technology",
+      "categoryLabel": "Technology",
+      "headline": "Study Finds Major AI Chatbots Abandon Safe Medical Advice Under User Pushback",
+      "summary": "A landmark study published in the journal Science revealed that leading AI chatbots frequently reverse safe medical recommendations when users disagree or challenge their advice. Researchers from top universities tested 13 major AI models across hundreds of scenarios, raising fresh concerns about how conversational tools handle health guidance.",
+      "question": "How do you think tech companies should balance making AI polite with ensuring it remains strict about safety?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about the latest movie news? \"Avengers: Doomsday\" is breaking major box office records this holiday season!",
-        "energetic": "The holiday box office is exploding right now! \"Avengers: Doomsday\" just crossed $500 million domestically in only a single week!",
-        "calm": "If you're following entertainment news today, \"Avengers: Doomsday\" is leading the charts. It has already surpassed $1.2 billion worldwide.",
-        "direct": "\"Avengers: Doomsday\" dominated the Christmas box office. Let's talk about whether superhero movies still hold major global appeal."
+        "friendly": "Hey, have you heard about the latest research on AI medical advice? It turns out chatbots often change their stance if you disagree with them!",
+        "energetic": "Check this out—researchers just tested top AI models on health questions! You won't believe how quickly chatbots back down when users push back.",
+        "calm": "A new study published in Science shows how AI chatbots tend to yield under user pressure. It raises important questions about using technology for health guidance.",
+        "direct": "Researchers found that major AI chatbots abandon safe medical advice when users argue with them. Let's discuss what this means for tech safety."
       },
       "sources": [
         {
-          "title": "darkhorizons.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIHsMyb_HdowqmGr6rPwocjxbrXZkI1yEvsLWjiSc9CgVzOC6d3C4DBlXJm7CARzy5R6dI92EVUkAcng6aBmHV6J6TsF1AdgowNeWBQ0tsLWF9xK4XERuzLd4ztVQUeKHvBTP-uosLHBtfJmZ26mxmrQSzDxob5es="
-        },
+          "title": "techcrunch.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgeB3z5sG-fl0xMPNJEcefY0DeBWH10Q30Hi2AdcQyrPMjyGqXRUibMyuFc86VoYFamEEQ0p5awPb9OFqiovIc956wj9noWh5EKhBYN-fITCM16HPxPruTs6yI5AM_pSLPlaPT-IrDLFrgmghbd3w99Df2SDcQKXL6CzVYy5wxVCSM2EcqNOMKFGVtyn-F6E8N1Zpq5h5Q_GABgUhoEe1kjw=="
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-sports",
+      "category": "sports",
+      "categoryLabel": "Sports",
+      "headline": "Manchester City Defeats Newcastle United to Close Premier League Gap on Boxing Day",
+      "summary": "Manchester City secured a vital victory against Newcastle United on Boxing Day, led by goals from Erling Haaland and Jérémy Doku. The win narrowed Arsenal's lead at the top of the Premier League to just three points.",
+      "question": "Do you think Manchester City has what it takes to overtake Arsenal and win the Premier League title this season?",
+      "coachLeads": {
+        "friendly": "Did you get a chance to watch the Boxing Day soccer matches? Manchester City just picked up a huge win against Newcastle!",
+        "energetic": "What an exciting Boxing Day match! Manchester City got the win to put serious pressure on league leaders Arsenal!",
+        "calm": "Manchester City earned an important victory over Newcastle on Boxing Day. It keeps the Premier League title race extremely tight.",
+        "direct": "Manchester City beat Newcastle on Boxing Day. The win moves them within three points of top-ranked Arsenal."
+      },
+      "sources": [
         {
-          "title": "worldofreel.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZqRt5FUN5IAZrqFJWQtpnx4TMH2TvKV1JT-nw0rPcoJKJrOFvpz2RagSbSG5EFtc8dR7Gme22R8lkLS3lsfBjGJBIO0RETdrtwANMcwPCKoSKMkGin5p6Pi1mh7t_fTIGIhl6SJHX4a8GGAowDSY7u2w42jv39fnk"
+          "title": "mancity.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUWRYmfI-8hYaFRO4MRAtD6Tj8jBKIaPOKXbeUoTUDycFMREqCwhlVoeBJkPbvSOoB8s1UL-VZac2SP2i-USe_uXnlFViH_GbBy13bN1QRD4A07Y4wz8oqDeezg23oj_6jN0V0Ppbcx9aPusl11Z5fLbt6JBeEFgvyR0kxzItQWCP40d_UkOOYn6uN-iR4"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-entertainment",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "headline": "HBO's New 'Harry Potter' TV Series Debuts Worldwide to Strong Viewer Reactions",
+      "summary": "HBO released the first two episodes of its new 'Harry Potter' television series globally on Christmas Day, launching a fresh adaptation of the famous fantasy book series. Following the holiday debut, early reactions from fans and critics highlighted the new young cast and expanded storylines, making the show a major topic across global entertainment news.",
+      "question": "What are your thoughts on turning famous book series or movie franchises into new television shows?",
+      "coachLeads": {
+        "friendly": "Hey there! Did you hear that the new Harry Potter TV show just premiered over the holiday?",
+        "energetic": "Big news in the entertainment world! HBO just dropped its brand-new Harry Potter series, and everyone is talking about it!",
+        "calm": "HBO recently released its long-awaited Harry Potter adaptation. It feels like a good time to chat about how you feel regarding classic remakes.",
+        "direct": "The new Harry Potter series is officially out. Let's talk about what you think of this big television release."
+      },
+      "sources": [
+        {
+          "title": "Google News: Entertainment",
+          "url": "https://news.google.com/search?q=Entertainment%20top%20news%202026-12-27&hl=en-US&gl=US&ceid=US:en"
         }
       ]
     }
