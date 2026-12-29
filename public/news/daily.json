@@ -1,104 +1,96 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T01:05:46.771Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T03:42:31.913Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-28-politics_economy",
+      "id": "2026-12-29-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "Trump Allows U.S. Microchip Export Control Bill to Become Law Without His Signature",
-      "summary": "U.S. President Donald Trump announced on Sunday that he will not sign a bipartisan bill tightening export controls on advanced computer chips, allowing it to automatically become law on January 1. Passed unanimously by Congress to keep sensitive technology away from foreign adversaries, the measure highlights ongoing global policy shifts surrounding tech trade and national security.",
-      "question": "How do you think governments should balance national security with international trade when regulating advanced technology?",
+      "headline": "U.S. Airstrikes in Havana Escalate Tensions and Sever U.S.-Cuba Diplomatic Ties",
+      "summary": "The United States launched precision airstrikes targeting a naval shipyard and military facilities in Havana on December 28, claiming the site posed a direct security threat. In response, Cuba severed diplomatic relations with Washington as the United Nations Security Council convened an emergency session to address the sudden conflict.",
+      "question": "How do you think this sudden escalation between the United States and Cuba will impact international diplomacy in the region?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about the latest news on global technology trade policy? It is a really interesting topic to talk about today!",
-        "energetic": "Big moves are happening right now in international tech policy! Let's dive right into this major story about U.S. chip regulations.",
-        "calm": "There is an important new development regarding technology export laws. Take a look, and we can discuss what it means.",
-        "direct": "This news story on computer chip export controls is worth talking about. Let me know your thoughts on the decision."
+        "friendly": "Hey, have you heard about the big news coming out of Havana? It is a major story that's definitely worth talking about today.",
+        "energetic": "There is a massive breaking news story on the global stage right now! Let's dive into what just happened between the U.S. and Cuba.",
+        "calm": "A serious diplomatic crisis has unfolded following U.S. airstrikes in Cuba. Here is a quick overview of the facts so we can discuss it together.",
+        "direct": "The U.S. conducted military strikes in Havana, prompting Cuba to sever diplomatic ties. Let's review the key facts and share our thoughts."
       },
       "sources": [
         {
-          "title": "news4jax.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbxoXeV5dz01XmQtwo_QjkdvNOHwSIZDgNLFIJ53XEyeTufZ8wPkyqhmk41fzB-P5ojGIFhB1Aw3jGX72FNG4ejkKVcQGUB2suzyFDYIjYVD_rSsT9422a-d6D9cMnU8-CtCgg436oCh4Ze2wv59Ou1A_KO4reuSZ-1Ylju_8sh9XgmPJ8vNKUYHFoIgcBZMGDJW6bLLPVk-Lk7kiNgZcVEonTm0AhADKaQ4F_q2KERpRyiYvkEZlaqANN6fY="
+          "title": "Google News: Politics & Economy",
+          "url": "https://news.google.com/search?q=Politics%20%26%20Economy%20top%20news%202026-12-29&hl=en-US&gl=US&ceid=US:en"
         }
       ]
     },
     {
-      "id": "2026-12-28-technology",
+      "id": "2026-12-29-technology",
       "category": "technology",
       "categoryLabel": "Technology",
-      "headline": "Asia-Pacific Financial Systems Placed on High Alert Following Wave of AI-Powered Cyberattacks",
-      "summary": "On December 27, 2026, financial and cybersecurity agencies across Asia disclosed that AI-assisted cyberattacks breached corporate settlement accounts at over 50 payment firms in China and compromised sensitive databases in South Korea and Singapore. The incidents mark a significant escalation in threat actors using automated artificial intelligence frameworks to exploit critical enterprise software and banking connections.",
-      "question": "How do you think organizations and individuals should adapt as cyber threats become increasingly automated through artificial intelligence?",
+      "headline": "Singapore Charges Cloud Firm Megaspeed Over Illegal Nvidia AI Chip Transfers",
+      "summary": "Singapore prosecutors officially charged cloud computing firm Megaspeed on December 28 over the illegal transfer of 576 servers equipped with high-performance Nvidia AI chips worth over $160 million. The action marks the first criminal charges against the company in an expanding international effort to clamp down on unauthorized export routes for restricted artificial intelligence hardware.",
+      "question": "Do you think government export controls can effectively prevent advanced artificial intelligence hardware from being transferred illegally?",
       "coachLeads": {
-        "friendly": "Hey there! Have you heard about the recent wave of AI-driven cyberattacks reported across Asia? It's a really important topic to chat about today.",
-        "energetic": "Check this out! AI-powered hackers just targeted over 50 financial and public institutions across Asia. Let's dive in and talk about what's happening!",
-        "calm": "Cybersecurity agencies across the Asia-Pacific region have raised alarms over recent AI-assisted security breaches. Whenever you're ready, let's share our thoughts on this story.",
-        "direct": "Financial authorities in Asia just reported major cyber breaches driven by automated AI tools. Let's discuss what this means for digital security going forward."
+        "friendly": "Hey! Have you seen the latest news about Singapore taking legal action over high-tech AI chips?",
+        "energetic": "Check this out! Singapore just filed major criminal charges over millions of dollars in illegal Nvidia AI chip transfers!",
+        "calm": "There is an important story developing today about Singapore charging a cloud firm over restricted Nvidia AI hardware.",
+        "direct": "Singapore has officially charged cloud provider Megaspeed for illegally transferring restricted Nvidia AI chips."
       },
       "sources": [
         {
-          "title": "techcrunch.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYUyong-KGWUNLMD0NhLbfg6UdMkDatUkdov-8VEZjEraANpbtZEFnR-thaTLVNCtyFJA4q6_LJABEiYJQJc6DtqZwycTnJ4of0h4q-cOi8WAGz3FJYxJGKmgWq-qurdt6dp65Gq0WbYgwB9yXKm4cRUum_W3krPdtesPoDUXRCyjIDw=="
+          "title": "thetechbag.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyWUp5VGU5HHKMlU_jdJKKSZLwj4XS_ps29pHuCDrl_LT_fLM1jDdj1zFF1EGFX6UMYmo0myhLNmKRX6Ix5e_gZ9UBukEccrU5GK77t6yO1W3VweLCBm2MsqNkkNdHsREiAZJvcO3zrne4iBd8S0rWIAMxgUcxLLNIkmMRL1Zh"
         },
         {
-          "title": "verakworld.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBDE00uW7RP0PWb-xXfw891WVbUPEwOfK2lP999h2a6xA2xzcAVVV0Zvi6KGsPyC_CEMpUL9T_JZDn0Lp0y9eHSjO8HEiCCf83pKWUBjA_NYkj1-fS6TaYOYeblxj4AIrqnxOaXLyUDGfmYBbDJbLReTtOsQ6XdS6v6DiS__YbdQf7tHKloLr3j09mHeP--cjNPUGl"
+          "title": "macaudailytimes.com.mo",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRXL5qGQTLISMqTjRdahUDfcLZs1VrGzsNL-odVFIu-bJpdzPih8hT0r5rds9TBCKfldeqWzz1qLTuoiVMwBPccU3yyF2CTLY-9vjRY40Y_hzrcnesmu4EO1Osvwk4iYZ2_VEJ--IO65RsANrIxmeWbOScXOnckVTD9VjeefWk2ctFgS6VgIz-EEzR-QcHVBspct90Tlc25QqqEW4VdSqSO4nNi89aZg=="
         },
         {
-          "title": "vpnrice.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBw6lFpmZorRA2GTkXOaOLKk4I68NaiukSc_b9uBxsyZ3pY9_S0c8Wx8t5hXd9mHjUsoyZaKYEMsJrqJFYLeqCgNqOm-OUjb1yNVxoAtfcWYRO1oWFANK4vYNlBD3qe6qbZb2COG5LNBi4Y4cU2ymcjWGpijg2Elb2GMvJM-tmPz_KJPV7gTGZ-3o="
+          "title": "theguardian.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7Sd4Ed1kDjCHSO4pwB9rv-FohpPVMn7zxeZyhoJVMkuluhEmBqvAQ_YMt2PXjjDCGhsNkrV9cfqkWa1IP3IuX8MVZZ_NAnRS_XxTPd3KfEstH34z5xiC1nbrlChgC94x7U2dOpTOR-uJE98I4XUTq5m2oui2ZxZEfqwWSGni2DO0aFs7dcyJsbAPkAbrH3_ao4RocjQyOQSNosAXfLJerf3g6"
         }
       ]
     },
     {
-      "id": "2026-12-28-sports",
+      "id": "2026-12-29-sports",
       "category": "sports",
       "categoryLabel": "Sports",
-      "headline": "Beau Greaves Becomes First Woman to Reach World Darts Championship Last 16",
-      "summary": "English darts player Beau Greaves defeated Jack Drayton 4-2 on December 27 to become the first woman in history to reach the last 16 of the World Darts Championship. The 22-year-old threw ten maximum scores of 180 during her milestone victory at London's Alexandra Palace, advancing to a fourth-round match against former champion Rob Cross.",
-      "question": "What impact do you think historic achievements like this have on encouraging more women to compete in traditionally male-dominated sports?",
+      "headline": "Team USA Edges Slovakia 4-3 at World Junior Championship to Advance to Quarterfinals",
+      "summary": "Team USA secured a 4-3 victory over Slovakia at the World Junior Ice Hockey Championship after Wyatt Cullen scored the winning goal with 1:20 remaining in regulation on December 28. The dramatic win improved the Americans to 2-0 in group play and officially clinched their spot in the tournament quarterfinals.",
+      "question": "How important do you think momentum is for a team heading into a high-stakes playoff tournament?",
       "coachLeads": {
-        "friendly": "Hey, did you hear about Beau Greaves making history at the World Darts Championship? She just became the very first woman to reach the final 16!",
-        "energetic": "What an incredible sports breakthrough! Beau Greaves just shattered records by advancing to the last 16 of the World Darts Championship!",
-        "calm": "We have a major sports milestone to talk about today. Beau Greaves became the first woman to reach the last 16 of the World Darts Championship after a landmark win.",
-        "direct": "Beau Greaves made international sports history by becoming the first female player to reach the last 16 of the World Darts Championship. Let's discuss why this accomplishment is so significant."
+        "friendly": "Hey, did you catch the exciting finish in the World Junior Hockey Championship game yesterday?",
+        "energetic": "What a clutch finish! Team USA scored with just over a minute left to punch their ticket to the quarterfinals!",
+        "calm": "Late-game dramatics decided another international hockey match yesterday. Let's take a look at how Team USA pulled off a key win.",
+        "direct": "Team USA just clinched a playoff spot at the World Junior Championship with a late third-period goal. Here are the details."
       },
       "sources": [
         {
-          "title": "news4jax.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnegPKXUxdGMbXeX9jl4euIuoivisRehF5NIcZOY495czLrPPREoSCXAtNWva_x_5qPjWkkU6e1NiLhsMASzrTwGNoAsT3RqaGba7foOod_vbUnDrD2cMxTFKYEza3yTrLULeQoy8_ABdXeENXvQWXmb-Jp6uvKOgUqZ3OjsryR5LQDijvs37UYUcBFPgpq8xRvuXdpS_pfXzgJppZ2b-D9FbW9J_L8Ax0OqFu3w6aOSZlCg=="
+          "title": "uscho.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1AEuZwPOr5IM1zTQqjrTMB7xLyVpOBDsp0amCnJw-GwV5LeVUG0Hz8RO2pTJN1Ie8yURaqIsCTKFBkbj3DiS9QiYNhYk5BSXe33x6RIL1m-1f1xCp0oErZvga11JvWfspsWmrcY_yFbW_6vXIs94mKXzxMDr7wCZCGkdElxfCbD6A5rjTLLYC06rM99E="
         }
       ]
     },
     {
-      "id": "2026-12-28-entertainment",
+      "id": "2026-12-29-entertainment",
       "category": "entertainment",
       "categoryLabel": "Entertainment",
-      "headline": "\"Avengers: Doomsday\" Dominates Christmas Box Office as 2026 Ticket Sales Top $10 Billion",
-      "summary": "Marvel's \"Avengers: Doomsday\" topped the North American box office over the Christmas weekend with an estimated $118 million, pushing its domestic total past $637 million. Driven by strong holiday moviegoing, total annual North American ticket sales crossed $10 billion for the first time since 2019.",
-      "question": "Why do you think massive blockbuster movies continue to draw big crowds to theaters during the holiday season?",
+      "headline": "Disney Reaches $6 Billion Global Box Office Milestone Driven by 'Avengers: Doomsday'",
+      "summary": "Disney became the first movie studio to pass $6 billion at the 2026 global box office after 'Avengers: Doomsday' crossed $1 billion worldwide. The Marvel blockbuster led the year-end holiday box office, making it one of six films to reach the billion-dollar milestone this year.",
+      "question": "Do you prefer watching major blockbuster movies in packed theaters or waiting to stream them at home?",
       "coachLeads": {
-        "friendly": "Hey, did you catch the big movie news over the holiday weekend? It seems like everyone is heading back to the theaters!",
-        "energetic": "Movie theaters are having a massive holiday comeback right now! Have you seen the incredible box office numbers yet?",
-        "calm": "The latest holiday box office numbers show a significant recovery for the film industry. It is an interesting time to look at how theatergoing is evolving.",
-        "direct": "Christmas box office figures are in, and \"Avengers: Doomsday\" is driving record ticket sales. Let's talk about what this means for the movie industry."
+        "friendly": "Hey, have you seen the latest box office numbers? Disney just hit a huge financial milestone thanks to the new Avengers film.",
+        "energetic": "Look at these massive movie numbers! 'Avengers: Doomsday' just pushed Disney past $6 billion globally as it joined the billion-dollar club.",
+        "calm": "Disney wrapped up a very successful year at the movies. Their total worldwide earnings crossed $6 billion following the release of 'Avengers: Doomsday'.",
+        "direct": "Disney became the first studio to cross $6 billion at the global box office in 2026. What do you think about superhero blockbusters still dominating theaters?"
       },
       "sources": [
         {
-          "title": "screendaily.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9aqjQPKCkhIYNXwq9w_RDkGo8Ej3HgXv2WDmX9kex83RS5snXJZNXTjPAx-M38KANcAUnrjZeQwolAo9Km-hrk0srb7BRneE1BkEsyC26-JYB28jH52b-ADfpCOm6s09rbCY0jcU8rS82TnzoWXhR4kTxRxPdcn0OaEDO3salreMvjId3jxllj4vF-eoEQKCpudnAGgaPxhV1XCwW1r9KSlML6pDjiMzg"
-        },
-        {
-          "title": "forbes.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGf9rAck_6KGtj7Cp0iLaeCv3fHm4hylbAltkIcs4c5dD3LF0PTUJAw51J9jUaV3CqiU_JAGZmJx8qXKRnryePpXdP9Fl6y-DVzMVCtIXUOQejUAhyI_nqVXE4X49-uiVrDi81AucbZpL93YCsaHNngodZ1ma5jORfD9l6AM0d0dd6Zv6Rnh1xd4L1a_a99MzSyen-01m4tEAs7B6OCmEeHgmbJrRez9PjI57AZ6HbayKbCMFcKINI4PAg7SgIpKBDxVA=="
-        },
-        {
-          "title": "gazette.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZZSvRsWZb0zzyXHFZqaLm8l_P_8Fuo-MwuEi5zJjyK44aludZfdTa-BRLXLZ5CrZtqGj30JCvW9wKOlyVCHdkHM_Mf7HbQGA17XdjYWp4HsmqOrdRzv7Arg5lzeFJCD4aJdpP-NOd22ELKUSRpilGY25pPTso56id6t_XSJ-25mGx6TDaG3woSkZwopBWhxC07mvhgC5la-NwjFhrifd4Gnw="
+          "title": "Google News: Entertainment",
+          "url": "https://news.google.com/search?q=Entertainment%20top%20news%202026-12-29&hl=en-US&gl=US&ceid=US:en"
         }
       ]
     }
