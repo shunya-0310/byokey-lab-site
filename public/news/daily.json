@@ -1,96 +1,96 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T03:42:31.913Z",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T01:52:33.312Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [],
   "items": [
     {
-      "id": "2026-12-29-politics_economy",
+      "id": "2026-12-30-politics_economy",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "U.S. Airstrikes in Havana Escalate Tensions and Sever U.S.-Cuba Diplomatic Ties",
-      "summary": "The United States launched precision airstrikes targeting a naval shipyard and military facilities in Havana on December 28, claiming the site posed a direct security threat. In response, Cuba severed diplomatic relations with Washington as the United Nations Security Council convened an emergency session to address the sudden conflict.",
-      "question": "How do you think this sudden escalation between the United States and Cuba will impact international diplomacy in the region?",
+      "headline": "UN Security Council Convenes Emergency Session Following U.S. Airstrikes in Cuba",
+      "summary": "The United Nations Security Council held an emergency session following U.S. airstrikes targeting a military facility in Havana. The situation escalated into a major international crisis as Cuba ordered American diplomats to leave the country and broke off diplomatic relations.",
+      "question": "How do you think sudden diplomatic tensions between neighboring countries impact global political stability?",
       "coachLeads": {
-        "friendly": "Hey, have you heard about the big news coming out of Havana? It is a major story that's definitely worth talking about today.",
-        "energetic": "There is a massive breaking news story on the global stage right now! Let's dive into what just happened between the U.S. and Cuba.",
-        "calm": "A serious diplomatic crisis has unfolded following U.S. airstrikes in Cuba. Here is a quick overview of the facts so we can discuss it together.",
-        "direct": "The U.S. conducted military strikes in Havana, prompting Cuba to sever diplomatic ties. Let's review the key facts and share our thoughts."
+        "friendly": "Hey, have you caught up on the latest breaking news from the United Nations? It's a major global development worth talking about together!",
+        "energetic": "Check this out—huge international news just broke at the UN Security Council! Let's jump right in and unpack what's happening!",
+        "calm": "There is significant international news today regarding emergency talks at the UN Security Council. Let's take a moment to review the facts.",
+        "direct": "The UN Security Council just met over U.S. military strikes in Cuba. Here is the key story you should know today."
       },
       "sources": [
         {
           "title": "Google News: Politics & Economy",
-          "url": "https://news.google.com/search?q=Politics%20%26%20Economy%20top%20news%202026-12-29&hl=en-US&gl=US&ceid=US:en"
+          "url": "https://news.google.com/search?q=Politics%20%26%20Economy%20top%20news%202026-12-30&hl=en-US&gl=US&ceid=US:en"
         }
       ]
     },
     {
-      "id": "2026-12-29-technology",
+      "id": "2026-12-30-technology",
       "category": "technology",
       "categoryLabel": "Technology",
-      "headline": "Singapore Charges Cloud Firm Megaspeed Over Illegal Nvidia AI Chip Transfers",
-      "summary": "Singapore prosecutors officially charged cloud computing firm Megaspeed on December 28 over the illegal transfer of 576 servers equipped with high-performance Nvidia AI chips worth over $160 million. The action marks the first criminal charges against the company in an expanding international effort to clamp down on unauthorized export routes for restricted artificial intelligence hardware.",
-      "question": "Do you think government export controls can effectively prevent advanced artificial intelligence hardware from being transferred illegally?",
+      "headline": "US Lawmakers Summon Top Tech Executives for AI Regulation Hearing",
+      "summary": "Incoming U.S. House committee chair Frank Pallone announced on Tuesday that five major technology executives, including Elon Musk, Mark Zuckerberg, and Sam Altman, will testify before Congress on February 9. The upcoming hearing reflects an ambitious push by lawmakers to establish clear federal rules and safety guardrails for artificial intelligence.",
+      "question": "How should governments balance setting safety rules for AI while still encouraging technological innovation?",
       "coachLeads": {
-        "friendly": "Hey! Have you seen the latest news about Singapore taking legal action over high-tech AI chips?",
-        "energetic": "Check this out! Singapore just filed major criminal charges over millions of dollars in illegal Nvidia AI chip transfers!",
-        "calm": "There is an important story developing today about Singapore charging a cloud firm over restricted Nvidia AI hardware.",
-        "direct": "Singapore has officially charged cloud provider Megaspeed for illegally transferring restricted Nvidia AI chips."
+        "friendly": "Hey, did you catch the news about top tech CEOs heading to Washington? It looks like Congress is getting serious about AI rules!",
+        "energetic": "Big news in the tech world today! Five of the biggest AI leaders have just been called to testify before U.S. lawmakers!",
+        "calm": "U.S. lawmakers announced that major tech executives will testify on AI regulation early next year. It marks an important step toward setting industry safety standards.",
+        "direct": "Congress just summoned top AI executives to testify on federal regulations in February. Here is what you need to know about the upcoming hearing."
       },
       "sources": [
         {
-          "title": "thetechbag.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyWUp5VGU5HHKMlU_jdJKKSZLwj4XS_ps29pHuCDrl_LT_fLM1jDdj1zFF1EGFX6UMYmo0myhLNmKRX6Ix5e_gZ9UBukEccrU5GK77t6yO1W3VweLCBm2MsqNkkNdHsREiAZJvcO3zrne4iBd8S0rWIAMxgUcxLLNIkmMRL1Zh"
-        },
+          "title": "theguardian.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFR2MiC1oMVjO9HGKKx6h-HpchQPDMmIajkzWWmHU8C0dMmh-Ng6gaRdZntiZsljR8ohuQDVKDUpQ_x8-ewLDk07KzJ3iGln_NkoyWCEQp_vys4MF85R1VfOlEKloYZRsTEswf0pYSbEbqJQX9HvKSCZ1M3SsqdWPB0o5XtYVnMvD2f3Kqpccqui3tjpW8uDe5TrLPW9lrx4rRTkA=="
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-sports",
+      "category": "sports",
+      "categoryLabel": "Sports",
+      "headline": "Mikaela Shiffrin Claims Record-Extending 111th World Cup Skiing Victory",
+      "summary": "American alpine skier Mikaela Shiffrin won the women's World Cup slalom in Gosau, Austria, on December 29, leading a one-two U.S. finish alongside teammate Paula Moltzan. The triumph marks Shiffrin's record-extending 111th career World Cup victory overall and her 74th title in the slalom discipline.",
+      "question": "What qualities do you think enable elite athletes like Mikaela Shiffrin to maintain peak performance and motivation over many years?",
+      "coachLeads": {
+        "friendly": "Hey, have you heard the latest news from the world of skiing? Mikaela Shiffrin just added another incredible record to her legendary career!",
+        "energetic": "This is huge news for winter sports! Mikaela Shiffrin just dominated the slalom in Austria to take her 111th World Cup win!",
+        "calm": "It is always impressive to see history being made. Mikaela Shiffrin won her 111th World Cup race in Austria, which is definitely worth talking about.",
+        "direct": "Mikaela Shiffrin just extended her all-time record with a 111th World Cup victory. Let's talk about what makes her performance so remarkable."
+      },
+      "sources": [
         {
-          "title": "macaudailytimes.com.mo",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRXL5qGQTLISMqTjRdahUDfcLZs1VrGzsNL-odVFIu-bJpdzPih8hT0r5rds9TBCKfldeqWzz1qLTuoiVMwBPccU3yyF2CTLY-9vjRY40Y_hzrcnesmu4EO1Osvwk4iYZ2_VEJ--IO65RsANrIxmeWbOScXOnckVTD9VjeefWk2ctFgS6VgIz-EEzR-QcHVBspct90Tlc25QqqEW4VdSqSO4nNi89aZg=="
+          "title": "wsls.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtm0Dr8NaKbxZAd9brlgqHrZ9OGncvg8qqvCuXlnkog64tgLytCUF23FoqGF44i49SgB0gWEQWJYFZ1Lsdo6B6sAxh9EB9BqJyUDr4eqKgOjosEB4oqYqQoEYezvoOrJwjX8hhz0c-sIUTtIFo8tZVik2Y-03uAdPn9TtWyAxN3QffsbBQSVbqCXRqUtDPOLpVbFz6AfMCupbs-nR53mJNXTTjYe2hKMclV8NgsEuI42yylqS9upUERg=="
         },
         {
           "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7Sd4Ed1kDjCHSO4pwB9rv-FohpPVMn7zxeZyhoJVMkuluhEmBqvAQ_YMt2PXjjDCGhsNkrV9cfqkWa1IP3IuX8MVZZ_NAnRS_XxTPd3KfEstH34z5xiC1nbrlChgC94x7U2dOpTOR-uJE98I4XUTq5m2oui2ZxZEfqwWSGni2DO0aFs7dcyJsbAPkAbrH3_ao4RocjQyOQSNosAXfLJerf3g6"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-sports",
-      "category": "sports",
-      "categoryLabel": "Sports",
-      "headline": "Team USA Edges Slovakia 4-3 at World Junior Championship to Advance to Quarterfinals",
-      "summary": "Team USA secured a 4-3 victory over Slovakia at the World Junior Ice Hockey Championship after Wyatt Cullen scored the winning goal with 1:20 remaining in regulation on December 28. The dramatic win improved the Americans to 2-0 in group play and officially clinched their spot in the tournament quarterfinals.",
-      "question": "How important do you think momentum is for a team heading into a high-stakes playoff tournament?",
-      "coachLeads": {
-        "friendly": "Hey, did you catch the exciting finish in the World Junior Hockey Championship game yesterday?",
-        "energetic": "What a clutch finish! Team USA scored with just over a minute left to punch their ticket to the quarterfinals!",
-        "calm": "Late-game dramatics decided another international hockey match yesterday. Let's take a look at how Team USA pulled off a key win.",
-        "direct": "Team USA just clinched a playoff spot at the World Junior Championship with a late third-period goal. Here are the details."
-      },
-      "sources": [
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtzXMHSPqSWdgGbZw7FDlkC-CxqauYwZkdg1v3SLiHcdLux_RXSWGNsnrpR3XymY1dh3A7bdE1Pozn_NyFeuTrOYg4hRXpB7FMubmBP5rzulMn2wigyJLLPXT28DEIJjoMtFgiYNkrrobYOtnU4LzGoVLELl5keUo9OlCAWxpwvYa6TTdeSTdbv1nqjcVszGhXY73qB3XV5-vIoGEzH1QqRVdx6e4="
+        },
         {
-          "title": "uscho.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1AEuZwPOr5IM1zTQqjrTMB7xLyVpOBDsp0amCnJw-GwV5LeVUG0Hz8RO2pTJN1Ie8yURaqIsCTKFBkbj3DiS9QiYNhYk5BSXe33x6RIL1m-1f1xCp0oErZvga11JvWfspsWmrcY_yFbW_6vXIs94mKXzxMDr7wCZCGkdElxfCbD6A5rjTLLYC06rM99E="
+          "title": "fis-ski.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHZjIfdS_M9WWrCewcBtodbCFm95fvpG0E0aCGsuokyq_wIKjkM4YzRNJl5ZY5CH2hmY8FI4nyx-A0KQrrZA_bAZUd1stV_wkgsCRpp_Kew-AzxwDZ1ba1GR6Q2GccviZ9gYPK_A43WzpPVjot7f7ti0UWjKs5Z38RIJLs5JGtPYUG7YfCThZkhjSzkzvkRtSA"
         }
       ]
     },
     {
-      "id": "2026-12-29-entertainment",
+      "id": "2026-12-30-entertainment",
       "category": "entertainment",
       "categoryLabel": "Entertainment",
-      "headline": "Disney Reaches $6 Billion Global Box Office Milestone Driven by 'Avengers: Doomsday'",
-      "summary": "Disney became the first movie studio to pass $6 billion at the 2026 global box office after 'Avengers: Doomsday' crossed $1 billion worldwide. The Marvel blockbuster led the year-end holiday box office, making it one of six films to reach the billion-dollar milestone this year.",
-      "question": "Do you prefer watching major blockbuster movies in packed theaters or waiting to stream them at home?",
+      "headline": "Avengers: Doomsday Dominates Holiday Box Office as 2026 Revenue Tops $10 Billion",
+      "summary": "Marvel's \"Avengers: Doomsday\" led the holiday box office by bringing in $118 million during its second weekend, holding off new releases like \"Jumanji: Open World.\" The massive Christmas turnout pushed overall industry ticket sales for the weekend to $275 million, lifting the 2026 domestic box office total past $10.4 billion.",
+      "question": "Do you prefer watching major blockbuster movies in a packed theater or waiting until you can stream them at home?",
       "coachLeads": {
-        "friendly": "Hey, have you seen the latest box office numbers? Disney just hit a huge financial milestone thanks to the new Avengers film.",
-        "energetic": "Look at these massive movie numbers! 'Avengers: Doomsday' just pushed Disney past $6 billion globally as it joined the billion-dollar club.",
-        "calm": "Disney wrapped up a very successful year at the movies. Their total worldwide earnings crossed $6 billion following the release of 'Avengers: Doomsday'.",
-        "direct": "Disney became the first studio to cross $6 billion at the global box office in 2026. What do you think about superhero blockbusters still dominating theaters?"
+        "friendly": "Hey! Did you get a chance to go to the movie theater over the holidays? There is some big news about the box office numbers!",
+        "energetic": "Check this out! The holiday box office just exploded with huge crowds and record-breaking numbers!",
+        "calm": "Movie theaters saw a major surge in audience turnout over the Christmas weekend. Let's talk about what brought so many people back to the cinema.",
+        "direct": "The holiday box office totals are in, and Marvel's latest release led a major surge in movie tickets. Here is what happened."
       },
       "sources": [
         {
           "title": "Google News: Entertainment",
-          "url": "https://news.google.com/search?q=Entertainment%20top%20news%202026-12-29&hl=en-US&gl=US&ceid=US:en"
+          "url": "https://news.google.com/search?q=Entertainment%20top%20news%202026-12-30&hl=en-US&gl=US&ceid=US:en"
         }
       ]
     }
