@@ -1,96 +1,101 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T01:52:33.312Z",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T01:43:15.043Z",
   "model": "gemini-3.6-flash",
-  "fallbackCategories": [],
+  "fallbackCategories": [
+    "politics_economy",
+    "technology",
+    "sports",
+    "entertainment"
+  ],
   "items": [
     {
-      "id": "2026-12-30-politics_economy",
+      "id": "2026-12-31-politics_economy-rss-headline",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "UN Security Council Convenes Emergency Session Following U.S. Airstrikes in Cuba",
-      "summary": "The United Nations Security Council held an emergency session following U.S. airstrikes targeting a military facility in Havana. The situation escalated into a major international crisis as Cuba ordered American diplomats to leave the country and broke off diplomatic relations.",
-      "question": "How do you think sudden diplomatic tensions between neighboring countries impact global political stability?",
+      "headline": "Germany news: Most expect far-right AfD support to grow",
+      "summary": "This headline is currently listed by Google News for Politics & Economy. Open the source before discussing details beyond the headline.",
+      "question": "What caught your attention about this politics & economy headline?",
       "coachLeads": {
-        "friendly": "Hey, have you caught up on the latest breaking news from the United Nations? It's a major global development worth talking about together!",
-        "energetic": "Check this out—huge international news just broke at the UN Security Council! Let's jump right in and unpack what's happening!",
-        "calm": "There is significant international news today regarding emergency talks at the UN Security Council. Let's take a moment to review the facts.",
-        "direct": "The UN Security Council just met over U.S. military strikes in Cuba. Here is the key story you should know today."
+        "friendly": "I found a current politics & economy headline we can use for conversation practice. Let's open the source if we need more details.",
+        "energetic": "Here's a fresh politics & economy headline to talk about today. We can check the source together before going deeper.",
+        "calm": "There is a current politics & economy headline available from Google News. We can use it as a careful conversation starter.",
+        "direct": "Use this current politics & economy headline as today's discussion topic. Check the source before adding details."
       },
+      "fallback": true,
+      "fallbackKind": "rss_headline",
       "sources": [
         {
-          "title": "Google News: Politics & Economy",
-          "url": "https://news.google.com/search?q=Politics%20%26%20Economy%20top%20news%202026-12-30&hl=en-US&gl=US&ceid=US:en"
+          "title": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM28wSmtKOUM1UWwzLTBRcTFhRENMU0ZGaXZad1dBQjJVV1Z1TlNHMkVyTVBNRmdmQ3hNOXdNVzdELXJZVUk2SDJQclJ5UHFWXzlkY1U1Y25GZkN1aDVGdUY1dUVOTGJTcWhxc3ZPMU9hZmZqNUswY2g0aVdvRjR4cVVFaFlfQnY0TE0xTDMwWk93VnQ0?oc=5"
         }
       ]
     },
     {
-      "id": "2026-12-30-technology",
+      "id": "2026-12-31-technology-rss-headline",
       "category": "technology",
       "categoryLabel": "Technology",
-      "headline": "US Lawmakers Summon Top Tech Executives for AI Regulation Hearing",
-      "summary": "Incoming U.S. House committee chair Frank Pallone announced on Tuesday that five major technology executives, including Elon Musk, Mark Zuckerberg, and Sam Altman, will testify before Congress on February 9. The upcoming hearing reflects an ambitious push by lawmakers to establish clear federal rules and safety guardrails for artificial intelligence.",
-      "question": "How should governments balance setting safety rules for AI while still encouraging technological innovation?",
+      "headline": "Xinhua Headlines: Top 10 China news events of 2026",
+      "summary": "This headline is currently listed by Google News for Technology. Open the source before discussing details beyond the headline.",
+      "question": "What caught your attention about this technology headline?",
       "coachLeads": {
-        "friendly": "Hey, did you catch the news about top tech CEOs heading to Washington? It looks like Congress is getting serious about AI rules!",
-        "energetic": "Big news in the tech world today! Five of the biggest AI leaders have just been called to testify before U.S. lawmakers!",
-        "calm": "U.S. lawmakers announced that major tech executives will testify on AI regulation early next year. It marks an important step toward setting industry safety standards.",
-        "direct": "Congress just summoned top AI executives to testify on federal regulations in February. Here is what you need to know about the upcoming hearing."
+        "friendly": "I found a current technology headline we can use for conversation practice. Let's open the source if we need more details.",
+        "energetic": "Here's a fresh technology headline to talk about today. We can check the source together before going deeper.",
+        "calm": "There is a current technology headline available from Google News. We can use it as a careful conversation starter.",
+        "direct": "Use this current technology headline as today's discussion topic. Check the source before adding details."
       },
+      "fallback": true,
+      "fallbackKind": "rss_headline",
       "sources": [
         {
-          "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFR2MiC1oMVjO9HGKKx6h-HpchQPDMmIajkzWWmHU8C0dMmh-Ng6gaRdZntiZsljR8ohuQDVKDUpQ_x8-ewLDk07KzJ3iGln_NkoyWCEQp_vys4MF85R1VfOlEKloYZRsTEswf0pYSbEbqJQX9HvKSCZ1M3SsqdWPB0o5XtYVnMvD2f3Kqpccqui3tjpW8uDe5TrLPW9lrx4rRTkA=="
+          "title": "Xinhua",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01N19xNndyQlNxeE1SQ19Nc2lXc0pIR2ZjVjRvcWItZWc3VE81Z3VtbGdnMFUxaFBXX3lIQ0xKV1VIQTJobEFaZ1VEeVRLMkdfcXc2RVBDVkg2TnVTbENWZWI0RkYtU0IzcjljVnlIeVczMEtscFAzYkVGSTY?oc=5"
         }
       ]
     },
     {
-      "id": "2026-12-30-sports",
+      "id": "2026-12-31-sports-rss-headline",
       "category": "sports",
       "categoryLabel": "Sports",
-      "headline": "Mikaela Shiffrin Claims Record-Extending 111th World Cup Skiing Victory",
-      "summary": "American alpine skier Mikaela Shiffrin won the women's World Cup slalom in Gosau, Austria, on December 29, leading a one-two U.S. finish alongside teammate Paula Moltzan. The triumph marks Shiffrin's record-extending 111th career World Cup victory overall and her 74th title in the slalom discipline.",
-      "question": "What qualities do you think enable elite athletes like Mikaela Shiffrin to maintain peak performance and motivation over many years?",
+      "headline": "2026-27 NBA Schedule 12/31/2026 - The Athletic",
+      "summary": "This headline is currently listed by Google News for Sports. Open the source before discussing details beyond the headline.",
+      "question": "What caught your attention about this sports headline?",
       "coachLeads": {
-        "friendly": "Hey, have you heard the latest news from the world of skiing? Mikaela Shiffrin just added another incredible record to her legendary career!",
-        "energetic": "This is huge news for winter sports! Mikaela Shiffrin just dominated the slalom in Austria to take her 111th World Cup win!",
-        "calm": "It is always impressive to see history being made. Mikaela Shiffrin won her 111th World Cup race in Austria, which is definitely worth talking about.",
-        "direct": "Mikaela Shiffrin just extended her all-time record with a 111th World Cup victory. Let's talk about what makes her performance so remarkable."
+        "friendly": "I found a current sports headline we can use for conversation practice. Let's open the source if we need more details.",
+        "energetic": "Here's a fresh sports headline to talk about today. We can check the source together before going deeper.",
+        "calm": "There is a current sports headline available from Google News. We can use it as a careful conversation starter.",
+        "direct": "Use this current sports headline as today's discussion topic. Check the source before adding details."
       },
+      "fallback": true,
+      "fallbackKind": "rss_headline",
       "sources": [
         {
-          "title": "wsls.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtm0Dr8NaKbxZAd9brlgqHrZ9OGncvg8qqvCuXlnkog64tgLytCUF23FoqGF44i49SgB0gWEQWJYFZ1Lsdo6B6sAxh9EB9BqJyUDr4eqKgOjosEB4oqYqQoEYezvoOrJwjX8hhz0c-sIUTtIFo8tZVik2Y-03uAdPn9TtWyAxN3QffsbBQSVbqCXRqUtDPOLpVbFz6AfMCupbs-nR53mJNXTTjYe2hKMclV8NgsEuI42yylqS9upUERg=="
-        },
-        {
-          "title": "theguardian.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtzXMHSPqSWdgGbZw7FDlkC-CxqauYwZkdg1v3SLiHcdLux_RXSWGNsnrpR3XymY1dh3A7bdE1Pozn_NyFeuTrOYg4hRXpB7FMubmBP5rzulMn2wigyJLLPXT28DEIJjoMtFgiYNkrrobYOtnU4LzGoVLELl5keUo9OlCAWxpwvYa6TTdeSTdbv1nqjcVszGhXY73qB3XV5-vIoGEzH1QqRVdx6e4="
-        },
-        {
-          "title": "fis-ski.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHZjIfdS_M9WWrCewcBtodbCFm95fvpG0E0aCGsuokyq_wIKjkM4YzRNJl5ZY5CH2hmY8FI4nyx-A0KQrrZA_bAZUd1stV_wkgsCRpp_Kew-AzxwDZ1ba1GR6Q2GccviZ9gYPK_A43WzpPVjot7f7ti0UWjKs5Z38RIJLs5JGtPYUG7YfCThZkhjSzkzvkRtSA"
+          "title": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83Q1Y0UVlkdGhsdzRnTHRSRGNFTTZGR25jSkV4RkpGaTBPNWVwUXJRd3J6MlF2bXdjZDFTemZnVHBQVXVBX0dFcWFFT1BVN0wzcU9XY085MTNVcjVpZTBBdm42bUwxaDQ0?oc=5"
         }
       ]
     },
     {
-      "id": "2026-12-30-entertainment",
+      "id": "2026-12-31-entertainment-rss-headline",
       "category": "entertainment",
       "categoryLabel": "Entertainment",
-      "headline": "Avengers: Doomsday Dominates Holiday Box Office as 2026 Revenue Tops $10 Billion",
-      "summary": "Marvel's \"Avengers: Doomsday\" led the holiday box office by bringing in $118 million during its second weekend, holding off new releases like \"Jumanji: Open World.\" The massive Christmas turnout pushed overall industry ticket sales for the weekend to $275 million, lifting the 2026 domestic box office total past $10.4 billion.",
-      "question": "Do you prefer watching major blockbuster movies in a packed theater or waiting until you can stream them at home?",
+      "headline": "Morning Wide: Today's Major News (December 31, 2026)",
+      "summary": "This headline is currently listed by Google News for Entertainment. Open the source before discussing details beyond the headline.",
+      "question": "What caught your attention about this entertainment headline?",
       "coachLeads": {
-        "friendly": "Hey! Did you get a chance to go to the movie theater over the holidays? There is some big news about the box office numbers!",
-        "energetic": "Check this out! The holiday box office just exploded with huge crowds and record-breaking numbers!",
-        "calm": "Movie theaters saw a major surge in audience turnout over the Christmas weekend. Let's talk about what brought so many people back to the cinema.",
-        "direct": "The holiday box office totals are in, and Marvel's latest release led a major surge in movie tickets. Here is what happened."
+        "friendly": "I found a current entertainment headline we can use for conversation practice. Let's open the source if we need more details.",
+        "energetic": "Here's a fresh entertainment headline to talk about today. We can check the source together before going deeper.",
+        "calm": "There is a current entertainment headline available from Google News. We can use it as a careful conversation starter.",
+        "direct": "Use this current entertainment headline as today's discussion topic. Check the source before adding details."
       },
+      "fallback": true,
+      "fallbackKind": "rss_headline",
       "sources": [
         {
-          "title": "Google News: Entertainment",
-          "url": "https://news.google.com/search?q=Entertainment%20top%20news%202026-12-30&hl=en-US&gl=US&ceid=US:en"
+          "title": "SBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHcEdCZXRHLW5oU2RRNDhCRlhfM3NQbWhsZHl5THAyaERzSTVTZkhpanZMc09zS1ZoUzEzdlhiLXhiMmpSZVlSVmJabGduRnBjd0JRTDl6Q1NlaXUtb0t1UUVqYzBod9IBZkFVX3lxTFBHcEdCZXRHLW5oU2RRNDhCRlhfM3NQbWhsZHl5THAyaERzSTVTZkhpanZMc09zS1ZoUzEzdlhiLXhiMmpSZVlSVmJabGduRnBjd0JRTDl6Q1NlaXUtb0t1UUVqYzBodw?oc=5"
         }
       ]
     }
