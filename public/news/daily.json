@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "status": "live",
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T01:54:51.620Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T01:58:51.986Z",
   "model": "gemini-3.6-flash",
   "fallbackCategories": [
     "politics_economy",
@@ -12,10 +12,10 @@
   ],
   "items": [
     {
-      "id": "2027-01-01-politics_economy-rss-headline",
+      "id": "2027-01-02-politics_economy-rss-headline",
       "category": "politics_economy",
       "categoryLabel": "Politics & Economy",
-      "headline": "ChatGPT outage: users report errors across OpenAI | Internet News",
+      "headline": "With Cuba strikes, Trump signals a world divided among superpowers, analysts warn",
       "summary": "This headline is currently listed by Google News for Politics & Economy. Open the source before discussing details beyond the headline.",
       "question": "What caught your attention about this politics & economy headline?",
       "coachLeads": {
@@ -28,16 +28,16 @@
       "fallbackKind": "rss_headline",
       "sources": [
         {
-          "title": "Yeni Safak English",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNby1CSWVrTkdKTUFLZEFzY3RIU2ZOQ3B0REpoSjRuek9UMHNDYzIyMTFXTkV3NnI3Sk1uVGpaakNSRmJ0MGRhZE9KSjhPQnN0ZHJTejhSckxlVmV1RWt6WmR6cGxkNnRtLUdCajdhRDU1SkVBSnlUZmdlRWVmMTVVM3UteFNWSzl0RTRWRExVeUkwZmVrNlU4?oc=5"
+          "title": "Malay Mail",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQakxQSUFtYXV2V1FUUmpWSWU5elByZEl1cVZqcmk5T2RldEI1eFJUdmhLUmhYSnZLQ3M3YklENUhIUmhCOC0tRE9Gdm9RVVhxYU9VcjllT1lxSDNVanZ6dEdKYjJrTlRKTXhac04wdWdEaFEwOHYyMDNReGdrNURBZWZ0WGRfellMR3dWQjI1bk10cTlRalZYek9yMXdNNExnRHZVRXYzMnBFNm1UVzJ6QjV1WFZWZHkwWnVqSWFaeTNxcFBHR0dPX081NlBHd2J3clJqStIB1AFBVV95cUxQakxQSUFtYXV2V1FUUmpWSWU5elByZEl1cVZqcmk5T2RldEI1eFJUdmhLUmhYSnZLQ3M3YklENUhIUmhCOC0tRE9Gdm9RVVhxYU9VcjllT1lxSDNVanZ6dEdKYjJrTlRKTXhac04wdWdEaFEwOHYyMDNReGdrNURBZWZ0WGRfellMR3dWQjI1bk10cTlRalZYek9yMXdNNExnRHZVRXYzMnBFNm1UVzJ6QjV1WFZWZHkwWnVqSWFaeTNxcFBHR0dPX081NlBHd2J3clJqSg?oc=5"
         }
       ]
     },
     {
-      "id": "2027-01-01-technology-rss-headline",
+      "id": "2027-01-02-technology-rss-headline",
       "category": "technology",
       "categoryLabel": "Technology",
-      "headline": "BREAKING NEWS: N. Korea's Kim dismisses speculation of foreign military tech aid",
+      "headline": "Virginia Tech will try to shake off stumble as it faces Wake Forest",
       "summary": "This headline is currently listed by Google News for Technology. Open the source before discussing details beyond the headline.",
       "question": "What caught your attention about this technology headline?",
       "coachLeads": {
@@ -50,16 +50,16 @@
       "fallbackKind": "rss_headline",
       "sources": [
         {
-          "title": "Japan Wire by Kyodo News",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Bb3BOamFnNWFwMHNGb2t3UjF5dUNRR3F1T0tqWkNxeWZvRm1kMm92RkN0UVZ0dnBiRFBFRHZIUC1jSkFJdTlpcTE2ckRkdkN4U01rZ3VBbFFwdw?oc=5"
+          "title": "Southern Sports Today",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUjhIZThZcnVOU1NtdFdKNTdQM2M0cHdJNWhJOVIxVXU5SUJIaEZmSUxCX05oa29CbERPTGItaFJLTDJpLXFrT1d5a3NzNzZfbkhfbDI4cWQyaTVmRDluUTBGOFk2NGtOVXJ5bFZzUFN6OGRYTXpSV0VRQ3MtTVhvOVdMNF95cVA0VVpXLTFrMXFMUDlVVFJ0bzRZTG5QT19mbFBhUnZYM0MyRDhfRVhIZmdTOTdBQQ?oc=5"
         }
       ]
     },
     {
-      "id": "2027-01-01-sports-rss-headline",
+      "id": "2027-01-02-sports-rss-headline",
       "category": "sports",
       "categoryLabel": "Sports",
-      "headline": "2026-27 Saudi Pro League Schedule 01/01/2027 - The Athletic",
+      "headline": "Al-Faisaly FC vs Al-Riyadh SC Box Score - January 02, 2027 - The Athletic",
       "summary": "This headline is currently listed by Google News for Sports. Open the source before discussing details beyond the headline.",
       "question": "What caught your attention about this sports headline?",
       "coachLeads": {
@@ -73,15 +73,15 @@
       "sources": [
         {
           "title": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ05fT3NHeUd2SVlXVUZUU09jenFCM245R3ZfNF9rWnN2aWItdEJ2T0hHQ2JDVVBSSVJ1TDlocWVkMXZBY3dIelpWLXFoWlBva1h0R19ZRlhMM2VMQ05BVGJidjFsRDI0aGpYejRJemZXcXlvMUdlN0tQWE42UWtlX0dLMWJEQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDZkczRaWnBoZnlselhPM1o2U08zMWpJWG5HTzFqc3VxMDIteHJrTzVwcmJ6clN4anhsMWFRX3RsMWJYS0VTZGw4ZGVPUGVGQU1KdkVaSnVUXzFJRDhBa2RYbFVOUWJsaWFGNDBGMklOaDVNa09Oa2ZwMFphSFpkQ1V3ZXhRamU4TjBTcDJuWHdIdEFOQ2NJU01n?oc=5"
         }
       ]
     },
     {
-      "id": "2027-01-01-entertainment-rss-headline",
+      "id": "2027-01-02-entertainment-rss-headline",
       "category": "entertainment",
       "categoryLabel": "Entertainment",
-      "headline": "What's new to streaming this week? (Jan. 1, 2027)",
+      "headline": "Pelicans vs. Heat: Injury Report, Game Preview 1/2/2027",
       "summary": "This headline is currently listed by Google News for Entertainment. Open the source before discussing details beyond the headline.",
       "question": "What caught your attention about this entertainment headline?",
       "coachLeads": {
@@ -94,8 +94,8 @@
       "fallbackKind": "rss_headline",
       "sources": [
         {
-          "title": "Mashable",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mVndrQThqS3g4aG1jWHlNUHMxQ2QxZXl3cVZ2ZWI3M0Z4QzVXR3FiODdmSnBnNHNBUGhIRkNXNXh2V05nMk52dWdYY3JuRmMtNkc1MmQ1dkxmajhYNWM1ejZmNW9sOFBSRGVjMU14OA?oc=5"
+          "title": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLXFObXMwLUpaaGZGQmpPLXRsZ09kSThNUkFlMGk5aTNvUm0yUUlVb3pPaHN4eFQ2TDdBNDQ2N2tDSVpiXzk0SDc0LUQwWmxHcEw1cVdQc1JybkRLSjE0ZmRjZkl0b1hFTlBVVmYyb1VQMy1HZEF2cXc5cEhCZ3gyMC11czdUS3lpLWxzZGpRbw?oc=5"
         }
       ]
     }
